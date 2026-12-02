@@ -14240,6 +14240,25 @@ const EVENTS = [
     isPublished: true
   },
   {
+    id: "evt-768",
+    title: "中欧の宝石ハンガリー・連続講演会② 華麗なるハンガリー国立バレエ団～その歴史と「舞台裏」～",
+    date: "2026-12-17",
+    startTime: "13:00",
+    endTime: "14:40",
+    location: "早稲田大学早稲田キャンパス3号館202教室（予定）",
+    campus: "waseda",
+    organizer: "早稲田大学 教育・総合科学学術院",
+    category: "lecture",
+    scope: "circle",
+    target: ["student", "obog", "public"],
+    feeType: "free",
+    feeText: "入場無料・申込不要",
+    description: "元ハンガリー国立バレエ団のバレエダンサーで、現在はハンガリー大使館文化部に勤める浅井友香氏が、同バレエ団の歴史や舞台裏について話す講演会。日本語。会場は人数により変更の場合あり。",
+    externalUrl: "https://www.waseda.jp/fedu/edu/news/2026/11/19/21339/",
+    lastUpdated: "2026-12-03",
+    isPublished: true
+  },
+  {
     id: "evt-759",
     title: "【柳井イニシアティブ】国際シンポジウム「越境するミステリ研究：アダプテーション/翻訳/キャラクター」",
     date: "2026-12-12",
