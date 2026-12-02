@@ -1811,6 +1811,25 @@
       "status": "dry-run",
       "postId": null,
       "errorType": null
+    },
+    {
+      "postedAt": "2026-12-02T17:41:21.464Z",
+      "postType": "theme",
+      "targetDate": "2026-12-03",
+      "eventIds": [
+        "evt-150",
+        "evt-144",
+        "evt-146",
+        "evt-610",
+        "evt-689",
+        "evt-683",
+        "evt-548"
+      ],
+      "campaign": "theme_event",
+      "claudeUsed": false,
+      "status": "dry-run",
+      "postId": null,
+      "errorType": null
     }
   ]
 }
