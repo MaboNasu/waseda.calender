@@ -1830,6 +1830,19 @@
       "status": "dry-run",
       "postId": null,
       "errorType": null
+    },
+    {
+      "postedAt": "2026-12-03T02:50:25.786Z",
+      "postType": "later_today",
+      "targetDate": "2026-12-03",
+      "eventIds": [
+        "evt-735"
+      ],
+      "campaign": "today_later",
+      "claudeUsed": false,
+      "status": "dry-run",
+      "postId": null,
+      "errorType": null
     }
   ]
 }
