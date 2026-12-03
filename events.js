@@ -14428,6 +14428,26 @@ const EVENTS = [
     externalUrl: "https://www.instagram.com/p/DgZLn6zz5-9/",
     lastUpdated: "2026-12-02",
     isPublished: true
+  },
+  // ---- 2026-12-04 取りこぼし監査で追加 ----
+  {
+    id: "evt-769",
+    title: "Research Pearls in University Collections: Shared Discoveries in the Waseda and UBC Libraries",
+    date: "2026-12-16",
+    startTime: "09:00",
+    endTime: "10:30",
+    location: "早稲田大学中央図書館レクチャールーム",
+    campus: "waseda",
+    organizer: "早稲田大学総合人文科学研究センター角田柳作記念国際日本学研究所・早稲田大学 SGU 国際日本学拠点・国際日本学コース",
+    category: "lecture",
+    scope: "circle",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早稲田大学とブリティッシュ・コロンビア大学（UBC）の図書館所蔵資料と、それを使った研究事例を両校の大学院生らが紹介するワークショップ。参加には事前登録が必要。",
+    externalUrl: "https://www.waseda.jp/flas/rilas/news/2026/12/02/18059",
+    lastUpdated: "2026-12-04",
+    isPublished: true
   }
 ];
 
