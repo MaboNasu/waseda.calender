@@ -1843,6 +1843,19 @@
       "status": "dry-run",
       "postId": null,
       "errorType": null
+    },
+    {
+      "postedAt": "2026-12-04T04:39:32.921Z",
+      "postType": "later_today",
+      "targetDate": "2026-12-04",
+      "eventIds": [
+        "evt-548"
+      ],
+      "campaign": "today_later",
+      "claudeUsed": false,
+      "status": "dry-run",
+      "postId": null,
+      "errorType": null
     }
   ]
 }
