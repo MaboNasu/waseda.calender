@@ -708,6 +708,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://wasedacalendar.com/event/evt-773.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://wasedacalendar.com/event/evt-105.html</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -4478,6 +4484,12 @@
   <url>
     <loc>https://wasedacalendar.com/event/evt-769.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wasedacalendar.com/event/evt-772.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

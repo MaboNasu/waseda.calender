@@ -1003,8 +1003,8 @@
     },
     "evt-226": {
       "status": "not_found",
-      "checkedAt": "2026-12-02",
-      "note": "見つからず（競技スポーツセンターの一覧は「○早大-慶大●」で点数なし）"
+      "checkedAt": "2026-12-05",
+      "note": "見つからず（公式に点数の記載なし）"
     },
     "evt-483": {
       "status": "published",
@@ -1013,17 +1013,17 @@
     },
     "evt-699": {
       "status": "not_found",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "note": "見つからず（出典 allsoukei2026.jp がこの環境から取得できない）"
     },
     "evt-708": {
       "status": "not_found",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "note": "見つからず（柔道部スケジュールページに結果の記載なし）"
     },
     "evt-700": {
       "status": "not_found",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "note": "見つからず（剣道部サイトに結果の記載なし）"
     }
   }
