@@ -1856,6 +1856,33 @@
       "status": "dry-run",
       "postId": null,
       "errorType": null
+    },
+    {
+      "postedAt": "2026-12-05T03:43:32.058Z",
+      "postType": "today",
+      "targetDate": "2026-12-05",
+      "eventIds": [
+        "evt-150",
+        "evt-241",
+        "evt-339",
+        "evt-440",
+        "evt-747",
+        "evt-701",
+        "evt-049",
+        "evt-737",
+        "evt-736",
+        "evt-144",
+        "evt-146",
+        "evt-370",
+        "evt-484",
+        "evt-674",
+        "evt-718"
+      ],
+      "campaign": "today_waseda",
+      "claudeUsed": false,
+      "status": "dry-run",
+      "postId": null,
+      "errorType": null
     }
   ]
 }
