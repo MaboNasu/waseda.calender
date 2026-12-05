@@ -1025,6 +1025,26 @@
       "status": "not_found",
       "checkedAt": "2026-12-05",
       "note": "見つからず（剣道部サイトに結果の記載なし）"
+    },
+    "evt-484": {
+      "status": "not_found",
+      "checkedAt": "2026-12-06",
+      "note": "見つからず"
+    },
+    "evt-701": {
+      "status": "not_found",
+      "checkedAt": "2026-12-06",
+      "note": "見つからず"
+    },
+    "evt-049": {
+      "status": "published",
+      "checkedAt": "2026-12-06",
+      "note": ""
+    },
+    "evt-718": {
+      "status": "published",
+      "checkedAt": "2026-12-06",
+      "note": ""
     }
   }
 }

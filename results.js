@@ -1111,6 +1111,23 @@ const RESULTS = {
     ],
     sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/", label: "早稲田大学 競技スポーツセンター(早慶戦勝敗一覧)" }],
     confirmedAt: "2026-12-02"
+  },
+  // ---- 2026-12-06 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-049": {
+    kind: "match",
+    outcome: "loss",
+    score: "2-3",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/", label: "早稲田大学 競技スポーツセンター(早慶戦勝敗一覧)" }],
+    confirmedAt: "2026-12-06"
+  },
+  "evt-718": {
+    kind: "match",
+    matches: [
+      { team: "男子", outcome: "win", score: "6-3" },
+      { team: "女子", outcome: "win", score: "37-1" }
+    ],
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/", label: "早稲田大学 競技スポーツセンター(早慶戦勝敗一覧)" }],
+    confirmedAt: "2026-12-06"
   }
 };
 
