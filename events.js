@@ -2140,6 +2140,24 @@ const EVENTS = [
     isPublished: true
   },
   {
+    id: "evt-774",
+    title: "第35回全日本大学女子サッカー選手権大会 2回戦",
+    date: "2026-12-25",
+    startTime: "11:00",
+    location: "J-GREEN堺S2",
+    campus: "outside",
+    organizer: "早稲田大学ア式蹴球部",
+    category: "sports",
+    scope: "circle",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "全日本大学女子サッカー選手権大会の2回戦に早稲田大学(女子)が出場。対戦相手は未定。",
+    externalUrl: "https://www.waseda-afc.jp/",
+    lastUpdated: "2026-12-07",
+    isPublished: true
+  },
+  {
     id: "evt-105",
     title: "関東大学サッカーリーグ1部 第13節 vs国士舘大学",
     date: "2026-09-26",
