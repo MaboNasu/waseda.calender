@@ -1,1 +1,8 @@
-{ "accounts": {} }
+{
+  "accounts": {
+    "the_haruki_murakami_library": {
+      "organizer": "早稲田大学国際文学館(村上春樹ライブラリー)",
+      "approvedAt": "2026-12-07"
+    }
+  }
+}
