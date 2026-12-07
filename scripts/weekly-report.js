@@ -12,6 +12,8 @@
  *   2. 団体名の表記の承認候補（同じ団体IDで表記が揺れているもの。最大5件）
  *   3. 新しい Instagram アカウントの候補（organizations.js に URL があるのに巡回対象にないもの。最大10件）
  *   4. 指標（掲載数・確認待ち・料金未確認の割合）
+ *   6. Instagram アカウントと団体の対応の候補（scripts/instagram-account-proposals.json の未決定分。最大10件）。
+ *      apply で OK のものを対応表に登録し、取り込み待ちだった候補行を「翌朝の作業へ渡すもの」に並べる。
  * 5. 取りこぼし監査：大学公式のイベント一覧（Googleカレンダーのリンクがある一覧）は scripts/official-event-audit.js で
  *    自動で照らす（--skip-official で省略）。それ以外のページは定期実行の担当が読んで追記する。
  *
@@ -124,6 +126,18 @@ function main() {
   out.push(`# 今後30日のうち 料金未確認 ${up30.filter((e) => e.feeType === 'unknown').length}件・開始時刻なし ${up30.filter((e) => !e.startTime).length}件・出典URLなし ${up30.filter((e) => !e.externalUrl).length}件`);
   if (a.counts) out.push(`# 出典監査: 対象${a.counts.checked}件 → A ${a.counts.A}・B ${a.counts.B}・C ${a.counts.C}（食い違い ${a.counts.mismatch}・決めきれない ${a.counts.weak}・読めない ${a.counts.unreadable}）`);
 
+  // 6. Instagram アカウントと団体の対応（Instagram 収集で主催を特定できなかったアカウント）
+  const IG = require('./instagram-accounts');
+  const props = IG.undecided().sort((x, y) => (y.pendingLines.length - x.pendingLines.length) || x.proposedAt.localeCompare(y.proposedAt));
+  const sec6 = ['', '## 6. Instagram アカウントと団体の対応（目安10分）',
+    '# Instagram 収集で、投稿したアカウントがどの団体のものか分からずに取り込めなかったもの。',
+    '# OK＝このアカウントをその団体（主催名）の公式アカウントとして登録する（以後、本文に主催名がなくても照合で主催を確認済みにできる）／NG＝登録しない。',
+    '# 違う団体だと分かるときは NG にして、行の最後に「→ 正しい団体」を書く。',
+    '# 形式: 判断|アカウント|団体ID（団体一覧にないときは -）|団体名・主催名|根拠の投稿|取り込み待ちの候補'];
+  for (const x of props.slice(0, IG_LIMIT)) sec6.push(`   |${x.account}|${x.orgId || '-'}|${x.name}|${x.postUrl}|${x.pendingLines.length}件`);
+  if (props.length > IG_LIMIT) sec6.push(`# ほか ${props.length - IG_LIMIT}件は来週以降`);
+  if (!props.length) sec6.push('# 候補はありません');
+
   out.push('', '## 5. 取りこぼし監査（大学公式の一覧は自動。ほかのページは定期実行の担当が追記）');
   if (!args.includes('--skip-official')) {
     try {
@@ -132,6 +146,7 @@ function main() {
       out.push(`# 大学公式の一覧の自動照合に失敗（${String(err.message).split('\n')[0]}）。担当がページを読んで追記する`);
     }
   }
+  out.push(...sec6);
   console.log(out.join('\n'));
 }
 
@@ -146,6 +161,7 @@ function applyWeekly(file) {
   const auditNg = [];
   const igOk = [];
   const missingOk = [];
+  const igDecisions = [];
   for (const raw of text.split(/\r?\n/)) {
     const h = /^##\s*(\d)\./.exec(raw);
     if (h) { section = Number(h[1]); continue; }
@@ -160,6 +176,8 @@ function applyWeekly(file) {
       auditNg.push(`${cols[1]}（${cols[3]}）: ${cols[4]} 出典: ${cols[5]}`);
     } else if (section === 5 && decision === 'OK') {
       missingOk.push(`${cols[1]}（${cols[2]}・${cols[3]}） 出典: ${cols[4]}`);
+    } else if (section === 6 && (decision === 'OK' || decision === 'NG') && cols[1]) {
+      igDecisions.push([cols[1], decision]);
     } else if (section === 3 && decision === 'OK') {
       igOk.push(`${cols[1]}|A||${''}|  # ${cols[2]} ${cols[3]}（${today} 運営者承認）`);
     }
@@ -178,6 +196,13 @@ function applyWeekly(file) {
     fs.writeFileSync(DICT_PATH, JSON.stringify(dict, null, 2) + '\n');
   }
   console.log(`団体名の表記を ${chosen.size}件登録しました${chosen.size ? `（${[...chosen].map(([k, v]) => `${k}=${v}`).join('、')}）。続けて node scripts/check-event-data.js --fix でそろえる` : ''}`);
+  const IG = require('./instagram-accounts');
+  const reimport = [];
+  for (const [account, decision] of igDecisions) {
+    const r = IG.decide(account, decision, today);
+    console.log(`Instagram アカウントの対応: ${r.message}`);
+    reimport.push(...r.lines);
+  }
   console.log('\n# 翌朝の作業へ渡すもの');
   console.log(`## 修正依頼（出典監査で NG になったもの） ${auditNg.length}件`);
   auditNg.forEach((x) => console.log(x));
@@ -185,6 +210,8 @@ function applyWeekly(file) {
   igOk.forEach((x) => console.log(x));
   console.log(`## 取りこぼし監査で掲載を承認されたもの ${missingOk.length}件（出典を読んで通常どおり追加し、verify-event-sources.js にかける）`);
   missingOk.forEach((x) => console.log(x));
+  console.log(`## 対応を承認した Instagram アカウントの、取り込み待ちだった候補 ${reimport.length}件（開催日が過ぎていなければ Instagram 収集分と同じ手順で追加する）`);
+  reimport.forEach((x) => console.log(x));
 }
 
 if (require.main === module) {

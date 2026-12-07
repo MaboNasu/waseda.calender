@@ -1,0 +1,65 @@
+{
+  "proposals": [
+    {
+      "account": "gekidan_24_ward",
+      "orgId": "C-099",
+      "name": "劇団24区",
+      "postUrl": "https://www.instagram.com/p/Dgg07_6Tjc8/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_highso",
+      "orgId": "C-263",
+      "name": "ハイソサエティ・オーケストラ",
+      "postUrl": "https://www.instagram.com/p/DgUr144g7xD/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "owaraikoubouludo",
+      "orgId": "C-114",
+      "name": "お笑い工房 LUDO",
+      "postUrl": "https://www.instagram.com/p/Dgca_mLzUZw/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": [
+        "owaraikoubouludo|12月ライブ『去年買ったマフラーどこ行った』vol.1|2026-12-10|18:00|早稲田小劇場どらま館|入場無料|https://www.instagram.com/p/Dgca_mLzUZw/|⚪︎vol.1 12/10(木)開場17:45/開演 18:00/終演予定 20:00",
+        "owaraikoubouludo|12月ライブ『去年買ったマフラーどこ行った』vol.2|2026-12-11|18:00|早稲田小劇場どらま館|入場無料|https://www.instagram.com/p/Dgca_mLzUZw/|⚪︎vol.2 12/11(金)開場17:45/開演 18:00/終演予定 20:00",
+        "owaraikoubouludo|12月ライブ『去年買ったマフラーどこ行った』vol.3|2026-12-12|12:45|早稲田小劇場どらま館|入場無料|https://www.instagram.com/p/Dgca_mLzUZw/|⚪︎vol.3 12/12(土)開場 12:30/開演 12:45/終演予定 14:30",
+        "owaraikoubouludo|12月ライブ『去年買ったマフラーどこ行った』vol.4|2026-12-12|17:15|早稲田小劇場どらま館|入場無料|https://www.instagram.com/p/Dgca_mLzUZw/|⚪︎vol.4 12/12(土)開場 17:00 /開演 17:15/終演予定 19:00",
+        "owaraikoubouludo|12月ライブ『去年買ったマフラーどこ行った』vol.5|2026-12-13|12:45|早稲田小劇場どらま館|入場無料|https://www.instagram.com/p/Dgca_mLzUZw/|⚪︎vol.5 12/13(日)開場 12:30/開演 12:45/終演予定 14:30",
+        "owaraikoubouludo|12月ライブ『去年買ったマフラーどこ行った』vol.6|2026-12-13|17:15|早稲田小劇場どらま館|入場無料|https://www.instagram.com/p/Dgca_mLzUZw/|⚪︎vol.6 12/13(日)開場 17:00 /開演 17:15/終演予定 19:00"
+      ]
+    },
+    {
+      "account": "the_haruki_murakami_library",
+      "orgId": null,
+      "name": "早稲田大学国際文学館(村上春樹ライブラリー)",
+      "postUrl": "https://www.instagram.com/p/Dgg1CpZk4c5/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": [
+        "the_haruki_murakami_library|Friday Afternoon Records Listening Party: Exploring Haruki Murakami’s Record Collection|2026-12-11|14:00|早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム||https://www.instagram.com/p/Dgg1CpZk4c5/|12月11日（金）、12月18日（金） 1月15日（金）、1月22日（金）、1月29日（金） 14:00-16:00 開催場所 早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム",
+        "the_haruki_murakami_library|Friday Afternoon Records Listening Party: Exploring Haruki Murakami’s Record Collection|2026-12-18|14:00|早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム||https://www.instagram.com/p/Dgg1CpZk4c5/|12月11日（金）、12月18日（金） 1月15日（金）、1月22日（金）、1月29日（金） 14:00-16:00 開催場所 早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム",
+        "the_haruki_murakami_library|Friday Afternoon Records Listening Party: Exploring Haruki Murakami’s Record Collection|2027-01-15|14:00|早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム||https://www.instagram.com/p/Dgg1CpZk4c5/|12月11日（金）、12月18日（金） 1月15日（金）、1月22日（金）、1月29日（金） 14:00-16:00 開催場所 早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム",
+        "the_haruki_murakami_library|Friday Afternoon Records Listening Party: Exploring Haruki Murakami’s Record Collection|2027-01-22|14:00|早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム||https://www.instagram.com/p/Dgg1CpZk4c5/|12月11日（金）、12月18日（金） 1月15日（金）、1月22日（金）、1月29日（金） 14:00-16:00 開催場所 早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム",
+        "the_haruki_murakami_library|Friday Afternoon Records Listening Party: Exploring Haruki Murakami’s Record Collection|2027-01-29|14:00|早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム||https://www.instagram.com/p/Dgg1CpZk4c5/|12月11日（金）、12月18日（金） 1月15日（金）、1月22日（金）、1月29日（金） 14:00-16:00 開催場所 早稲田大学国際文学館（村上春樹ライブラリー） 1階オーディオルーム"
+      ]
+    },
+    {
+      "account": "seni_1949",
+      "orgId": "A-041",
+      "name": "繊維研究会",
+      "postUrl": "https://www.instagram.com/p/DgJv6G6TV5r/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wasehamo_waseda",
+      "orgId": "A-062",
+      "name": "ハーモニカ・ソサィアティ",
+      "postUrl": "https://www.instagram.com/p/DgJwO8iyZHs/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    }
+  ]
+}

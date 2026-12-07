@@ -91,6 +91,21 @@ const ctx = () => ({
   cache: new Map(),
 });
 
+test('判定：主催名が本文になくても、対応表にある団体の公式アカウント自身の投稿なら主催を確認済みとみなす（紹介投稿・別アカウントは除く）', async () => {
+  const base = { title: '第49回定期演奏会', date: '2026-12-25', startTime: '17:30', location: 'タワーホール船堀 大ホール', organizer: 'テスト弦楽団', orgId: 'X-1', feeType: 'unknown', externalUrl: 'https://www.instagram.com/p/TQ/' };
+  const text = '【第49回定期演奏会のお知らせ】 日時 : 2026年12月25日（金） 開演 : 17:30 会場 : タワーホール船堀 大ホール';
+  const mk = (account, kind) => {
+    const c = ctx();
+    c.accountOwner = (a) => (a === 'test_strings' ? { orgId: 'X-1', organizer: 'テスト弦楽団' } : null);
+    c.evidence['evt-q'] = { url: 'https://www.instagram.com/p/TQ/', text, account, kind };
+    return c;
+  };
+  assert.strictEqual((await V.verifyEvent({ id: 'evt-q', ...base }, mk('test_strings', '本人'))).gate, 'A');
+  assert.strictEqual((await V.verifyEvent({ id: 'evt-q', ...base }, mk('test_strings', '紹介'))).gate, 'C');
+  assert.strictEqual((await V.verifyEvent({ id: 'evt-q', ...base }, mk('other_account', '本人'))).gate, 'C');
+  assert.strictEqual((await V.verifyEvent({ id: 'evt-q', ...base, externalUrl: 'https://www.instagram.com/p/OTHER/' }, mk('test_strings', '本人'))).gate, 'C');
+});
+
 test('判定：Instagramが出典のときは根拠の引用で照合し、全項目そろえば A', async () => {
   const c = ctx();
   c.evidence['evt-test1'] = { url: 'https://www.instagram.com/p/TEST/', text: '第12回定期演奏会 12月5日(金) 18:30開演 早稲田小劇場どらま館 主催 テスト研究会 入場無料' };
