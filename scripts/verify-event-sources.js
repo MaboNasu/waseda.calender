@@ -15,7 +15,9 @@
  *   node scripts/verify-event-sources.js --upcoming 30                今後30日の公開イベントを監査
  *   追加オプション:
  *     --evidence path.json  出典を直接読めないもの（Instagram・JS描画のサイト）用の根拠。
- *                           { "evt-xxx": { "url": "https://…", "text": "日付・時刻・会場・タイトルの短い引用" } }
+ *                           { "evt-xxx": { "url": "https://…", "text": "日付・時刻・会場・タイトルの短い引用",
+ *                                          "account": "投稿したアカウントID（Instagram）", "kind": "本人" か "紹介" } }
+ *                           account が対応表（instagram-accounts.js）で主催団体のものなら、本文に主催名がなくても主催を確認済みとみなす。
  *                           このファイルはコミットしない（.verify-evidence/ に置く）。
  *     --apply               --changed-from と一緒に使う。新しく追加したイベントのうち B は非公開の
  *                           確認待ち（reviewStatus:"partial"）、C は非公開の確認待ち（reviewStatus:"pending"）にする。
@@ -278,6 +280,11 @@ function eventBlock(normText, anchor) {
   return pieces.length ? pieces.join('\n') : normText;
 }
 
+function sameSourceUrl(a, b) {
+  const k = (u) => { try { const x = new URL(u); return x.hostname.replace(/^www\./, '') + x.pathname.replace(/\/$/, ''); } catch { return null; } };
+  return !!a && !!b && k(a) !== null && k(a) === k(b);
+}
+
 /** 失敗の種類。unreadable=出典を読めない／mismatch=出典と食い違う・出典にない／weak=部分一致など、照合器の限界で決めきれない */
 function gateCodes(problems) {
   return [...new Set(problems.map((p) => p.code || 'mismatch'))];
@@ -315,6 +322,14 @@ async function verifyEvent(ev, ctx) {
     organizer: organizerCheck(ev, block, urls, ctx.orgById, ctx.dict),
     fee: feeCheck(ev, block),
   };
+  // 団体の公式アカウント自身の投稿なら、投稿者＝主催とみなす（docs/AUTOMATION_RULES.md 3章）。
+  // 対応表（organizations.js の instagramUrl・instagram-accounts.json）にあるアカウントだけ。他団体の紹介投稿は除く
+  if (checks.organizer.ok === false && ev2 && ev2.account && ev2.kind !== '紹介' && ctx.accountOwner && sameSourceUrl(ev2.url, ev.externalUrl)) {
+    const owner = ctx.accountOwner(ev2.account);
+    if (owner && ((ev.orgId && owner.orgId === ev.orgId) || (!owner.orgId && owner.organizer === ev.organizer))) {
+      checks.organizer = { ok: true, note: `主催は団体の公式アカウント @${String(ev2.account).replace(/^@/, '')} の投稿で確認` };
+    }
+  }
   if (ev.endDate && ev.endDate !== ev.date) {
     checks.endDate = containsDate(block, ev.endDate) ? { ok: true } : { ok: false, code: 'mismatch', reason: `終了日 ${ev.endDate} が出典に書かれていない` };
   }
@@ -380,6 +395,12 @@ async function main() {
     evidence: opt('--evidence') ? JSON.parse(fs.readFileSync(opt('--evidence'), 'utf8')) : {},
     cache: new Map(),
   };
+  {
+    const IG = require('./instagram-accounts');
+    const orgs = [...ctx.orgById.values()];
+    const accounts = IG.loadAccounts();
+    ctx.accountOwner = (a) => IG.accountOwner(a, orgs, accounts);
+  }
   const targets = selectTargets(events);
   const results = [];
   for (const t of targets) {
