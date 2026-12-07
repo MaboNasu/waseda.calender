@@ -72,6 +72,582 @@
       "pendingLines": [],
       "decision": "OK",
       "decidedAt": "2026-12-07"
+    },
+    {
+      "account": "wasedakyudo125",
+      "orgId": "T-001",
+      "name": "早稲田大学弓道部",
+      "postUrl": "https://www.waseda-kyudo.net/game2026/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda.univ.afc",
+      "orgId": "T-002",
+      "name": "早稲田大学ア式蹴球部",
+      "postUrl": "https://www.waseda-afc.jp/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wasedarugby_1918",
+      "orgId": "T-004",
+      "name": "早稲田大学ラグビー蹴球部",
+      "postUrl": "https://www.wasedarugby.com/schedule",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_baseball",
+      "orgId": "T-008",
+      "name": "早稲田大学野球部",
+      "postUrl": "http://www.wasedabbc.org/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_tennis_team",
+      "orgId": "T-015",
+      "name": "早稲田大学庭球部",
+      "postUrl": "https://www.wasedatennis.net/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_weightlifting",
+      "orgId": "T-022",
+      "name": "早稲田大学ウエイトリフティング部",
+      "postUrl": "https://www.waseda-wl.com/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "freeway_music",
+      "orgId": "C-059",
+      "name": "フリーウェイミュージック",
+      "postUrl": "https://www.instagram.com/freeway_music/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "musicfanclub_waseda",
+      "orgId": "C-061",
+      "name": "ミュージックファンクラブ (MFC)",
+      "postUrl": "https://www.instagram.com/musicfanclub_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "modern_music_troop",
+      "orgId": "C-062",
+      "name": "Modern Music Troop (MMT)",
+      "postUrl": "https://www.instagram.com/modern_music_troop/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wfs_waseda",
+      "orgId": "C-067",
+      "name": "Waseda Folksong Society（WFS)",
+      "postUrl": "https://www.instagram.com/wfs_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "rocksteadywaseda",
+      "orgId": "C-069",
+      "name": "ROCK STEADY WASEDA",
+      "postUrl": "https://www.instagram.com/rocksteadywaseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "owarai_pop3",
+      "orgId": "C-092",
+      "name": "ＰＯＰ３",
+      "postUrl": "https://www.instagram.com/owarai_pop3/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wammusical",
+      "orgId": "C-097",
+      "name": "WAM",
+      "postUrl": "https://www.instagram.com/wammusical/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_yoseken",
+      "orgId": "C-111",
+      "name": "早稲田寄席演芸研究会",
+      "postUrl": "https://www.instagram.com/waseda_yoseken/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "odorisamurai",
+      "orgId": "C-118",
+      "name": "踊り侍",
+      "postUrl": "https://www.instagram.com/odorisamurai/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_karuta",
+      "orgId": "A-111",
+      "name": "かるた会",
+      "postUrl": "https://www.instagram.com/waseda_karuta/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_shogi_club",
+      "orgId": "A-112",
+      "name": "将棋部",
+      "postUrl": "https://www.instagram.com/waseda_shogi_club/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wtts.official",
+      "orgId": "A-123",
+      "name": "卓球同好会(WTTS)",
+      "postUrl": "https://www.instagram.com/wtts.official/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wander_cycling",
+      "orgId": "A-145",
+      "name": "ワンダーサイクリング同好会",
+      "postUrl": "https://www.instagram.com/wander_cycling/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_aikidokai",
+      "orgId": "A-146",
+      "name": "合気道会",
+      "postUrl": "https://www.instagram.com/waseda_aikidokai/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_seishinkai",
+      "orgId": "A-147",
+      "name": "空手道誠心会",
+      "postUrl": "https://www.instagram.com/waseda_seishinkai/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "sugarski.insta",
+      "orgId": "A-158",
+      "name": "スガ・スキークラブ",
+      "postUrl": "https://www.instagram.com/sugarski.insta/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_waterski",
+      "orgId": "A-188",
+      "name": "早稲田大学水上スキー部",
+      "postUrl": "https://www.instagram.com/waseda_waterski/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "orange_waseda",
+      "orgId": "C-131",
+      "name": "オレンジテニスクラブ",
+      "postUrl": "https://www.instagram.com/orange_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "complexrugbyteam",
+      "orgId": "C-165",
+      "name": "こんぷれっくすラグビーチーム",
+      "postUrl": "https://www.instagram.com/complexrugbyteam/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "anchor_holic",
+      "orgId": "C-176",
+      "name": "アンカー・バレーボールクラブ",
+      "postUrl": "https://www.instagram.com/anchor_holic/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "munchenhandball",
+      "orgId": "C-177",
+      "name": "ミュンヘンハンドボール同好会",
+      "postUrl": "https://www.instagram.com/munchenhandball/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_boukukai",
+      "orgId": "C-191",
+      "name": "防具空手道会",
+      "postUrl": "https://www.instagram.com/waseda_boukukai/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "montblancskiclub",
+      "orgId": "C-202",
+      "name": "モンブラン スキークラブ",
+      "postUrl": "https://www.instagram.com/montblancskiclub/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "basic_ski_club",
+      "orgId": "C-201",
+      "name": "ベーシック・スキークラブ",
+      "postUrl": "https://www.instagram.com/basic_ski_club/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_ballers",
+      "orgId": "C-221",
+      "name": "WASEDA BALLERS",
+      "postUrl": "https://www.instagram.com/waseda_ballers/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "divingram_ankou",
+      "orgId": "C-228",
+      "name": "スキューバダイビングチームあんこう",
+      "postUrl": "https://www.instagram.com/divingram_ankou/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_honjin",
+      "orgId": "C-256",
+      "name": "早稲田大学弓道サークル本陣",
+      "postUrl": "https://www.instagram.com/waseda_honjin/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_basketball_bigbears",
+      "orgId": "T-006",
+      "name": "早稲田大学バスケットボール部",
+      "postUrl": "https://www.instagram.com/waseda_basketball_bigbears/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_sumo",
+      "orgId": "T-007",
+      "name": "早稲田大学相撲部",
+      "postUrl": "https://www.instagram.com/waseda_sumo/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wasedalax_redbats",
+      "orgId": "T-010",
+      "name": "早稲田大学ラクロス部(男子)",
+      "postUrl": "https://www.instagram.com/wasedalax_redbats/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_junko",
+      "orgId": "T-011",
+      "name": "早稲田大学準硬式野球部",
+      "postUrl": "https://www.instagram.com/waseda_junko/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_guardian",
+      "orgId": "A-001",
+      "name": "ザ・ワセダ・ガーディアン",
+      "postUrl": "https://www.instagram.com/waseda_guardian/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_shienkai",
+      "orgId": "A-006",
+      "name": "早慶戦支援会",
+      "postUrl": "https://www.instagram.com/waseda_shienkai/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_bussei",
+      "orgId": "A-010",
+      "name": "佛教青年会",
+      "postUrl": "https://www.instagram.com/waseda_bussei/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda.kgk",
+      "orgId": "A-011",
+      "name": "キリスト者学生会(K.G.K.)",
+      "postUrl": "https://www.instagram.com/waseda.kgk/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "yubenkai_1902",
+      "orgId": "A-022",
+      "name": "雄弁会",
+      "postUrl": "https://www.instagram.com/yubenkai_1902/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "misw.info",
+      "orgId": "A-028",
+      "name": "経営情報学会(MISW)",
+      "postUrl": "https://www.instagram.com/misw.info/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "hoshikai.waseda",
+      "orgId": "A-033",
+      "name": "鵬志会",
+      "postUrl": "https://www.instagram.com/hoshikai.waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_bbk",
+      "orgId": "A-037",
+      "name": "早稲田大学広域BBS会",
+      "postUrl": "https://www.instagram.com/waseda_bbk/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "aozora_children2",
+      "orgId": "A-038",
+      "name": "青空子ども会Ⅱ",
+      "postUrl": "https://www.instagram.com/aozora_children2/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wasedarail",
+      "orgId": "A-047",
+      "name": "鉄道研究会(WRC)",
+      "postUrl": "https://www.instagram.com/wasedarail/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_shodou",
+      "orgId": "A-050",
+      "name": "書道会",
+      "postUrl": "https://www.instagram.com/waseda_shodou/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "w_biken",
+      "orgId": "A-051",
+      "name": "美術研究創作会",
+      "postUrl": "https://www.instagram.com/w_biken/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_arukou",
+      "orgId": "A-132",
+      "name": "歩行会",
+      "postUrl": "https://www.instagram.com/waseda_arukou/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "banzaidoumei",
+      "orgId": "C-018",
+      "name": "早稲田大学バンザイ同盟",
+      "postUrl": "https://www.instagram.com/banzaidoumei/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "forward.waseda",
+      "orgId": "C-019",
+      "name": "早稲田大学株式投資サークルForward",
+      "postUrl": "https://www.instagram.com/forward.waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "sunflowerwaseda",
+      "orgId": "C-024",
+      "name": "ひまわり子ども会",
+      "postUrl": "https://www.instagram.com/sunflowerwaseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_glow",
+      "orgId": "C-029",
+      "name": "GLOW",
+      "postUrl": "https://www.instagram.com/waseda_glow/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseneko_1999",
+      "orgId": "C-030",
+      "name": "地域猫の会（わせねこ）",
+      "postUrl": "https://www.instagram.com/waseneko_1999/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "licensegetters",
+      "orgId": "C-034",
+      "name": "資格ゲッターズ",
+      "postUrl": "https://www.instagram.com/licensegetters/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "wsd.gakushokuken",
+      "orgId": "C-035",
+      "name": "学食研究会",
+      "postUrl": "https://www.instagram.com/wsd.gakushokuken/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "walkin_waseda",
+      "orgId": "C-040",
+      "name": "Walkin'",
+      "postUrl": "https://www.instagram.com/walkin_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "waseda_winc",
+      "orgId": "C-047",
+      "name": "コンピュータ研究会・WINC",
+      "postUrl": "https://www.instagram.com/waseda_winc/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "robostep_waseda",
+      "orgId": "C-049",
+      "name": "早稲田大学ＲＯＢＯＳＴＥＰ",
+      "postUrl": "https://www.instagram.com/robostep_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "ubc_waseda",
+      "orgId": "C-051",
+      "name": "ＵＢＣ",
+      "postUrl": "https://www.instagram.com/ubc_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "soudaiomnibus",
+      "orgId": "C-077",
+      "name": "オムニバス",
+      "postUrl": "https://www.instagram.com/soudaiomnibus/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "katzwei_waseda",
+      "orgId": "C-172",
+      "name": "KatZwei",
+      "postUrl": "https://www.instagram.com/katzwei_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "tonsoku2013",
+      "orgId": "C-175",
+      "name": "Tonsoku",
+      "postUrl": "https://www.instagram.com/tonsoku2013/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "infinity_waseda",
+      "orgId": "C-238",
+      "name": "早稲田大学ジャグリングサークル～infinitｙ～",
+      "postUrl": "https://www.instagram.com/infinity_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "atom.c.wt",
+      "orgId": "C-261",
+      "name": "アトム通貨実行委員会 早稲田・高田馬場支部",
+      "postUrl": "https://www.instagram.com/atom.c.wt/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "jonnobiclub_official",
+      "orgId": "C-264",
+      "name": "まつだい早稲田じょんのびクラブ",
+      "postUrl": "https://www.instagram.com/jonnobiclub_official/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "momokyun.waseda",
+      "orgId": "C-272",
+      "name": "ももキュン☆",
+      "postUrl": "https://www.instagram.com/momokyun.waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "new.waseda",
+      "orgId": "C-288",
+      "name": "NEW (Next Entrepreneurs Waseda)",
+      "postUrl": "https://www.instagram.com/new.waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "little_yangon_project",
+      "orgId": "C-319",
+      "name": "リトルヤンゴンプロジェクト",
+      "postUrl": "https://www.instagram.com/little_yangon_project/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "ryokuhoukai_waseda",
+      "orgId": "E12-03",
+      "name": "緑法会",
+      "postUrl": "https://www.instagram.com/ryokuhoukai_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
+    },
+    {
+      "account": "mplus_waseda",
+      "orgId": "ET-036",
+      "name": "早大M+",
+      "postUrl": "https://www.instagram.com/mplus_waseda/",
+      "proposedAt": "2026-12-07",
+      "pendingLines": []
     }
   ]
 }
