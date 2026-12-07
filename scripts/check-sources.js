@@ -230,6 +230,12 @@ async function main() {
   for (const source of data.sources) {
     process.stderr.write(`checking: ${source.id} ... `);
     const result = await checkSource(source);
+    // 変化を見つけた時刻を sources.json に残す（changeStatus は保存しないため）。
+    // 夜のCIが見つけた変化を、外部サイトの多くに届かない朝のクラウド実行でも Review Queue に出すのに使う。
+    if (result.changeStatus === 'changed-dates' || result.changeStatus === 'changed-other') {
+      result.lastChangedAt = result.lastChecked;
+      result.lastChangeStatus = result.changeStatus;
+    }
     process.stderr.write(`${result.changeStatus}\n`);
     results.push(result);
   }
@@ -240,6 +246,11 @@ async function main() {
   const changed = results.filter((r) => r.changeStatus === 'changed-dates' || r.changeStatus === 'changed-other');
   const errors = results.filter((r) => r.changeStatus === 'error');
   const firstChecks = results.filter((r) => r.changeStatus === 'first-check');
+  // この実行では変化なし・取得失敗でも、直近 RECENT_HOURS 時間以内に（夜のCIなどで）変化を検知していたもの
+  const RECENT_HOURS = 36;
+  const recentChanged = results.filter((r) => !changed.includes(r) && r.lastChangedAt
+    && Date.now() - Date.parse(r.lastChangedAt) < RECENT_HOURS * 3600 * 1000)
+    .map((r) => ({ ...r, changeStatus: r.lastChangeStatus || 'changed-other', detectedEarlier: r.lastChangedAt }));
 
   const summaryLines = [];
   summaryLines.push(`# ソース変更チェック結果 (${new Date().toISOString()})`);
@@ -275,7 +286,7 @@ async function main() {
 
   // Review Queue: 要確認のソースを、誰が読むべきか(preferredReader)ごとにまとめる。
   // 人間が毎回「どのAIに渡すか」を考えずに、該当セクションをそのまま渡せるようにするための出力。
-  const needsReview = changed.concat(firstChecks);
+  const needsReview = changed.concat(recentChanged, firstChecks);
   if (needsReview.length) {
     const priorityOrder = { A: 0, B: 1, C: 2 };
     const byReader = { cloud: [], local: [], gpt: [] };
@@ -294,7 +305,8 @@ async function main() {
       summaryLines.push(`### ${readerLabels[reader]}`);
       items.forEach((r) => {
         const p = r.priority ? `[${r.priority}] ` : '';
-        summaryLines.push(`- ${p}[${r.name}](${r.url}) (id: \`${r.id}\`, ${r.changeStatus})`);
+        const when = r.detectedEarlier ? `、${r.detectedEarlier.slice(0, 16)}Z に検知` : '';
+        summaryLines.push(`- ${p}[${r.name}](${r.url}) (id: \`${r.id}\`, ${r.changeStatus}${when})`);
       });
       summaryLines.push('');
     });
@@ -327,11 +339,12 @@ async function main() {
   fs.writeFileSync(
     path.join(__dirname, 'last-check-changed.json'),
     JSON.stringify(
-      changed.concat(firstChecks).map((r) => {
+      changed.concat(recentChanged, firstChecks).map((r) => {
         const entry = {
           id: r.id, name: r.name, category: r.category, url: r.url,
           notes: r.notes || '', jsRendered: !!r.jsRendered, changeStatus: r.changeStatus
         };
+        if (r.detectedEarlier) entry.detectedAt = r.detectedEarlier;
         // urlTemplate+monthOffsetsを持つソースは、どの年月(offset)が変更対象だったかも添える
         if (r.offsetDetails) {
           entry.offsets = r.offsetDetails
