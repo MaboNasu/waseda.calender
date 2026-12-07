@@ -14111,10 +14111,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "クラシック弦楽合奏団の定期演奏会。チャイコフスキー、エルガーなどの弦楽セレナーデを演奏予定。開場17:00。",
     externalUrl: "https://www.instagram.com/p/DgJxC__E5ep/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「クラシック弦楽合奏団」が出典に書かれていない",
-    lastUpdated: "2026-11-27",
-    isPublished: false
+    lastUpdated: "2026-12-07",
+    isPublished: true
   },
   {
     id: "evt-751",
@@ -14175,9 +14173,9 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "エレクトーンサークルAUGMENTの創立40周年記念コンサート。出演者や開演時間は後日発表予定。",
     externalUrl: "https://www.instagram.com/p/DgFayMjMrwk/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「エレクトーンサークル AUGMENT」が出典に書かれていない",
-    lastUpdated: "2026-11-27",
+    reviewStatus: "partial",
+    reviewReason: "開始時刻が出典にない（試験中の非公開）",
+    lastUpdated: "2026-12-07",
     isPublished: false
   },
   {
