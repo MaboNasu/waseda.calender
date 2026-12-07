@@ -33,6 +33,7 @@ const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1
 const AUDIT_LIMIT = 8;
 const DICT_LIMIT = 5;
 const IG_LIMIT = 10;
+const MAP_LIMIT = 30; // 6章（アカウントと団体の対応）は1行ずつ OK を書くだけなので多めに出す
 
 function handleOf(url) {
   const m = /instagram\.com\/([A-Za-z0-9._]+)/.exec(url || '');
@@ -130,12 +131,12 @@ function main() {
   const IG = require('./instagram-accounts');
   const props = IG.undecided().sort((x, y) => (y.pendingLines.length - x.pendingLines.length) || x.proposedAt.localeCompare(y.proposedAt));
   const sec6 = ['', '## 6. Instagram アカウントと団体の対応（目安10分）',
-    '# Instagram 収集で、投稿したアカウントがどの団体のものか分からずに取り込めなかったもの。',
+    '# Instagram 収集で、投稿したアカウントがどの団体のものか分からずに取り込めなかったもの（取り込み待ちのあるものが先）と、フォロー中のアカウントのうち名前や公式サイトのリンクから団体が分かりそうなもの（根拠の欄がプロフィールや公式サイトのURL）。',
     '# OK＝このアカウントをその団体（主催名）の公式アカウントとして登録する（以後、本文に主催名がなくても照合で主催を確認済みにできる）／NG＝登録しない。',
     '# 違う団体だと分かるときは NG にして、行の最後に「→ 正しい団体」を書く。',
     '# 形式: 判断|アカウント|団体ID（団体一覧にないときは -）|団体名・主催名|根拠の投稿|取り込み待ちの候補'];
-  for (const x of props.slice(0, IG_LIMIT)) sec6.push(`   |${x.account}|${x.orgId || '-'}|${x.name}|${x.postUrl}|${x.pendingLines.length}件`);
-  if (props.length > IG_LIMIT) sec6.push(`# ほか ${props.length - IG_LIMIT}件は来週以降`);
+  for (const x of props.slice(0, MAP_LIMIT)) sec6.push(`   |${x.account}|${x.orgId || '-'}|${x.name}|${x.postUrl}|${x.pendingLines.length}件`);
+  if (props.length > MAP_LIMIT) sec6.push(`# ほか ${props.length - MAP_LIMIT}件は来週以降`);
   if (!props.length) sec6.push('# 候補はありません');
 
   out.push('', '## 5. 取りこぼし監査（大学公式の一覧は自動。ほかのページは定期実行の担当が追記）');

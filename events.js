@@ -11394,8 +11394,10 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "演劇映像コース主催の講演会。",
     externalUrl: "https://www.waseda.jp/flas/hss/news/2026/10/29/16333/",
-    lastUpdated: "2026-11-14",
-    isPublished: true
+    reviewStatus: "rejected",
+    reviewReason: "中止（出典に「※本講演は中止となりました」）",
+    lastUpdated: "2026-12-07",
+    isPublished: false
   },
   {
     id: "evt-611",
