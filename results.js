@@ -1147,6 +1147,23 @@ const RESULTS = {
     detail: "複1-1 単3-2",
     sources: [{ url: "https://www.wasedatennis.net/team-competition2/2026%E5%B9%B4%E5%BA%A6-%E9%96%A2%E6%9D%B1%E5%A4%A7%E5%AD%A6%E3%83%86%E3%83%8B%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B0", label: "早稲田大学庭球部 公式サイト" }],
     confirmedAt: "2026-12-08"
+  },
+  // ---- 2026-12-09 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-773": {
+    kind: "match",
+    team: "男子",
+    outcome: "win",
+    score: "2-0",
+    detail: "前半1-0／後半1-0",
+    sources: [{ url: "https://www.waseda-afc.jp/result/150654", label: "ア式蹴球部 公式サイト" }],
+    confirmedAt: "2026-12-09"
+  },
+  "evt-352": {
+    kind: "match",
+    outcome: "win",
+    score: "9-3",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/", label: "早稲田大学 競技スポーツセンター" }],
+    confirmedAt: "2026-12-09"
   }
 };
 
