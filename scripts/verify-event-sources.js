@@ -290,6 +290,27 @@ function gateCodes(problems) {
   return [...new Set(problems.map((p) => p.code || 'mismatch'))];
 }
 
+// 既存イベントの変更は、変えた項目だけを出典で照合する（出典URLを変えたときは全項目）。
+// 変えていない項目は以前から公開されている値なので、それが出典に見つからないことを理由に
+// 正しい修正（日付・対戦相手・表記の直し）まで差し戻さないため。変えた項目が出典にないときは従来どおり C。
+const FIELD_CHECKS = { title: ['title'], date: ['date'], endDate: ['endDate'], startTime: ['startTime'], location: ['venue'], organizer: ['organizer'], feeType: ['fee'], feeText: ['fee'] };
+function regradeChanged(r, ev, changed) {
+  if (!changed || changed.includes('externalUrl') || !r.checks || !Object.keys(r.checks).length) return r;
+  if (changed.some((k) => !(k in FIELD_CHECKS) && k !== 'isPublished' && k !== 'endTime')) return r;
+  const keep = new Set(changed.flatMap((k) => FIELD_CHECKS[k] || []).concat('status'));
+  // 日付・時刻・会場などを変えたときは、その値がこのイベントの記載の近くにあることを確かめるため、題名も出典で見つかる必要がある
+  if (changed.some((k) => ['date', 'endDate', 'startTime', 'location'].includes(k))) keep.add('title');
+  const probs = Object.entries(r.checks).filter(([k, c]) => keep.has(k) && c.ok === false).map(([, c]) => ({ code: c.code || 'mismatch', reason: c.reason }));
+  const ignored = Object.entries(r.checks).filter(([k, c]) => !keep.has(k) && c.ok === false).map(([, c]) => c.reason);
+  r.problems = probs.map((p) => p.reason);
+  r.codes = gateCodes(probs);
+  if (ignored.length) r.notes.push(`変えていない項目は照合の対象外（出典で見つからなかったもの: ${ignored.join('／')}）`);
+  if (probs.length) { r.gate = 'C'; return r; }
+  r.gate = (!ev.startTime && !ev.allDay) || (!ev.location && ev.campus !== 'online') ? 'B' : 'A';
+  r.changedOnly = true;
+  return r;
+}
+
 async function verifyEvent(ev, ctx) {
   const urls = [...new Set([ev.externalUrl, ...(ev.sourceUrls || []), ev.registrationUrl].filter(Boolean))];
   const texts = [];
@@ -406,7 +427,7 @@ async function main() {
   for (const t of targets) {
     const r = await verifyEvent(t.ev, ctx);
     r.kind = t.kind;
-    if (t.changed) r.changedFields = t.changed;
+    if (t.changed) { r.changedFields = t.changed; regradeChanged(r, t.ev, t.changed); }
     results.push(r);
   }
 

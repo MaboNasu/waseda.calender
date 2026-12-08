@@ -61,6 +61,7 @@ node scripts/check-event-data.js                # エラーが0件であるこ�
 node scripts/verify-event-sources.js --changed-from BASE --evidence .verify-evidence/YYYYMMDD.json --apply
 ```
 - 新しく追加したもののうち **B は非公開の `partial`、C は非公開の `pending`** に自動でなる。A はそのまま公開。
+- 既存イベントの変更は、**変えた項目だけ**を出典で照合する（出典URLを変えたときは全項目。日付・時刻・会場を変えたときは題名も出典で見つかる必要がある）。変えていない項目が出典に見つからなくても、それだけでは差し戻さない。
 - **既存イベントの変更が C** と出たら、そのイベントの変更を元に戻し（BASE の内容に戻す）、報告の「保留した変更」に理由と出典を書く。戻したら **verify-event-sources.js をもう一度実行する**。
 - **照合のあとに events.js を手で直したら、必ず照合をやり直す。** 照合した内容と公開する内容が違うと、手順6の `finish` が失敗する。
 - 追加・変更が1回で15件を超えたら、読み取りの連鎖ミスを疑ってマージせず、`fail` を記録して報告だけする。
