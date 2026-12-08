@@ -1,0 +1,42 @@
+name: 自動更新の見張り
+
+# 毎朝のサイト更新（クラウドの定期実行）が今日成功しているかを確かめ、
+# 止まっていたら Issue を立てる（GitHub から運営者にメール通知が届く）。
+# 直ったら Issue を自動で閉じる。サイトやデータは一切変更しない。
+
+on:
+  schedule:
+    # 毎日 11:10 JST = 02:10 UTC（サイト更新 8:40 の2時間半後）
+    - cron: '10 2 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 今日の更新の状態を確かめる
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TODAY=$(TZ=Asia/Tokyo date +%F)
+          DATE=$(node -e "console.log(require('./scripts/daily-cycle-status.json').date||'')")
+          STATE=$(node -e "console.log(require('./scripts/daily-cycle-status.json').state||'')")
+          NOTE=$(node -e "console.log(require('./scripts/daily-cycle-status.json').note||'')")
+          TITLE="⚠️ 毎朝の自動更新が止まっています"
+          OPEN=$(gh issue list --state open --search "in:title $TITLE" --json number --jq '.[0].number // empty')
+          if [ "$DATE" = "$TODAY" ] && [ "$STATE" = "success" ]; then
+            echo "今日の更新は成功しています（$DATE）"
+            if [ -n "$OPEN" ]; then gh issue close "$OPEN" --comment "$TODAY の更新は成功しました。自動で閉じます。"; fi
+            exit 0
+          fi
+          BODY="$TODAY 11時の時点で、今日の自動更新が成功していません。
+
+          - 最後の記録: 日付 ${DATE:-なし} / 状態 ${STATE:-なし} / メモ ${NOTE:-なし}
+          - よくある原因: 定期実行が止まっている（claude.ai の「定期実行」で Waseda Calendar サイト更新 が有効か）、実行中に失敗した（状態が failed）
+          - 対処: Claude に「今日の分を進めて」と頼めば手動で同じ更新をします。サイトは前日の内容のまま表示されているので、急ぎの対応は不要です。"
+          if [ -n "$OPEN" ]; then gh issue comment "$OPEN" --body "$BODY"; else gh issue create --title "$TITLE" --body "$BODY"; fi

@@ -882,6 +882,15 @@ function buildOrgUrlLine(result) {
 /** メール送信元の表示名（受信者が見覚えのない個人アドレスだと判断し、迷惑メール扱いされるのを防ぐ） */
 const MAIL_SENDER_NAME = 'Waseda Calendar';
 
+/**
+ * 運営者個人の控え（BCC）の宛先。公開リポジトリに個人のアドレスを書かないため、
+ * Apps Script の「プロジェクトの設定 → スクリプト プロパティ」の OWNER_BCC_EMAIL から読む。
+ * 未設定なら BCC なし（waseda.calendar@gmail.com 宛ての通知はそのまま届く）。
+ */
+function ownerBcc_() {
+  return PropertiesService.getScriptProperties().getProperty('OWNER_BCC_EMAIL') || '';
+}
+
 /** お名前（担当者名）は任意項目のため、未入力の場合は団体名、それも無ければ汎用の敬称にフォールバックする */
 function buildGreetingName(payload) {
   if (payload.name) return payload.name + ' 様';
@@ -971,7 +980,7 @@ function sendNightlyDigestEmail() {
     // これが一番気づきたい異常なので、必ずメールで知らせる。
     MailApp.sendEmail({
       to: 'waseda.calendar@gmail.com',
-      bcc: 'nagomi2003.100.200@gmail.com',
+      bcc: ownerBcc_(),
       name: MAIL_SENDER_NAME,
       subject: '【Waseda Calendar】昨夜の自動巡回の結果が届いていません',
       body: '昨夜3時の自動巡回ルーティンからの結果報告が届いていません。\n' +
@@ -1023,7 +1032,7 @@ function sendNightlyDigestEmail() {
 
   MailApp.sendEmail({
     to: 'waseda.calendar@gmail.com',
-    bcc: 'nagomi2003.100.200@gmail.com',
+    bcc: ownerBcc_(),
     name: MAIL_SENDER_NAME,
     subject: subject,
     body: body
