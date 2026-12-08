@@ -1182,7 +1182,7 @@ const EVENTS = [
   },
   {
     id: "evt-061",
-    title: "弓道部(男子) インカレ練習試合 vs法政大学・大東文化大学",
+    title: "弓道部(男子) インカレ練習試合 vs法政大学・明治大学・大東文化大学",
     date: "2026-08-09",
     location: "早稲田大学弓道部 本道場",
     campus: "waseda",
@@ -1194,7 +1194,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "全日本学生弓道選手権大会(インカレ)に向けた練習試合。対 法政大学・大東文化大学。",
     externalUrl: "https://www.waseda-kyudo.net/game2026/",
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-08",
     isPublished: true
   },
   {
@@ -3967,7 +3967,7 @@ const EVENTS = [
   },
   {
     id: "evt-290",
-    title: "庭球部(女子) 関東学生テニスリーグ4部 vs明治大学",
+    title: "庭球部(女子) 2026年関東学生テニスリーグ vs明治大学",
     date: "2026-09-14",
     location: "有明テニスの森",
     campus: "outside",
@@ -3979,12 +3979,12 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "2026年関東学生テニスリーグ4部。早稲田大学(女子) 対 明治大学。",
     externalUrl: "https://www.wasedatennis.net/",
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-08",
     isPublished: true
   },
   {
     id: "evt-291",
-    title: "庭球部(男子) 関東学生テニスリーグ4部 vs筑波大学",
+    title: "庭球部(男子) 2026年関東学生テニスリーグ vs筑波大学",
     date: "2026-09-15",
     location: "有明テニスの森",
     campus: "outside",
@@ -3996,7 +3996,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "2026年関東学生テニスリーグ4部。早稲田大学(男子) 対 筑波大学。",
     externalUrl: "https://www.wasedatennis.net/",
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-08",
     isPublished: true
   },
   {
@@ -9196,11 +9196,11 @@ const EVENTS = [
     scope: "circle",
     orgId: "A-102",
     target: ["student", "obog", "public"],
-    feeType: "paid",
-    feeText: "フリーカンパ制(来場者が自由に決めた金額)",
+    feeType: "free",
+    feeText: "無料（フリーカンパ制）",
     description: "舞台美術研究会による公演「あるひもりのなか」。2作品上演。11/27 13:00・18:00、11/28 13:00・18:00・19:00(ネタ大会・予約制)、11/29 12:00。",
     externalUrl: "https://www.instagram.com/p/DfG0WMrGEn9/",
-    lastUpdated: "2026-11-12",
+    lastUpdated: "2026-12-08",
     isPublished: true
   },
   {
