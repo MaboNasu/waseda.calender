@@ -1,0 +1,32 @@
+// Firestore のセキュリティルール（wasedacalendar-login）。
+// 2026-12-08 時点の本番ルールを写し、eventCounters の書き込みを「±1 の増減だけ」に絞った案。
+// 本番への反映は運営者の確認後に Firebase コンソール（Firestore → ルール）で行う。ここを変えても本番は変わらない。
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/favorites/{eventId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow create, update: if request.auth != null && request.auth.uid == userId
+           && request.resource.data.reactionType in ['interested', 'wantToGo', 'going'];
+      allow delete: if request.auth != null && request.auth.uid == userId;
+    }
+    match /users/{userId}/orgFollows/{orgId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    match /eventCounters/{eventId} {
+      allow read: if true;
+      // 以前は「ログインしていれば何でも書ける」だった。数を好きな値にしたり消したりできないよう、
+      // 3種類のカウンターを、それぞれ 1 回に -1・0・+1 だけ変えられるようにする（0 未満にはしない）
+      allow create, update: if request.auth != null
+           && request.resource.data.keys().hasOnly(['interested', 'wantToGo', 'going'])
+           && step('interested') && step('wantToGo') && step('going');
+      allow delete: if false;
+
+      function before(k) { return resource == null ? 0 : resource.data.get(k, 0); }
+      function step(k) {
+        let after = request.resource.data.get(k, 0);
+        return after is int && after >= 0 && after - before(k) >= -1 && after - before(k) <= 1;
+      }
+    }
+  }
+}
