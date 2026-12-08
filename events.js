@@ -3967,7 +3967,7 @@ const EVENTS = [
   },
   {
     id: "evt-290",
-    title: "庭球部(女子) 2026年関東学生テニスリーグ vs明治大学",
+    title: "庭球部(女子) 2026年度 関東大学テニスリーグ vs明治大学",
     date: "2026-09-14",
     location: "有明テニスの森",
     campus: "outside",
@@ -3984,7 +3984,7 @@ const EVENTS = [
   },
   {
     id: "evt-291",
-    title: "庭球部(男子) 2026年関東学生テニスリーグ vs筑波大学",
+    title: "庭球部(男子) 2026年関東大学テニスリーグ vs筑波大学",
     date: "2026-09-15",
     location: "有明テニスの森",
     campus: "outside",
