@@ -2833,6 +2833,67 @@
       "preferredReader": "cloud",
       "priority": "B",
       "jsRendered": false
+    },
+    {
+      "id": "waseda-career-events",
+      "name": "早稲田大学キャリアセンター イベント一覧",
+      "category": "lecture",
+      "sourceType": "institutional",
+      "expectedGenres": [
+        "lecture"
+      ],
+      "url": "https://www.waseda.jp/inst/career/students/events/",
+      "notes": "2026-12-08 追加。学生向けの説明会・セミナー・就活講座の一覧（12/8時点で今後の開催7件）。対象学年・留学生限定などの条件を target と description に反映する。学外の参加可否は書かれていないことが多いので target は student のみにする。",
+      "cloudAccessible": true,
+      "preferredReader": "cloud",
+      "priority": "A"
+    },
+    {
+      "id": "waseda-athletic-news",
+      "name": "早稲田大学 競技スポーツセンター ニュース",
+      "category": "sports",
+      "sourceType": "institutional",
+      "expectedGenres": [
+        "sports"
+      ],
+      "url": "https://www.waseda.jp/inst/athletic/news/",
+      "notes": "2026-12-08 追加。各部の早慶戦情報・観戦案内・大会結果のお知らせ。試合予定と、結果の出典（waseda.jp なのでクラウドから読める）の両方に使う。",
+      "cloudAccessible": true,
+      "preferredReader": "cloud",
+      "priority": "B"
+    },
+    {
+      "id": "waseda-library-news",
+      "name": "早稲田大学図書館 お知らせ（企画展・講演会）",
+      "category": "culture",
+      "sourceType": "institutional",
+      "expectedGenres": [
+        "culture",
+        "lecture"
+      ],
+      "url": "https://www.waseda.jp/library/news/",
+      "notes": "2026-12-08 追加。中央図書館の企画展・展示・講演会。お知らせの大半は利用案内なので、展示・講演会の告知だけを拾う。",
+      "cloudAccessible": true,
+      "preferredReader": "cloud",
+      "priority": "B"
+    },
+    {
+      "id": "peatix-waseda-search",
+      "name": "Peatix「早稲田」検索結果",
+      "category": "community",
+      "sourceType": "discovery",
+      "expectedGenres": [
+        "lecture",
+        "community",
+        "culture",
+        "music"
+      ],
+      "url": "https://peatix.com/search?q=%E6%97%A9%E7%A8%B2%E7%94%B0&country=JP",
+      "notes": "2026-12-08 追加。学生団体・研究室・ビジネスコンテストなどの申込制イベントが多い。検索結果は JavaScript で描画されるためクラウドからは中身を読めない（ハッシュは変化検知の目安にしかならない）。読むのは PC の Chrome。主催が早稲田の団体と確かめられるもの（団体一覧・公式アカウントで確認）だけを候補にする。",
+      "jsRendered": true,
+      "cloudAccessible": false,
+      "preferredReader": "local",
+      "priority": "B"
     }
   ]
 }
