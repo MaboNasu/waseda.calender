@@ -1128,6 +1128,25 @@ const RESULTS = {
     ],
     sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/", label: "早稲田大学 競技スポーツセンター(早慶戦勝敗一覧)" }],
     confirmedAt: "2026-12-06"
+  },
+  // ---- 2026-12-08 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-291": {
+    kind: "match",
+    team: "男子",
+    outcome: "win",
+    score: "8-1",
+    detail: "複3-0,単5-1",
+    sources: [{ url: "https://www.wasedatennis.net/team-competition1/2026%E5%B9%B4%E5%BA%A6%E9%96%A2%E6%9D%B1%E5%A4%A7%E5%AD%A6%E3%83%86%E3%83%8B%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B0", label: "早稲田大学庭球部 公式サイト" }],
+    confirmedAt: "2026-12-08"
+  },
+  "evt-290": {
+    kind: "match",
+    team: "女子",
+    outcome: "win",
+    score: "4-3",
+    detail: "複1-1 単3-2",
+    sources: [{ url: "https://www.wasedatennis.net/team-competition2/2026%E5%B9%B4%E5%BA%A6-%E9%96%A2%E6%9D%B1%E5%A4%A7%E5%AD%A6%E3%83%86%E3%83%8B%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B0", label: "早稲田大学庭球部 公式サイト" }],
+    confirmedAt: "2026-12-08"
   }
 };
 
