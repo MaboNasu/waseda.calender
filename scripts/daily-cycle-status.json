@@ -1,20 +1,20 @@
 {
   "date": "2026-12-09",
-  "runId": "2026-12-09-e0c533",
+  "runId": "2026-12-09-a29620",
   "state": "success",
-  "startedAt": "2026-12-08T23:40:43.233Z",
-  "completedAt": "2026-12-08T23:48:08.970Z",
-  "baseCommit": "e4a16bf9994123f92b38005a917c1dedc79e4926",
-  "eventsSha256": "2fd9c0a660659b8fb308d661913b14f4d8d418e761cb5a66966b8e7a1088e909",
-  "publishedEvents": 764,
+  "startedAt": "2026-12-09T08:40:57.988Z",
+  "completedAt": "2026-12-09T08:46:58.567Z",
+  "baseCommit": "7916427ef7bc148886a8d234af6955e2917b0024",
+  "eventsSha256": "e03820f7f4cb591d202b62739f9550c8389bd87e130b9960491d608defab7399",
+  "publishedEvents": 766,
   "queue": {
     "pending": 2,
     "partial": 1
   },
   "verify": {
-    "mode": "changed-from e4a16bf9994123f92b38005a917c1dedc79e4926",
+    "mode": "changed-from 7916427ef7bc148886a8d234af6955e2917b0024",
     "summary": {
-      "A": 0,
+      "A": 2,
       "B": 0,
       "C": 0
     },
@@ -34,5 +34,5 @@
     "   |evt-740|fp:f00aead4|2026-12-20 13:00|日韓の絵解き―花に祈る|総合人文科学研究センター角田柳作記念国際日本学研究所・SGU国際日本学拠点・WCANS「環境人文学の基盤形成―いのちをめぐる真正性」プロジェクト|早稲田大学戸山キャンパス38号館2階AV教室|決めきれない: 「無料」の根拠が出典にない|https://www.waseda.jp/flas/rilas/news/2026/11/14/17958/",
     "# 参考（B区分の試験中・非公開、操作不要）: 開始時刻か会場がないだけのもの 1件"
   ],
-  "note": "今日の追加0件（フィルハーモニー第95回定期演奏会は出典を読めず見送り）・結果2件"
+  "note": "Instagram取り込み 公開2件"
 }

@@ -14886,6 +14886,46 @@ const EVENTS = [
     externalUrl: "https://www.instagram.com/p/Dgph5uQAdzN/",
     lastUpdated: "2026-12-08",
     isPublished: true
+  },
+  {
+    id: "evt-794",
+    title: "米式蹴球倶楽部 レブルス 準決勝 vs早稲田バッカス",
+    date: "2026-12-13",
+    startTime: "10:00",
+    location: "駒沢第二陸上競技場",
+    campus: "outside",
+    organizer: "米式蹴球倶楽部 レブルス",
+    category: "sports",
+    scope: "circle",
+    orgId: "A-131",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "米式蹴球倶楽部 レブルスの準決勝。対戦相手は早稲田バッカス。",
+    externalUrl: "https://www.instagram.com/p/DgrKf1mPr-P/",
+    lastUpdated: "2026-12-09",
+    isPublished: true
+  },
+  {
+    id: "evt-795",
+    title: "12月展「生々流転」",
+    date: "2026-12-21",
+    endDate: "2026-12-27",
+    startTime: "13:00",
+    endTime: "19:00",
+    location: "学生会館B202",
+    campus: "toyama",
+    organizer: "絵画会",
+    category: "culture",
+    scope: "circle",
+    orgId: "A-055",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "絵画会の12月の作品展。初日は15:00から、最終日は17:00まで。",
+    externalUrl: "https://www.instagram.com/p/DgowiwXk7Y9/",
+    lastUpdated: "2026-12-09",
+    isPublished: true
   }
 ];
 
