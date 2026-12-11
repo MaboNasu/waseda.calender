@@ -97,7 +97,9 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [
         "wasedarugby_1918|全国大学ラグビーフットボール選手権大会 3回戦 早稲田大学 vs 流通経済大学|2026-12-13|14:00|ホンダヒート・グリーンスタジアム||https://www.instagram.com/p/DguU5d1hGGJ/|＜12月13日(日)＞ ホンダヒート・グリーンスタジアム 開場時間：10:30 ◆全国大学ラグビーフットボール選手権大会 3回戦 早稲田大学 vs 流通経済大学 ⏰ 14:00K.O.|本人"
-      ]
+      ],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda_baseball",
@@ -650,6 +652,16 @@
       "postUrl": "https://www.instagram.com/mplus_waseda/",
       "proposedAt": "2026-12-07",
       "pendingLines": []
+    },
+    {
+      "account": "wasedamlax",
+      "orgId": "T-010",
+      "name": "早稲田大学ラクロス部(男子)",
+      "postUrl": "https://www.instagram.com/p/DgxFtcYht5B/",
+      "proposedAt": "2026-12-11",
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     }
   ]
 }
