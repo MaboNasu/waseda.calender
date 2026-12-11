@@ -985,7 +985,7 @@
         "theater",
         "culture"
       ],
-      "url": "https://www.waseda.jp/culture/dramakan/schedule",
+      "url": "https://www.waseda.jp/culture/dramakan/performance",
       "lastChecked": "2026-12-11T08:43:01.062Z",
       "contentHash": "cd892f8e59cbe2cd556e496e525db78d7cdfb8cc2ede67db8fbc9db3225fa4cf",
       "notes": "演劇公演情報。日時・会場・予約URLまで構造化されているケースが多く情報品質が高い。",
