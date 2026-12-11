@@ -23,7 +23,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TODAY=$(TZ=Asia/Tokyo date +%F)
+          # GitHub の定期実行は数時間遅れることがある（11:10 予定が深夜に動いた例あり）。
+          # 日本時間の10時より前に動いたときは、前日分の成否を確かめる（その日の更新はまだ始まっていないため）
+          HOUR=$(TZ=Asia/Tokyo date +%-H)
+          if [ "$HOUR" -lt 10 ]; then TODAY=$(TZ=Asia/Tokyo date -d yesterday +%F); else TODAY=$(TZ=Asia/Tokyo date +%F); fi
           DATE=$(node -e "console.log(require('./scripts/daily-cycle-status.json').date||'')")
           STATE=$(node -e "console.log(require('./scripts/daily-cycle-status.json').state||'')")
           NOTE=$(node -e "console.log(require('./scripts/daily-cycle-status.json').note||'')")
@@ -34,7 +37,7 @@ jobs:
             if [ -n "$OPEN" ]; then gh issue close "$OPEN" --comment "$TODAY の更新は成功しました。自動で閉じます。"; fi
             exit 0
           fi
-          BODY="$TODAY 11時の時点で、今日の自動更新が成功していません。
+          BODY="$TODAY の自動更新が成功していません（確認時刻 $(TZ=Asia/Tokyo date "+%m/%d %H:%M")）。
 
           - 最後の記録: 日付 ${DATE:-なし} / 状態 ${STATE:-なし} / メモ ${NOTE:-なし}
           - よくある原因: 定期実行が止まっている（claude.ai の「定期実行」で Waseda Calendar サイト更新 が有効か）、実行中に失敗した（状態が failed）
