@@ -129,13 +129,21 @@ function main() {
 
   // 6. Instagram アカウントと団体の対応（Instagram 収集で主催を特定できなかったアカウント）
   const IG = require('./instagram-accounts');
-  const props = IG.undecided().sort((x, y) => (y.pendingLines.length - x.pendingLines.length) || x.proposedAt.localeCompare(y.proposedAt));
+  // 運営者が「保留」にした候補（hold: true）は、取り込み待ちの投稿が新しく溜まったものだけ再提示する（理由を添える）
+  const allUndecided = IG.undecided();
+  const held = allUndecided.filter((p) => p.hold);
+  const props = allUndecided.filter((p) => !p.hold || p.pendingLines.length > 0)
+    .sort((x, y) => (y.pendingLines.length - x.pendingLines.length) || x.proposedAt.localeCompare(y.proposedAt));
   const sec6 = ['', '## 6. Instagram アカウントと団体の対応（目安10分）',
     '# Instagram 収集で、投稿したアカウントがどの団体のものか分からずに取り込めなかったもの（取り込み待ちのあるものが先）と、フォロー中のアカウントのうち名前や公式サイトのリンクから団体が分かりそうなもの（根拠の欄がプロフィールや公式サイトのURL）。',
     '# OK＝このアカウントをその団体（主催名）の公式アカウントとして登録する（以後、本文に主催名がなくても照合で主催を確認済みにできる）／NG＝登録しない。',
     '# 違う団体だと分かるときは NG にして、行の最後に「→ 正しい団体」を書く。',
     '# 形式: 判断|アカウント|団体ID（団体一覧にないときは -）|団体名・主催名|根拠の投稿|取り込み待ちの候補'];
-  for (const x of props.slice(0, MAP_LIMIT)) sec6.push(`   |${x.account}|${x.orgId || '-'}|${x.name}|${x.postUrl}|${x.pendingLines.length}件`);
+  for (const x of props.slice(0, MAP_LIMIT)) {
+    const why = x.hold ? `（保留中: ${x.holdReason || '理由なし'}）` : (x.evidence ? `（根拠: ${x.evidence}）` : '');
+    sec6.push(`   |${x.account}|${x.orgId || '-'}|${x.name}|${x.postUrl}|${x.pendingLines.length}件${why}`);
+  }
+  if (held.length) sec6.push(`# 保留中 ${held.length}件（理由は scripts/instagram-account-proposals.json の holdReason。新しい根拠が見つかったら hold を外して候補に戻す）`);
   if (props.length > MAP_LIMIT) sec6.push(`# ほか ${props.length - MAP_LIMIT}件は来週以降`);
   if (!props.length) sec6.push('# 候補はありません');
 
