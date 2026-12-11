@@ -79,7 +79,9 @@
       "name": "早稲田大学弓道部",
       "postUrl": "https://www.waseda-kyudo.net/game2026/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda.univ.afc",
@@ -87,7 +89,9 @@
       "name": "早稲田大学ア式蹴球部",
       "postUrl": "https://www.waseda-afc.jp/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "wasedarugby_1918",
@@ -107,7 +111,9 @@
       "name": "早稲田大学野球部",
       "postUrl": "http://www.wasedabbc.org/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda_tennis_team",
@@ -115,7 +121,9 @@
       "name": "早稲田大学庭球部",
       "postUrl": "https://www.wasedatennis.net/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda_weightlifting",
@@ -123,7 +131,9 @@
       "name": "早稲田大学ウエイトリフティング部",
       "postUrl": "https://www.waseda-wl.com/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "freeway_music",
@@ -131,7 +141,10 @@
       "name": "フリーウェイミュージック",
       "postUrl": "https://www.instagram.com/freeway_music/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "musicfanclub_waseda",
@@ -139,7 +152,10 @@
       "name": "ミュージックファンクラブ (MFC)",
       "postUrl": "https://www.instagram.com/musicfanclub_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "modern_music_troop",
@@ -147,7 +163,10 @@
       "name": "Modern Music Troop (MMT)",
       "postUrl": "https://www.instagram.com/modern_music_troop/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "wfs_waseda",
@@ -155,7 +174,10 @@
       "name": "Waseda Folksong Society（WFS)",
       "postUrl": "https://www.instagram.com/wfs_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "rocksteadywaseda",
@@ -163,7 +185,9 @@
       "name": "ROCK STEADY WASEDA",
       "postUrl": "https://www.instagram.com/rocksteadywaseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "owarai_pop3",
@@ -171,7 +195,9 @@
       "name": "ＰＯＰ３",
       "postUrl": "https://www.instagram.com/owarai_pop3/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "wammusical",
@@ -179,7 +205,10 @@
       "name": "WAM",
       "postUrl": "https://www.instagram.com/wammusical/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "NG",
+      "decidedAt": "2026-12-11",
+      "note": "XのIDとの取り違え（運営者確認 2026-12-11）"
     },
     {
       "account": "waseda_yoseken",
@@ -187,7 +216,10 @@
       "name": "早稲田寄席演芸研究会",
       "postUrl": "https://www.instagram.com/waseda_yoseken/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "odorisamurai",
@@ -195,7 +227,9 @@
       "name": "踊り侍",
       "postUrl": "https://www.instagram.com/odorisamurai/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda_karuta",
@@ -203,7 +237,9 @@
       "name": "かるた会",
       "postUrl": "https://www.instagram.com/waseda_karuta/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda_shogi_club",
@@ -211,7 +247,9 @@
       "name": "将棋部",
       "postUrl": "https://www.instagram.com/waseda_shogi_club/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "wtts.official",
@@ -219,7 +257,9 @@
       "name": "卓球同好会(WTTS)",
       "postUrl": "https://www.instagram.com/wtts.official/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "wander_cycling",
@@ -227,7 +267,9 @@
       "name": "ワンダーサイクリング同好会",
       "postUrl": "https://www.instagram.com/wander_cycling/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda_aikidokai",
@@ -235,7 +277,10 @@
       "name": "合気道会",
       "postUrl": "https://www.instagram.com/waseda_aikidokai/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_seishinkai",
@@ -243,7 +288,10 @@
       "name": "空手道誠心会",
       "postUrl": "https://www.instagram.com/waseda_seishinkai/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "sugarski.insta",
@@ -251,7 +299,9 @@
       "name": "スガ・スキークラブ",
       "postUrl": "https://www.instagram.com/sugarski.insta/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda_waterski",
@@ -259,7 +309,9 @@
       "name": "早稲田大学水上スキー部",
       "postUrl": "https://www.instagram.com/waseda_waterski/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "orange_waseda",
@@ -267,7 +319,10 @@
       "name": "オレンジテニスクラブ",
       "postUrl": "https://www.instagram.com/orange_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "本アカウントを特定できない",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "complexrugbyteam",
@@ -275,7 +330,9 @@
       "name": "こんぷれっくすラグビーチーム",
       "postUrl": "https://www.instagram.com/complexrugbyteam/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "anchor_holic",
@@ -283,7 +340,10 @@
       "name": "アンカー・バレーボールクラブ",
       "postUrl": "https://www.instagram.com/anchor_holic/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "munchenhandball",
@@ -291,7 +351,10 @@
       "name": "ミュンヘンハンドボール同好会",
       "postUrl": "https://www.instagram.com/munchenhandball/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_boukukai",
@@ -299,7 +362,9 @@
       "name": "防具空手道会",
       "postUrl": "https://www.instagram.com/waseda_boukukai/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "montblancskiclub",
@@ -307,7 +372,10 @@
       "name": "モンブラン スキークラブ",
       "postUrl": "https://www.instagram.com/montblancskiclub/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "basic_ski_club",
@@ -315,7 +383,10 @@
       "name": "ベーシック・スキークラブ",
       "postUrl": "https://www.instagram.com/basic_ski_club/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_ballers",
@@ -323,7 +394,9 @@
       "name": "WASEDA BALLERS",
       "postUrl": "https://www.instagram.com/waseda_ballers/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "divingram_ankou",
@@ -331,7 +404,9 @@
       "name": "スキューバダイビングチームあんこう",
       "postUrl": "https://www.instagram.com/divingram_ankou/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "waseda_honjin",
@@ -339,7 +414,10 @@
       "name": "早稲田大学弓道サークル本陣",
       "postUrl": "https://www.instagram.com/waseda_honjin/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_basketball_bigbears",
@@ -347,7 +425,10 @@
       "name": "早稲田大学バスケットボール部",
       "postUrl": "https://www.instagram.com/waseda_basketball_bigbears/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "NG",
+      "decidedAt": "2026-12-11",
+      "note": "女子部の公式アカウントのため、T-006（バスケットボール部）への対応づけとしてはNG（運営者確認 2026-12-11）"
     },
     {
       "account": "waseda_sumo",
@@ -355,7 +436,10 @@
       "name": "早稲田大学相撲部",
       "postUrl": "https://www.instagram.com/waseda_sumo/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "大学公式に記載の @wasedasumo は旧ID、現行は候補のID（運営者確認）"
     },
     {
       "account": "wasedalax_redbats",
@@ -373,7 +457,10 @@
       "name": "早稲田大学準硬式野球部",
       "postUrl": "https://www.instagram.com/waseda_junko/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_guardian",
@@ -381,7 +468,10 @@
       "name": "ザ・ワセダ・ガーディアン",
       "postUrl": "https://www.instagram.com/waseda_guardian/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_shienkai",
@@ -389,7 +479,10 @@
       "name": "早慶戦支援会",
       "postUrl": "https://www.instagram.com/waseda_shienkai/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "大学公式の表記 @waseda_shiankai との不一致を確認する",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_bussei",
@@ -397,7 +490,10 @@
       "name": "佛教青年会",
       "postUrl": "https://www.instagram.com/waseda_bussei/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda.kgk",
@@ -405,7 +501,10 @@
       "name": "キリスト者学生会(K.G.K.)",
       "postUrl": "https://www.instagram.com/waseda.kgk/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "yubenkai_1902",
@@ -413,7 +512,9 @@
       "name": "雄弁会",
       "postUrl": "https://www.instagram.com/yubenkai_1902/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "misw.info",
@@ -421,7 +522,10 @@
       "name": "経営情報学会(MISW)",
       "postUrl": "https://www.instagram.com/misw.info/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "hoshikai.waseda",
@@ -429,7 +533,10 @@
       "name": "鵬志会",
       "postUrl": "https://www.instagram.com/hoshikai.waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_bbk",
@@ -437,7 +544,10 @@
       "name": "早稲田大学広域BBS会",
       "postUrl": "https://www.instagram.com/waseda_bbk/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "NG",
+      "decidedAt": "2026-12-11",
+      "note": "取り違え（運営者確認 2026-12-11）。正しくは @wasedakoikibbskai の可能性（別の候補として登録）"
     },
     {
       "account": "aozora_children2",
@@ -445,7 +555,9 @@
       "name": "青空子ども会Ⅱ",
       "postUrl": "https://www.instagram.com/aozora_children2/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "wasedarail",
@@ -453,7 +565,10 @@
       "name": "鉄道研究会(WRC)",
       "postUrl": "https://www.instagram.com/wasedarail/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_shodou",
@@ -461,7 +576,9 @@
       "name": "書道会",
       "postUrl": "https://www.instagram.com/waseda_shodou/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "w_biken",
@@ -469,7 +586,10 @@
       "name": "美術研究創作会",
       "postUrl": "https://www.instagram.com/w_biken/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_arukou",
@@ -477,7 +597,10 @@
       "name": "歩行会",
       "postUrl": "https://www.instagram.com/waseda_arukou/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "banzaidoumei",
@@ -485,7 +608,9 @@
       "name": "早稲田大学バンザイ同盟",
       "postUrl": "https://www.instagram.com/banzaidoumei/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "forward.waseda",
@@ -493,7 +618,10 @@
       "name": "早稲田大学株式投資サークルForward",
       "postUrl": "https://www.instagram.com/forward.waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "sunflowerwaseda",
@@ -501,7 +629,10 @@
       "name": "ひまわり子ども会",
       "postUrl": "https://www.instagram.com/sunflowerwaseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "WAVOCページ（/inst/wavoc/news/2020/04/01/5313/）の団体情報に「Instagram: sunflowerwaseda」と記載あり（2026-12-11 再確認）"
     },
     {
       "account": "waseda_glow",
@@ -509,7 +640,10 @@
       "name": "GLOW",
       "postUrl": "https://www.instagram.com/waseda_glow/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseneko_1999",
@@ -517,7 +651,9 @@
       "name": "地域猫の会（わせねこ）",
       "postUrl": "https://www.instagram.com/waseneko_1999/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "licensegetters",
@@ -525,7 +661,10 @@
       "name": "資格ゲッターズ",
       "postUrl": "https://www.instagram.com/licensegetters/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "wsd.gakushokuken",
@@ -533,7 +672,9 @@
       "name": "学食研究会",
       "postUrl": "https://www.instagram.com/wsd.gakushokuken/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "walkin_waseda",
@@ -541,7 +682,10 @@
       "name": "Walkin'",
       "postUrl": "https://www.instagram.com/walkin_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "大学公式の表記 @walkin_pr と同一か確認する",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "waseda_winc",
@@ -549,7 +693,10 @@
       "name": "コンピュータ研究会・WINC",
       "postUrl": "https://www.instagram.com/waseda_winc/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "候補と不一致。winc2027 のプロフィールに「X: @waseda_winc」とあり、waseda_winc は X のIDの可能性",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "robostep_waseda",
@@ -557,7 +704,10 @@
       "name": "早稲田大学ＲＯＢＯＳＴＥＰ",
       "postUrl": "https://www.instagram.com/robostep_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "アカウントの存在が未確認",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "ubc_waseda",
@@ -565,7 +715,9 @@
       "name": "ＵＢＣ",
       "postUrl": "https://www.instagram.com/ubc_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "soudaiomnibus",
@@ -573,7 +725,10 @@
       "name": "オムニバス",
       "postUrl": "https://www.instagram.com/soudaiomnibus/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "katzwei_waseda",
@@ -581,7 +736,10 @@
       "name": "KatZwei",
       "postUrl": "https://www.instagram.com/katzwei_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "tonsoku2013",
@@ -589,7 +747,10 @@
       "name": "Tonsoku",
       "postUrl": "https://www.instagram.com/tonsoku2013/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "infinity_waseda",
@@ -597,7 +758,10 @@
       "name": "早稲田大学ジャグリングサークル～infinitｙ～",
       "postUrl": "https://www.instagram.com/infinity_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "atom.c.wt",
@@ -605,7 +769,10 @@
       "name": "アトム通貨実行委員会 早稲田・高田馬場支部",
       "postUrl": "https://www.instagram.com/atom.c.wt/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "jonnobiclub_official",
@@ -613,7 +780,9 @@
       "name": "まつだい早稲田じょんのびクラブ",
       "postUrl": "https://www.instagram.com/jonnobiclub_official/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "momokyun.waseda",
@@ -621,7 +790,10 @@
       "name": "ももキュン☆",
       "postUrl": "https://www.instagram.com/momokyun.waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "new.waseda",
@@ -629,7 +801,10 @@
       "name": "NEW (Next Entrepreneurs Waseda)",
       "postUrl": "https://www.instagram.com/new.waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "little_yangon_project",
@@ -637,7 +812,9 @@
       "name": "リトルヤンゴンプロジェクト",
       "postUrl": "https://www.instagram.com/little_yangon_project/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "ryokuhoukai_waseda",
@@ -645,7 +822,10 @@
       "name": "緑法会",
       "postUrl": "https://www.instagram.com/ryokuhoukai_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "hold": true,
+      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdAt": "2026-12-11"
     },
     {
       "account": "mplus_waseda",
@@ -653,7 +833,9 @@
       "name": "早大M+",
       "postUrl": "https://www.instagram.com/mplus_waseda/",
       "proposedAt": "2026-12-07",
-      "pendingLines": []
+      "pendingLines": [],
+      "decision": "OK",
+      "decidedAt": "2026-12-11"
     },
     {
       "account": "wasedamlax",
@@ -664,6 +846,44 @@
       "pendingLines": [],
       "decision": "OK",
       "decidedAt": "2026-12-11"
+    },
+    {
+      "account": "wasedakoikibbskai",
+      "orgId": "A-037",
+      "name": "早稲田大学広域BBS会",
+      "postUrl": "https://www.instagram.com/wasedakoikibbskai/",
+      "proposedAt": "2026-12-11",
+      "pendingLines": [],
+      "evidence": "運営者の根拠パックv2で提示。2026-12-11 にプロフィールを確認：表示名「早稲田大学広域BBS会」、自己紹介に「早大公認サークル」、投稿29件"
+    },
+    {
+      "account": "winc2027",
+      "orgId": "C-047",
+      "name": "コンピュータ研究会・WINC",
+      "postUrl": "https://www.winc.ne.jp/",
+      "proposedAt": "2026-12-11",
+      "pendingLines": [],
+      "evidence": "団体の公式サイト winc.ne.jp の「公式Instagram」のリンク先（運営者確認）。2026-12-11 のプロフィール：表示名「情報技術研究会WINC」、学生会館E731・winc.ne.jp・「X: @waseda_winc」の記載。投稿0件。もう1つの候補 wasedule は、わせジュール（時間割アプリ）のアカウントで団体のものではない"
+    },
+    {
+      "account": "waseda__bigbearsbb",
+      "orgId": "T-006",
+      "name": "早稲田大学バスケットボール部",
+      "postUrl": "https://www.instagram.com/waseda__bigbearsbb/",
+      "proposedAt": "2026-12-11",
+      "pendingLines": [],
+      "evidence": "運営者の確認で男子部の公式アカウント。T-006 は男女をまとめた団体のため、男女を分けるかの判断待ち（女子部は waseda_basketball_bigbears）"
+    },
+    {
+      "account": "wam_musical",
+      "orgId": "C-097",
+      "name": "WAM",
+      "postUrl": "https://www.waseda.jp/",
+      "proposedAt": "2026-12-11",
+      "pendingLines": [],
+      "decision": "NG",
+      "decidedAt": "2026-12-11",
+      "note": "2019年の waseda.jp の記載のみが根拠。2026-12-11 にプロフィールを開いたところ「このページはご利用いただけません」で、アカウントが存在しない。WAM の現行アカウントは不明"
     }
   ]
 }

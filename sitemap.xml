@@ -5545,6 +5545,11 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://wasedacalendar.com/org/C-030.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://wasedacalendar.com/org/C-032.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
@@ -6191,6 +6196,11 @@
   </url>
   <url>
     <loc>https://wasedacalendar.com/org/C-263.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://wasedacalendar.com/org/C-264.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
