@@ -308,7 +308,7 @@ function regradeChanged(r, ev, changed) {
   r.codes = gateCodes(probs);
   if (ignored.length) r.notes.push(`変えていない項目は照合の対象外（出典で見つからなかったもの: ${ignored.join('／')}）`);
   if (probs.length) { r.gate = 'C'; return r; }
-  r.gate = (!ev.startTime && !ev.allDay) || (!ev.location && ev.campus !== 'online') ? 'B' : 'A';
+  r.gate = ev.scope !== 'schedule' && ((!ev.startTime && !ev.allDay) || (!ev.location && ev.campus !== 'online')) ? 'B' : 'A';
   r.changedOnly = true;
   return r;
 }
@@ -343,7 +343,8 @@ async function verifyEvent(ev, ctx) {
       : { ok: false, code: 'mismatch', reason: `開始時刻 ${ev.startTime} が${inBlock ? 'このイベントの記載に' : '出典に'}書かれていない` }),
     venue: venueCheck(ev.location, block, ctx.dict),
     organizer: organizerCheck(ev, block, urls, ctx.orgById, ctx.dict),
-    fee: feeCheck(ev, block),
+    // 学事日程（scope:"schedule"）の料金は運営者決定（2026-12-11）で慣行の free／無料。出典に料金欄がないので照合しない
+    fee: ev.scope === 'schedule' ? { ok: null } : feeCheck(ev, block),
   };
   // 団体の公式アカウント自身の投稿なら、投稿者＝主催とみなす（docs/AUTOMATION_RULES.md 3章）。
   // 対応表（organizations.js の instagramUrl・instagram-accounts.json）にあるアカウントだけ。他団体の紹介投稿は除く
@@ -366,8 +367,9 @@ async function verifyEvent(ev, ctx) {
   result.codes = gateCodes(result._p || []);
   delete result._p;
   if (result.problems.length) return result;
-  const missingCore = !ev.startTime && !ev.allDay ? ['開始時刻'] : [];
-  if (!ev.location && ev.campus !== 'online') missingCore.push('会場');
+  // 学事日程は時刻・会場を持たない（events.js の説明のとおり終日扱い）ので、欠けとして数えない
+  const missingCore = ev.scope === 'schedule' ? [] : !ev.startTime && !ev.allDay ? ['開始時刻'] : [];
+  if (ev.scope !== 'schedule' && !ev.location && ev.campus !== 'online') missingCore.push('会場');
   result.gate = missingCore.length ? 'B' : 'A';
   if (missingCore.length) result.notes.push(`${missingCore.join('・')}がデータにない（欠けているだけ）`);
   return result;

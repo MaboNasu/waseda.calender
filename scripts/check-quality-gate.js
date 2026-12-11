@@ -306,6 +306,14 @@ test('SNS優先順位：加点・締切切れ除外・同じ団体1日1本', () 
   assert.strictEqual(r.ig.rec.length, 0); // Instagram は対応表にないので出さない
 });
 
+test('学事日程は料金・時刻・会場を照合せず、題名・日付・主催で A', async () => {
+  const V = require('./verify-event-sources');
+  const ev = { id: 'evt-9', title: '春季休業', date: '2027-02-03', location: '', campus: 'waseda', organizer: '早稲田大学', scope: 'schedule', feeType: 'free', feeText: '無料' };
+  const ctx = { dict: { venues: [], organizers: [] }, orgById: new Map(), evidence: { 'evt-9': { url: 'https://example.invalid/', text: '早稲田大学 大学暦 春季休業 ：2027年2月3日（水）～3月31日（水）' } }, cache: new Map() };
+  const r = await V.verifyEvent(ev, ctx);
+  assert.strictEqual(r.gate, 'A', JSON.stringify(r.problems));
+});
+
 (async () => {
   for (const t of tests) {
     try {
