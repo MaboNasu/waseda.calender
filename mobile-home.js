@@ -895,6 +895,11 @@
 
   function onOverlayClick(e) {
     const t = e.target;
+    const eventLink = t.closest('a[href*="/event/"]');
+    if (eventLink) {
+      const m = String(eventLink.getAttribute('href') || '').match(/\/event\/(evt-\d+)\.html/);
+      if (m) track('mh_result_click', { event_id: m[1], surface: state.overlay || 'agenda' });
+    }
     if (t === overlayEl || t.closest('[data-close]')) { closeOverlay(); return; }
     const cat = t.closest('[data-cat]');
     if (cat) {
@@ -1122,6 +1127,7 @@
     state.active = true;
     doc.body.classList.add('mh-active');
     rootEl.hidden = false;
+    track('mh_ui_view', { variant: 'mobile_v2' });
     const today = todayStr();
     state.from = today;
     state.to = addDays(today, MH_CONST.INITIAL_DAYS);

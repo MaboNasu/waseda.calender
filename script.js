@@ -501,6 +501,18 @@ function trackEvent(eventName, params) {
   }
 }
 
+/** Do not send free-text queries to GA4: they may include personal information.
+ * Track only coarse filter usage; visit outcomes use existing event_* events. */
+function trackCalendarSearchApply() {
+  const active = ['scope','category','target','campus','feeType','keyword']
+    .filter(key => Boolean(activeFilters[key])).length;
+  trackEvent('event_search_apply', {
+    search_surface: 'calendar',
+    has_keyword: Boolean(activeFilters.keyword),
+    active_filter_count: active
+  });
+}
+
 /** XSS防止エスケープ */
 function escapeHtml(str) {
   if (str === null || str === undefined) return '';
@@ -1882,10 +1894,10 @@ function setupFilters() {
   const resetBtn    = document.getElementById('filter-reset');
   const keywordInput = document.getElementById('filter-keyword');
 
-  if (applyBtn)     applyBtn.addEventListener('click', () => { readFilters(); renderAll(); });
+  if (applyBtn)     applyBtn.addEventListener('click', () => { readFilters(); trackCalendarSearchApply(); renderAll(); });
   if (resetBtn)     resetBtn.addEventListener('click', resetFilters);
   if (keywordInput) keywordInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') { readFilters(); renderAll(); }
+    if (e.key === 'Enter') { readFilters(); trackCalendarSearchApply(); renderAll(); }
   });
 }
 

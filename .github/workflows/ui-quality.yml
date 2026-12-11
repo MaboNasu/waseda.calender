@@ -16,6 +16,8 @@ on:
       - 'scripts/generate-sitemap.js'
       - 'scripts/check-scale-ui.js'
       - 'scripts/check-home-sections.js'
+      - 'scripts/check-analytics-contract.js'
+      - 'docs/SEO_MEASUREMENT_PLAN.md'
       - 'scripts/check-seo-links.js'
       - 'scripts/generate-results-preview.js'
       - 'scripts/check-event-data.js'
@@ -42,6 +44,8 @@ on:
       - 'scripts/generate-sitemap.js'
       - 'scripts/check-scale-ui.js'
       - 'scripts/check-home-sections.js'
+      - 'scripts/check-analytics-contract.js'
+      - 'docs/SEO_MEASUREMENT_PLAN.md'
       - 'scripts/check-seo-links.js'
       - 'scripts/generate-results-preview.js'
       - 'scripts/check-event-data.js'
@@ -97,6 +101,9 @@ jobs:
 
       - name: Check scale UI regressions
         run: node scripts/check-scale-ui.js
+
+      - name: Verify GA4 event contract and privacy
+        run: node scripts/check-analytics-contract.js
 
       - name: Check home event classification
         run: node scripts/check-home-sections.js
