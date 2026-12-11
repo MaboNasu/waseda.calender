@@ -5,7 +5,8 @@
  * 一括登録しています。まだ実際にイベント掲載依頼をしていない団体も含めて全件載っています
  * （早稲田の公認サークルを網羅した一覧として見せるため）。加えて、末尾に体育各部22団体
  * （id: T系列。公認サークルとは別の登録区分だが、サイト上は「公認団体」として一体的に見せている）
- * を追加しているため、配列全体としては504団体になります。「掲載中」バッジは
+ * を追加しているため、配列全体としては504団体になります（2026-12-11、運営者の判断でバスケットボール部の女子部を
+ * T-023 として分けたため505団体。T-006 は男子部として使う）。「掲載中」バッジは
  * relatedEventIds / events.js側のorgId経由で実際に紐づくイベント（開催予定・開催実績のいずれか）
  * があるかどうかで自動判定されます（organizations-page.js の getEventsForOrganization /
  * getPastEventsForOrganization を参照）。手動フラグではないため、イベントを追加するだけで
@@ -392,7 +393,7 @@ const ORGANIZATIONS = [
     genre: "その他",
     registrationType: "学生の会",
     description: "",
-    instagramUrl: "",
+    instagramUrl: "https://www.instagram.com/wasedakoikibbskai/",
     twitterUrl: "https://twitter.com/wasedabbs",
     guideUrl: "https://www.waseda.jp/inst/weekly/circleguide/detail/?id=3078",
     websiteUrl: "",
@@ -2926,7 +2927,7 @@ const ORGANIZATIONS = [
     genre: "講演",
     registrationType: "同好会",
     description: "",
-    instagramUrl: "",
+    instagramUrl: "https://www.instagram.com/winc2027/",
     twitterUrl: "https://twitter.com/winc_w",
     guideUrl: "https://www.waseda.jp/inst/weekly/circleguide/detail/?id=3289",
     websiteUrl: "https://www.winc.ne.jp/",
@@ -6869,7 +6870,7 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
+    instagramUrl: "https://www.instagram.com/waseda__bigbearsbb/",
     twitterUrl: "",
     guideUrl: "",
     websiteUrl: "https://waseda-basketball.com/schedule",
@@ -7097,6 +7098,20 @@ const ORGANIZATIONS = [
     twitterUrl: "",
     guideUrl: "",
     websiteUrl: "https://www.waseda-wl.com/",
+    relatedEventIds: []
+  },
+  {
+    id: "T-023",
+    name: "早稲田大学バスケットボール部(女子)",
+    nameKana: "わせだだいがくばすけっとぼーるぶ(じょし)",
+    alphabetName: "",
+    genre: "体育各部",
+    registrationType: "体育各部",
+    description: "",
+    instagramUrl: "https://www.instagram.com/waseda_basketball_bigbears/",
+    twitterUrl: "",
+    guideUrl: "",
+    websiteUrl: "",
     relatedEventIds: []
   }
 ];
