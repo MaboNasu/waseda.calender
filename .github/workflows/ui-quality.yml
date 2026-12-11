@@ -11,9 +11,13 @@ on:
       - 'org/**'
       - 'scripts/generate-event-pages.js'
       - 'scripts/generate-org-pages.js'
+      - 'organizations.html'
+      - 'results.html'
       - 'scripts/generate-sitemap.js'
       - 'scripts/check-scale-ui.js'
       - 'scripts/check-home-sections.js'
+      - 'scripts/check-seo-links.js'
+      - 'scripts/generate-results-preview.js'
       - 'scripts/check-event-data.js'
       - 'scripts/check-quality-gate.js'
       - 'scripts/verify-event-sources.js'
@@ -32,9 +36,13 @@ on:
       - 'org/**'
       - 'scripts/generate-event-pages.js'
       - 'scripts/generate-org-pages.js'
+      - 'organizations.html'
+      - 'results.html'
       - 'scripts/generate-sitemap.js'
       - 'scripts/check-scale-ui.js'
       - 'scripts/check-home-sections.js'
+      - 'scripts/check-seo-links.js'
+      - 'scripts/generate-results-preview.js'
       - 'scripts/check-event-data.js'
       - 'scripts/check-quality-gate.js'
       - 'scripts/verify-event-sources.js'
@@ -131,6 +139,8 @@ jobs:
           node scripts/generate-event-pages.js
           node scripts/generate-org-pages.js
           node scripts/generate-sitemap.js
+          node scripts/generate-results-preview.js
+          node scripts/check-seo-links.js
 
       - name: Validate regenerated output
         run: |

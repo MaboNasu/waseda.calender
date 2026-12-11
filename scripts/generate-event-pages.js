@@ -290,11 +290,34 @@ function jsonLdScriptSafe(obj) {
   return JSON.stringify(obj).replace(/</g, '\\u003c');
 }
 
+/** Static related links; the browser replaces this content with existing related cards. */
+function renderRelatedEventLinks(ev, published) {
+  const today = todayStrJST();
+  const candidates = published.filter(other => {
+    if (other.id === ev.id || other.scope !== ev.scope) return false;
+    const sameOrg = (ev.orgId && other.orgId && ev.orgId === other.orgId) ||
+      (ev.organizer && other.organizer && ev.organizer === other.organizer);
+    const gap = Math.abs(Date.parse(other.date) - Date.parse(ev.date)) / 86400000;
+    return sameOrg || (ev.category === other.category && gap <= 30);
+  });
+  const upcoming = candidates.filter(other => getEventEnd(other) >= today);
+  const pool = upcoming.length ? upcoming : candidates;
+  const score = other => {
+    const sameOrg = (ev.orgId && other.orgId && ev.orgId === other.orgId) ||
+      (ev.organizer && other.organizer && ev.organizer === other.organizer);
+    const gap = Math.abs(Date.parse(other.date) - Date.parse(ev.date)) / 86400000;
+    return (sameOrg ? 100 : 0) + (ev.category === other.category ? 20 : 0) - gap / 5;
+  };
+  const choices = pool.sort((a,b) => score(b) - score(a) || a.date.localeCompare(b.date)).slice(0,4);
+  if (!choices.length) return '';
+  return `<nav class="related-events-section" aria-label="関連イベント"><h2 class="section-title">関連イベント</h2><ul>${choices.map(e => `<li><a href="/event/${encodeURIComponent(e.id)}.html">${escapeHtml(e.title)}（${escapeHtml(e.date)}）</a></li>`).join('')}</ul></nav>`;
+}
+
 /* ============================================================
    ページ生成
    ============================================================ */
 
-function renderEventPageHtml(ev, labelFns) {
+function renderEventPageHtml(ev, labelFns, publishedEvents) {
   const { categoryLabel, campusLabel, feeLabel, targetLabel } = labelFns;
   const pageUrl = buildEventPageUrl(ev);
   const pageTitle = `${escapeHtml(ev.title)} – Waseda Calendar`;
@@ -461,7 +484,7 @@ function renderEventPageHtml(ev, labelFns) {
       </a>
       <div id="event-detail" class="event-detail-page">${detailContent}
       </div>
-      <div id="event-related"></div>
+      <div id="event-related">${renderRelatedEventLinks(ev, publishedEvents)}</div>
     </div>
   </section>
 </main>
@@ -547,7 +570,7 @@ function main() {
     .forEach((name) => fs.unlinkSync(path.join(OUTPUT_DIR, name)));
 
   publishedEvents.forEach((ev) => {
-    const html = renderEventPageHtml(ev, labelFns);
+    const html = renderEventPageHtml(ev, labelFns, publishedEvents);
     fs.writeFileSync(path.join(OUTPUT_DIR, `${ev.id}.html`), html, 'utf8');
   });
 
