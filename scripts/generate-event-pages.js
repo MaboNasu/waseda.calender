@@ -290,6 +290,31 @@ function jsonLdScriptSafe(obj) {
   return JSON.stringify(obj).replace(/</g, '\\u003c');
 }
 
+/**
+ * Search Console pilot: enrich metadata for high-demand events, keeping visible
+ * source titles and event data unchanged. Distinguish repeated academic labels.
+ */
+const SEO_TITLE_PILOT_IDS = new Set([
+  'evt-449', 'evt-304', 'evt-438', 'evt-270', 'evt-503',
+  'evt-485', 'evt-457', 'evt-495', 'evt-496', 'evt-364'
+]);
+function buildSeoPageTitle(ev) {
+  const title = String(ev.title || 'イベント情報').trim();
+  if (ev.scope !== 'schedule' && !SEO_TITLE_PILOT_IDS.has(String(ev.id)))
+    return `${title} – Waseda Calendar`;
+  const parts = [title];
+  const org = String(ev.organizer || '').trim();
+  const alreadyHasYear = !!(ev.date && title.includes(ev.date.slice(0,4)));
+  if (ev.scope !== 'schedule' && org && !title.includes(org) && title.length <= 26 && !alreadyHasYear)
+    parts.push(org);
+  if (ev.date && (ev.scope === 'schedule' || !alreadyHasYear)) {
+    const partsOfDate = ev.date.split('-').map(Number);
+    if (partsOfDate.length === 3 && partsOfDate.every(Number.isFinite))
+      parts.push(`${partsOfDate[0]}年${partsOfDate[1]}月${partsOfDate[2]}日`);
+  }
+  return parts.join('｜') + ' – Waseda Calendar';
+}
+
 /* ============================================================
    ページ生成
    ============================================================ */
@@ -297,7 +322,7 @@ function jsonLdScriptSafe(obj) {
 function renderEventPageHtml(ev, labelFns) {
   const { categoryLabel, campusLabel, feeLabel, targetLabel } = labelFns;
   const pageUrl = buildEventPageUrl(ev);
-  const pageTitle = `${escapeHtml(ev.title)} – Waseda Calendar`;
+  const pageTitle = escapeHtml(buildSeoPageTitle(ev));
   const description = escapeHtml(buildOgDescription(ev));
   const jsonLd = jsonLdScriptSafe(buildEventJsonLd(ev, pageUrl, campusLabel));
   const ogImage = ogImageFor(ev);
