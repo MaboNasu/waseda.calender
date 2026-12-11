@@ -165,7 +165,7 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [],
       "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdReason": "公認ガイドの掲載はWebサイトとXのみ（運営者確認 2026-12-11）",
       "holdAt": "2026-12-11"
     },
     {
@@ -218,7 +218,7 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [],
       "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdReason": "公式YouTube・旧サイトともInstagramへのリンクなし（運営者確認 2026-12-11）",
       "holdAt": "2026-12-11"
     },
     {
@@ -278,9 +278,9 @@
       "postUrl": "https://www.instagram.com/waseda_aikidokai/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "現行の公式サイトで一致（@aiki_waseda ではない）（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "waseda_seishinkai",
@@ -342,7 +342,7 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [],
       "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdReason": "公認ガイドにInstagramへのリンクなし（運営者確認 2026-12-11）",
       "holdAt": "2026-12-11"
     },
     {
@@ -353,7 +353,7 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [],
       "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdReason": "公認ガイドの掲載はXのみ（運営者確認 2026-12-11）",
       "holdAt": "2026-12-11"
     },
     {
@@ -374,7 +374,7 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [],
       "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdReason": "公式サイトに投稿の埋め込みと@montblancskiclubの表記はあるが、プロフィールへの直接リンクなし（運営者確認 2026-12-11）",
       "holdAt": "2026-12-11"
     },
     {
@@ -458,9 +458,9 @@
       "postUrl": "https://www.instagram.com/waseda_junko/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "新歓用の waseda_junko_freshman とは別の本アカウント（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "waseda_guardian",
@@ -470,7 +470,7 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [],
       "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdReason": "根拠のBOOTH商品ページが404で未確認（運営者確認 2026-12-11）",
       "holdAt": "2026-12-11"
     },
     {
@@ -480,9 +480,9 @@
       "postUrl": "https://www.instagram.com/waseda_shienkai/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "大学公式の表記 @waseda_shiankai との不一致を確認する",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "大学公式記事の表記 @waseda_shiankai は誤記で、リンク先は候補どおり（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "waseda_bussei",
@@ -523,9 +523,9 @@
       "postUrl": "https://www.instagram.com/misw.info/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "公式ページのリンク先IDが一致（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "hoshikai.waseda",
@@ -534,9 +534,9 @@
       "postUrl": "https://www.instagram.com/hoshikai.waseda/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "新歓用の hoshikai.shinkan とは別の本アカウント（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "waseda_bbk",
@@ -598,9 +598,9 @@
       "postUrl": "https://www.instagram.com/waseda_arukou/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "公式ページのリンク先IDが一致（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "banzaidoumei",
@@ -620,7 +620,7 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [],
       "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
+      "holdReason": "公式サイトのドメインが名前解決できず未確認（運営者確認 2026-12-11）",
       "holdAt": "2026-12-11"
     },
     {
@@ -684,7 +684,7 @@
       "proposedAt": "2026-12-07",
       "pendingLines": [],
       "hold": true,
-      "holdReason": "大学公式の表記 @walkin_pr と同一か確認する",
+      "holdReason": "大学公式記事のリンク先は walkin_pr。候補との同一性が確認できるまで保留（運営者 2026-12-11）",
       "holdAt": "2026-12-11"
     },
     {
@@ -694,9 +694,9 @@
       "postUrl": "https://www.instagram.com/waseda_winc/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "候補と不一致。winc2027 のプロフィールに「X: @waseda_winc」とあり、waseda_winc は X のIDの可能性",
-      "holdAt": "2026-12-11"
+      "decision": "NG",
+      "decidedAt": "2026-12-11",
+      "note": "不一致（運営者確認 2026-12-11）。公式サイト側は winc2027、公認ガイド側は wasedule。waseda_winc は WINC の X のID"
     },
     {
       "account": "robostep_waseda",
@@ -726,9 +726,9 @@
       "postUrl": "https://www.instagram.com/soudaiomnibus/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "公式ページのリンク先IDが一致（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "katzwei_waseda",
@@ -737,9 +737,9 @@
       "postUrl": "https://www.instagram.com/katzwei_waseda/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "公式ページのリンク先IDが一致（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "tonsoku2013",
@@ -770,9 +770,9 @@
       "postUrl": "https://www.instagram.com/atom.c.wt/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "WAVOC公式PDFのQRコードの読み取りで一致（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "jonnobiclub_official",
@@ -791,9 +791,9 @@
       "postUrl": "https://www.instagram.com/momokyun.waseda/",
       "proposedAt": "2026-12-07",
       "pendingLines": [],
-      "hold": true,
-      "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "decision": "OK",
+      "decidedAt": "2026-12-11",
+      "note": "新歓用ではないことを確認（運営者が実ブラウザで確認 2026-12-11）"
     },
     {
       "account": "new.waseda",
@@ -856,7 +856,8 @@
       "pendingLines": [],
       "evidence": "運営者の根拠パックv2で提示。2026-12-11 にプロフィールを確認：表示名「早稲田大学広域BBS会」、自己紹介に「早大公認サークル」、投稿29件",
       "decision": "OK",
-      "decidedAt": "2026-12-11"
+      "decidedAt": "2026-12-11",
+      "note": "WAVOC公式PDFのQRコードの読み取りで一致（運営者 2026-12-11）"
     },
     {
       "account": "winc2027",
@@ -878,7 +879,8 @@
       "pendingLines": [],
       "evidence": "運営者の確認で男子部の公式アカウント。T-006 は男女をまとめた団体のため、男女を分けるかの判断待ち（女子部は waseda_basketball_bigbears）",
       "decision": "OK",
-      "decidedAt": "2026-12-11"
+      "decidedAt": "2026-12-11",
+      "note": "部の公式サイト「リンク集」で男子部=waseda__bigbearsbb、女子部=waseda_basketball_bigbears を確認（運営者 2026-12-11）"
     },
     {
       "account": "wam_musical",
@@ -900,7 +902,7 @@
       "pendingLines": [],
       "decision": "OK",
       "decidedAt": "2026-12-11",
-      "note": "女子部の公式アカウント（運営者確認）。2026-12-11 にバスケットボール部を男女で分け（案A）、新しい団体 T-023 に登録"
+      "note": "女子部の公式アカウント（運営者確認）。2026-12-11 にバスケットボール部を男女で分け（案A）、新しい団体 T-023 に登録／部の公式サイト「リンク集」で女子部のアカウントと確認（運営者 2026-12-11）"
     }
   ]
 }
