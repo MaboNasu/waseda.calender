@@ -15329,6 +15329,25 @@ const EVENTS = [
     externalUrl: "https://www.waseda.jp/inst/athletic/news/2026/12/03/62331/",
     lastUpdated: "2026-12-11",
     isPublished: true
+  },
+  {
+    id: "evt-818",
+    title: "TikTok Shop監修 ライブコマース 1日集中講座",
+    date: "2026-12-19",
+    startTime: "10:30",
+    endTime: "18:00",
+    location: "早稲田大学 西早稲田キャンパス 63号館 204・205会議室",
+    campus: "nishiwaseda",
+    organizer: "早稲田大学 国際理工学センター",
+    category: "lecture",
+    scope: "circle",
+    target: ["student"],
+    feeType: "free",
+    feeText: "無料",
+    description: "ライブコマースを1日で学ぶ講座。事前予約制（定員100名）で、早大生が主な対象です。他大学生・社会人も申込可能ですが、参加可否は申込内容の確認後に案内されます。",
+    externalUrl: "https://www.waseda.jp/inst/weekly/news/2026/12/11/151246/",
+    lastUpdated: "2026-12-12",
+    isPublished: true
   }
 ];
 
