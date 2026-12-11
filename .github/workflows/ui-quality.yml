@@ -19,6 +19,7 @@ on:
       - 'scripts/check-seo-links.js'
       - 'scripts/generate-results-preview.js'
       - 'scripts/check-event-data.js'
+      - 'scripts/check-seo-titles.js'
       - 'scripts/check-quality-gate.js'
       - 'scripts/verify-event-sources.js'
       - 'scripts/review-queue.js'
@@ -44,6 +45,7 @@ on:
       - 'scripts/check-seo-links.js'
       - 'scripts/generate-results-preview.js'
       - 'scripts/check-event-data.js'
+      - 'scripts/check-seo-titles.js'
       - 'scripts/check-quality-gate.js'
       - 'scripts/verify-event-sources.js'
       - 'scripts/review-queue.js'
@@ -141,6 +143,9 @@ jobs:
           node scripts/generate-sitemap.js
           node scripts/generate-results-preview.js
           node scripts/check-seo-links.js
+
+      - name: Verify SEO title pilot and academic dates
+        run: node scripts/check-seo-titles.js
 
       - name: Validate regenerated output
         run: |
