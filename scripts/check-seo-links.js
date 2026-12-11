@@ -10,7 +10,8 @@ const sitemap=read('sitemap.xml'),directory=read('organizations.html'),resultsHt
 const locs=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]),urlset=new Set(locs),errors=[];
 function check(v,m){if(!v)errors.push(m);}
 check(locs.length===urlset.size,'sitemap duplicate URL');
-check(locs.length===published.length+eligible.length+6,'sitemap URL count');
+// Seven public top-level pages currently appear in generate-sitemap.js.
+check(locs.length===published.length+eligible.length+7,'sitemap URL count');
 check(directory.includes('org-directory-generated:start'),'organization directory marker');
 for(const o of eligible){
  const url='/org/'+encodeURIComponent(o.id)+'.html',html=read('org/'+o.id+'.html');
