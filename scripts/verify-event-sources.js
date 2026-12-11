@@ -19,8 +19,10 @@
  *                                          "account": "投稿したアカウントID（Instagram）", "kind": "本人" か "紹介" } }
  *                           account が対応表（instagram-accounts.js）で主催団体のものなら、本文に主催名がなくても主催を確認済みとみなす。
  *                           このファイルはコミットしない（.verify-evidence/ に置く）。
- *     --apply               --changed-from と一緒に使う。新しく追加したイベントのうち B は非公開の
- *                           確認待ち（reviewStatus:"partial"）、C は非公開の確認待ち（reviewStatus:"pending"）にする。
+ *     --apply               --changed-from と一緒に使う。新しく追加したイベントのうち B は、開始時刻か会場の
+ *                           どちらか一方がデータにあり出典URL（externalUrl）があれば公開のまま残し（bPublished に今日の日付）、
+ *                           両方ないか出典URLがなければ非公開（reviewStatus:"partial"）にする（2026-12-11 運営者の決定）。
+ *                           C は非公開の確認待ち（reviewStatus:"pending"）にする。判定基準（A/B/C）は変えない。
  *                           既存イベントの変更が C のときは書き換えず、報告だけする（変更を戻すのは手順書の仕事）。
  *     --json                結果をJSONで出す
  *
@@ -371,6 +373,14 @@ async function verifyEvent(ev, ctx) {
   return result;
 }
 
+/** B のうち公開してよいもの：開始時刻か会場のどちらか一方はデータにあり、出典URLがある */
+function bPublishable(ev) {
+  if (!ev || !ev.externalUrl) return false;
+  const hasTime = Boolean(ev.startTime || ev.allDay);
+  const hasPlace = Boolean(ev.location || ev.campus === 'online');
+  return hasTime !== hasPlace;
+}
+
 // ---------- 対象の決定 ----------
 
 function eventsAtRef(ref) {
@@ -451,8 +461,17 @@ async function main() {
     if (!opt('--changed-from')) throw new Error('--apply は --changed-from と一緒に使います');
     let source = fs.readFileSync(EVENTS_PATH, 'utf8');
     const applied = [];
+    const today = todayJst();
+    const byId = new Map(events.map((e) => [e.id, e]));
+    const bPublished = [];
     for (const r of results) {
       if (r.kind !== 'new' || r.gate === 'A') continue;
+      if (r.gate === 'B' && bPublishable(byId.get(r.id))) {
+        // 一方だけ欠けた B は「時刻未定／会場未定」のまま公開する。SNS の候補にはならない（投稿準備は時刻・会場の両方が条件）
+        source = setEventField(source, r.id, 'bPublished', today);
+        bPublished.push(r.id);
+        continue;
+      }
       const status = r.gate === 'B' ? 'partial' : 'pending';
       const tag = r.gate === 'C' ? `[${r.codes.join(',')}] ` : '';
       const reason = tag + (r.gate === 'B' ? r.notes.join(' / ') : r.problems.join(' / '));
@@ -464,6 +483,7 @@ async function main() {
     loadEvents(source);
     fs.writeFileSync(EVENTS_PATH, source);
     report.applied = applied;
+    report.bPublished = bPublished;
     report.eventsSha256 = eventsSha256(source);
     fs.writeFileSync(REPORT_PATH, JSON.stringify(report, null, 2) + '\n');
   }
@@ -486,10 +506,11 @@ async function main() {
     console.log(`\n既存イベントの変更のうち ${changedC.length}件が出典で確認できません。docs/DAILY_CYCLE.md の手順4に従って、その変更を戻して確認待ちに回してください。`);
   }
   if (report.applied) console.log(`\n--apply: ${report.applied.length}件を非公開の確認待ちにしました（${report.applied.join('、')}）`);
+  if (report.bPublished && report.bPublished.length) console.log(`--apply: B のうち ${report.bPublished.length}件は一方だけ欠けているので公開しました（${report.bPublished.join('、')}。SNSには使わない）`);
 }
 
 if (require.main === module) {
   main().catch((err) => { console.error(err.message); process.exit(2); });
 }
 
-module.exports = { titleCheck, venueCheck, organizerCheck, nameVariants, containsDate, containsTime, feeCheck, verifyEvent, htmlToText };
+module.exports = { bPublishable, titleCheck, venueCheck, organizerCheck, nameVariants, containsDate, containsTime, feeCheck, verifyEvent, htmlToText };

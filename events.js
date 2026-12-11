@@ -61,10 +61,16 @@
  * reviewStatus（任意）/ reviewReason（任意）:
  *   出典との照合（scripts/verify-event-sources.js）で自動公開にならなかったイベントの状態。isPublished:false と組み合わせる。
  *   "pending"  … C判定。運営者の確認待ち（scripts/review-queue.js で1日10件まで提示）
- *   "partial"  … B判定。開始時刻か会場が欠けているだけ（試験期間中は非公開）
- *   "rejected" … 運営者が見送ったもの（同じものを再提案しないために残す）
+ *   "partial"  … B判定で、開始時刻と会場の両方が欠けているもの（または出典URLがないもの）。非公開
+ *   "rejected" … 運営者が見送ったもの（同じものを再提案しないために残す）。終了日を3日過ぎた pending/partial も
+ *                自動でこれになる（reviewReason が "[expired YYYY-MM-DD]" で始まる。scripts/review-queue.js expire）
  *   reviewReason はその理由（出典にない項目など）。運営者が OK すると両方とも消えて公開される。
  *   location・organizer・title の書き方は docs/EDITORIAL_RULES.md（翻訳しない・出典の表記のまま）。
+ *
+ * bPublished（任意・YYYY-MM-DD）:
+ *   B判定のうち、開始時刻か会場のどちらか一方だけが欠けていて出典URLがあるため「時刻未定／会場未定」のまま
+ *   公開したイベントに、公開した日を残す（2026-12-11 運営者の決定。docs/EDITORIAL_RULES.md 2章）。
+ *   scripts/verify-event-sources.js --apply が付ける。後から時刻・会場が埋まっても消さない（週次報告で数える）。
  *
  * imageUrl（任意）:
  *   検索結果の構造化データ（schema.org/Event）に使う画像URL。未指定の場合はサイト共通のOGP画像が使われる。
@@ -13735,8 +13741,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "気仙沼チームによる早稲田大学7号館マチェリア外スペースでのコラボ弁当販売。19・20日はワセダ食堂のコラボ弁当も販売。",
     externalUrl: "https://www.instagram.com/p/DfdcLZZmcDS/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「早稲田大学気仙沼チーム」が出典に書かれていない / 終了日 2026-11-20 が出典に書かれていない",
+    reviewStatus: "rejected",
+    reviewReason: "[expired 2026-12-11] [mismatch] 主催の「早稲田大学気仙沼チーム」が出典に書かれていない / 終了日 2026-11-20 が出典に書かれていない",
     lastUpdated: "2026-11-15",
     isPublished: false
   },
@@ -13757,8 +13763,8 @@ const EVENTS = [
     feeText: "団体移動 10,000円・個別移動 6,000円（現金）",
     description: "早稲田大学韓国人学生会(WUKSA)の2026年度下半期MT。1泊2日。申込制(先着60名、締切11/18(水)23:00)。",
     externalUrl: "https://www.instagram.com/p/DfzhjGmsDdB/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 日付 2026-11-28 が出典に書かれていない / 終了日 2026-11-29 が出典に書かれていない（出典がハングル表記の日付「11월28일」のため照合器が認識できない。タイトル・主催・会場・料金は11/20に新しい投稿URLで確認済み）",
+    reviewStatus: "rejected",
+    reviewReason: "[expired 2026-12-11] [mismatch] 日付 2026-11-28 が出典に書かれていない / 終了日 2026-11-29 が出典に書かれていない（出典がハングル表記の日付「11월28일」のため照合器が認識できない。タイトル・主催・会場・料金は11/20に新しい投稿URLで確認済み）",
     lastUpdated: "2026-11-20",
     isPublished: false
   },
@@ -13778,8 +13784,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学GWラグビークラブ(GWRC)による2026年度学生クラブ選手権。対 MRC。",
     externalUrl: "https://www.instagram.com/p/Dft-BWJkj_j/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「早稲田大学GWラグビークラブ」が出典に書かれていない",
+    reviewStatus: "rejected",
+    reviewReason: "[expired 2026-12-11] [mismatch] 主催の「早稲田大学GWラグビークラブ」が出典に書かれていない",
     lastUpdated: "2026-11-15",
     isPublished: false
   },
@@ -13934,8 +13940,8 @@ const EVENTS = [
     feeText: "観覧無料",
     description: "ももキュン☆によるパフォーマンス。11:55〜・14:10〜の2回。",
     externalUrl: "https://www.instagram.com/p/DfwxFkryzgO/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] タイトル「ももキュン☆ パフォーマンス」が出典にそのまま書かれていない / 開始時刻 11:55 が出典に書かれていない",
+    reviewStatus: "rejected",
+    reviewReason: "[expired 2026-12-11] [mismatch] タイトル「ももキュン☆ パフォーマンス」が出典にそのまま書かれていない / 開始時刻 11:55 が出典に書かれていない",
     lastUpdated: "2026-11-20",
     isPublished: false
   },
@@ -14150,8 +14156,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "陶芸部稲穂窯の12月展。日々の暮らしを少し特別にする器を展示。12/4は16:30まで。",
     externalUrl: "https://www.instagram.com/p/DgIMkmDzVCv/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「陶芸部 稲穂窯」が出典に書かれていない",
+    reviewStatus: "rejected",
+    reviewReason: "[expired 2026-12-11] [mismatch] 主催の「陶芸部 稲穂窯」が出典に書かれていない",
     lastUpdated: "2026-11-27",
     isPublished: false
   },
@@ -14170,10 +14176,9 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "エレクトーンサークルAUGMENTの創立40周年記念コンサート。出演者や開演時間は後日発表予定。",
     externalUrl: "https://www.instagram.com/p/DgFayMjMrwk/",
-    reviewStatus: "partial",
-    reviewReason: "開始時刻が出典にない（試験中の非公開）",
-    lastUpdated: "2026-12-07",
-    isPublished: false
+    bPublished: "2026-12-11",
+    lastUpdated: "2026-12-11",
+    isPublished: true
   },
   {
     id: "evt-754",
@@ -14189,8 +14194,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "中国歴代人物伝記データベース（CBDB）と、AIエージェントを用いた研究手法を紹介するワークショップ。ハーヴァード大学の研究者が登壇。英語（日本語訳あり）、学生・教員・一般が対象で申込不要。",
     externalUrl: "https://www.waseda.jp/inst/cro/news/2026/11/12/25757/",
-    reviewStatus: "partial",
-    reviewReason: "開始時刻がデータにない（欠けているだけ）",
+    reviewStatus: "rejected",
+    reviewReason: "[expired 2026-12-11] 開始時刻がデータにない（欠けているだけ）",
     lastUpdated: "2026-11-27",
     isPublished: false
   },
@@ -14496,8 +14501,8 @@ const EVENTS = [
     feeText: "無料",
     description: "国際学生友好会（WIC）が開く、留学生が日本語でスピーチを披露するコンテスト。",
     externalUrl: "https://www.instagram.com/p/Dgcjy9_BXq3/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch,weak] 開始時刻 13:30 がこのイベントの記載に書かれていない / 主催の「国際学生友好会(WIC)」が出典に書かれていない / 「無料」の根拠が出典にない",
+    reviewStatus: "rejected",
+    reviewReason: "[expired 2026-12-11] [mismatch,weak] 開始時刻 13:30 がこのイベントの記載に書かれていない / 主催の「国際学生友好会(WIC)」が出典に書かれていない / 「無料」の根拠が出典にない",
     lastUpdated: "2026-12-05",
     isPublished: false
   },
