@@ -1024,7 +1024,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学フェンシング部と慶應義塾大学による伝統の早慶戦。",
     externalUrl: "https://wasedafencing.com/",
-    lastUpdated: "2026-11-14",
+    orgId: "T-021",
+    lastUpdated: "2026-12-11",
     isPublished: true
   },
 
@@ -2160,7 +2161,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "全日本大学女子サッカー選手権大会の2回戦に早稲田大学(女子)が出場。対戦相手は未定。",
     externalUrl: "https://www.waseda-afc.jp/",
-    lastUpdated: "2026-12-07",
+    orgId: "T-002",
+    lastUpdated: "2026-12-11",
     isPublished: true
   },
   {
@@ -12991,7 +12993,8 @@ const EVENTS = [
     feeText: "一般3,900円・学生3,500円(各ドリンク代別)",
     description: "早稲田大学UBCによる「Candle Night」。出演: 岩崎桃子、碧海祐人、ぎがもえか。開場18:30。チケットは先着販売。",
     externalUrl: "https://www.instagram.com/p/DfW4potnwQf/",
-    lastUpdated: "2026-11-11",
+    orgId: "C-051",
+    lastUpdated: "2026-12-11",
     isPublished: true
   },
   {
@@ -13555,11 +13558,11 @@ const EVENTS = [
     category: "community",
     scope: "circle",
     target: ["student"],
-    feeType: "unknown",
-    feeText: "総額約35万円(大学補助5万円含む)",
+    feeType: "paid",
+    feeText: "35万円程度（見込み）。大学助成5万円、助成適用後の実質負担額約30万円程度（見込）",
     description: "障がい者スポーツ・インクルージョンをテーマにしたドイツ研修ツアー。事前説明会11/17・11/19 12:30〜13:00。定員9名程度、応募締切11/27 23:59。",
     externalUrl: "https://www.waseda.jp/inst/wavoc/news/2026/10/30/25212/",
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-11",
     isPublished: true
   },
   {
@@ -13573,11 +13576,11 @@ const EVENTS = [
     category: "community",
     scope: "circle",
     target: ["student"],
-    feeType: "unknown",
-    feeText: "約33万円(大学補助5万円含む)",
+    feeType: "paid",
+    feeText: "約28万円（概算。合計約33万円を支払い、ツアー終了後に大学より5万円を助成）",
     description: "オランウータンの森再生をテーマにしたインドネシア研修ツアー。協力:ウータン・森と生活を考える会。事前説明会11/18・11/27・11/30 12:30〜13:00(いずれか1回)。定員12名、応募締切11/30 23:59。",
     externalUrl: "https://www.waseda.jp/inst/wavoc/news/2026/10/30/25241/",
-    lastUpdated: "2026-11-14",
+    lastUpdated: "2026-12-11",
     isPublished: true
   },
   {
@@ -14793,7 +14796,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "全日本大学サッカー選手権大会（インカレ）決勝ラウンドの準々決勝。早稲田大学 対 流通経済大学。",
     externalUrl: "https://www.waseda-afc.jp/",
-    lastUpdated: "2026-12-07",
+    orgId: "T-002",
+    lastUpdated: "2026-12-11",
     isPublished: true
   },
   {

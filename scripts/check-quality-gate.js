@@ -314,6 +314,12 @@ test('学事日程は料金・時刻・会場を照合せず、題名・日付�
   assert.strictEqual(r.gate, 'A', JSON.stringify(r.problems));
 });
 
+test('結果の照合：早明戦は明大・明治を相手名として使う', () => {
+  const R = require('./apply-result-drafts');
+  const keys = R.opponentKeys({ title: '早明戦(ラグビー蹴球部)' });
+  assert.ok(keys.includes('明大') && keys.includes('明治'));
+});
+
 (async () => {
   for (const t of tests) {
     try {

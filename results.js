@@ -1164,6 +1164,33 @@ const RESULTS = {
     score: "9-3",
     sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/", label: "早稲田大学 競技スポーツセンター" }],
     confirmedAt: "2026-12-09"
+  },
+  // ---- 2026-12-11 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-097": {
+    kind: "match",
+    outcome: "loss",
+    score: "18-31",
+    detail: "対明治大学",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/news/2026/12/07/63761", label: "早稲田大学競技スポーツセンター" }],
+    confirmedAt: "2026-12-11"
+  },
+  "evt-048": {
+    kind: "match",
+    team: "剣道部（男子）",
+    outcome: "loss",
+    score: "9-11",
+    detail: "早慶戦 vs慶應義塾大学",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/?lng=en", label: "早稲田大学競技スポーツセンター「早慶戦」" }],
+    confirmedAt: "2026-12-11"
+  },
+  "evt-047": {
+    kind: "match",
+    team: "剣道部（女子）",
+    outcome: "win",
+    score: "5-2",
+    detail: "早慶戦 vs慶應義塾大学",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/?lng=en", label: "早稲田大学競技スポーツセンター「早慶戦」" }],
+    confirmedAt: "2026-12-11"
   }
 };
 

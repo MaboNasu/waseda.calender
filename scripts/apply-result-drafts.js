@@ -264,6 +264,8 @@ function opponentKeys(ev, kind = 'match') {
     if (team) { keys.add(team[1]); (UNIV_ABBR[team[1]] || []).forEach((k) => { keys.add(k + team[2]); keys.add(k); }); }
   }
   if (/早慶|対抗慶應/.test(title)) ['慶應', '慶大', '慶応', '早慶'].forEach((k) => keys.add(k));
+  // 「早明戦」（ラグビーなど）は題名に相手名がないので、早慶戦と同じく相手の略称を使う
+  if (/早明戦/.test(title)) ['明治', '明大', '早明'].forEach((k) => keys.add(k));
   (title.match(/第\d+節|\d+回戦|準々決勝|準決勝|決勝|入替戦|定期戦/g) || []).forEach((k) => keys.add(k));
   if (kind === 'report') {
     title.replace(/[（(][^)）]*[)）]/g, ' ').split(/\s+/).filter((w) => w.length >= 4).forEach((w) => keys.add(w));
