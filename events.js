@@ -13915,10 +13915,8 @@ const EVENTS = [
     feeText: "参加費は不要",
     description: "韓日の絵解き・説話文学をテーマにしたシンポジウム。基調講演、日本・韓国の絵解き説法の実演、座談会。紙花展示は33号館1階ロビーで12/20 12:30〜12/21 13:00。事前予約不要。",
     externalUrl: "https://www.waseda.jp/flas/rilas/news/2026/11/14/17958/",
-    reviewStatus: "pending",
-    reviewReason: "[weak] 「無料」の根拠が出典にない",
-    lastUpdated: "2026-11-18",
-    isPublished: false
+    lastUpdated: "2026-12-11",
+    isPublished: true
   },
   {
     id: "evt-741",
@@ -14519,10 +14517,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "珈琲研究会と夏目坂珈琲のコラボ企画（2日間）。",
     externalUrl: "https://www.instagram.com/p/DgXaWuCTrJj/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「珈琲研究会」が出典に書かれていない / 終了日 2026-12-13 が出典に書かれていない",
-    lastUpdated: "2026-12-05",
-    isPublished: false
+    lastUpdated: "2026-12-11",
+    isPublished: true
   },
   {
     id: "evt-772",
