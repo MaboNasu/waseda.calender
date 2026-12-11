@@ -71,7 +71,11 @@ function injectEventJsonLd(ev) {
  *  ①静的生成された event/{id}.html 自身（値は変わらない）か、②後方互換で残している旧 event.html?id=X
  *  のどちらか。②の場合、この記述によって検索エンジンには「正規版はevent/{id}.htmlの方」と伝わる。 */
 function updateEventPageMeta(ev) {
-  const pageTitle = `${ev.title} – Waseda Calendar`;
+  // Keep the server-rendered SEO title on canonical event/id.html pages.
+  // The legacy event.html?id= route keeps its ordinary title and canonical.
+  const isGenerated = /^\/event\/evt-\d+\.html$/.test(window.location.pathname);
+  const prerendered = isGenerated ? document.getElementById('event-page-title') : null;
+  const pageTitle = (prerendered && prerendered.textContent.trim()) || `${ev.title} – Waseda Calendar`;
   const description = buildOgDescription(ev);
   const url = buildEventPageUrl(ev);
 
