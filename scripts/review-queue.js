@@ -4,8 +4,10 @@
  *
  * 確認待ちのイベントは events.js に isPublished:false のまま入っていて、reviewStatus で区別する。
  *   pending  … C判定。運営者の確認が必要（1日10件まで提示する）
- *   partial  … B判定。開始時刻か会場が欠けているだけ。試験期間中は非公開のまま件数だけ数える
- *   rejected … 運営者が見送ったもの（非公開のまま残す。同じものを再提案しないため）
+ *   partial  … B判定で、開始時刻と会場の両方がないもの（または出典URLがないもの）。非公開のまま件数だけ数える。
+ *              どちらか一方だけない B は、2026-12-11 の運営者の決定で公開する（bPublished に公開日を残す）
+ *   rejected … 運営者が見送ったもの、または期限切れで失効したもの（reviewReason が "[expired YYYY-MM-DD]" で始まる）。
+ *              非公開のまま残す（同じものを再提案しないため）
  *
  * 使い方:
  *   node scripts/review-queue.js list [--limit 10]
@@ -20,6 +22,15 @@
  *       照合後に events.js が変わっていないことを確かめてから書く。満たさなければ失敗を記録して終了コード1。
  *   node scripts/review-queue.js fail --note "…"
  *       失敗を記録する（state: failed）。午後の投稿準備はこの日は動かない。
+ *   node scripts/review-queue.js expire
+ *       終了日（endDate、なければ date）を3日過ぎた pending / partial を rejected にする（期限切れ失効）。
+ *       reviewReason の先頭に "[expired 今日の日付]" を付け、元の理由は残す。運営者が「OK → 直す内容」を
+ *       書いたもの（直して再確認中）は失効させない。朝のサイト更新で apply の直後・照合の前に実行する。
+ *   node scripts/review-queue.js b-recheck
+ *       一方だけ欠けたまま公開した B（bPublished あり）のうち、まだ開始時刻か会場がなく、開催の14日前・7日前・前日に
+ *       あたるものを出す。出典を読み直し、発表されていれば書き足して照合に通す（埋まらなくても公開は取り消さない）。
+ *   node scripts/review-queue.js b-issue <evt-xxx> --kind 存在|日付|主催|時刻|会場|その他 --note "…"
+ *       B公開したイベントに起因する訂正・問い合わせを記録する（scripts/b-publish-issues.json。週次報告で数える）。
  *
  * 状態は scripts/daily-cycle-status.json。午後の投稿準備は、サイト上のこのファイルが
  * 「date が今日・state が success」のときだけ動く（docs/EDITORIAL_RULES.md 6章）。
@@ -30,11 +41,15 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { execFileSync } = require('child_process');
-const { ROOT, EVENTS_PATH, loadEvents, todayJst, setEventField, eventsSha256, eventFingerprint } = require('./lib/event-data');
+const { ROOT, EVENTS_PATH, loadEvents, todayJst, addDays, setEventField, eventsSha256, eventFingerprint } = require('./lib/event-data');
 
 const STATUS_PATH = path.join(ROOT, 'scripts', 'daily-cycle-status.json');
 const REPORT_PATH = path.join(ROOT, 'scripts', 'last-verify-report.json');
+const ISSUES_PATH = path.join(ROOT, 'scripts', 'b-publish-issues.json');
 const DAILY_LIMIT = 10;
+const EXPIRE_AFTER_DAYS = 3;
+const B_RECHECK_DAYS = [14, 7, 1];
+const B_ISSUE_KINDS = ['存在', '日付', '主催', '時刻', '会場', 'その他'];
 const CODE_ORDER = { mismatch: 0, weak: 1, unreadable: 2 };
 const CODE_LABEL = { mismatch: '食い違い', weak: '決めきれない', unreadable: '出典を読めない' };
 
@@ -73,7 +88,7 @@ function buildList(events, today, limit) {
   out.push('# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典');
   shown.forEach((e) => out.push(line(e)));
   if (pending.length > shown.length) out.push(`# ほか ${pending.length - shown.length}件は明日以降に回します。`);
-  out.push(`# 参考（B区分の試験中・非公開、操作不要）: 開始時刻か会場がないだけのもの ${partial.length}件`);
+  out.push(`# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの ${partial.length}件`);
   return out;
 }
 
@@ -121,6 +136,93 @@ function apply(file) {
   if (done.ng.length) console.log(`見送り: ${done.ng.join(', ')}`);
   if (done.changed.length) console.log(`保留（運営者の確認の後に内容が変わった。次回の要確認にもう一度出る）: ${done.changed.join(', ')}`);
   if (done.fix.length) console.log(`直す内容（出典で確かめてから直し、もう一度 verify-event-sources.js にかけること）:\n  ${done.fix.join('\n  ')}`);
+}
+
+// ---------- 期限切れ失効（2026-12-11 運営者の決定。docs/EDITORIAL_RULES.md 2章） ----------
+
+/** 運営者が「OK → 直す内容」を書いて再確認中のもの。失効させない */
+function ownerApproved(ev) {
+  return /運営者の修正指示/.test(ev.reviewReason || '');
+}
+
+function expireCandidates(events, today) {
+  const limit = addDays(today, -EXPIRE_AFTER_DAYS);
+  return events.filter((e) => e.isPublished === false && (e.reviewStatus === 'pending' || e.reviewStatus === 'partial')
+    && (e.endDate || e.date) <= limit && !ownerApproved(e));
+}
+
+function expire() {
+  const today = todayJst();
+  let source = fs.readFileSync(EVENTS_PATH, 'utf8');
+  const targets = expireCandidates(loadEvents(source), today);
+  for (const e of targets) {
+    source = setEventField(source, e.id, 'reviewStatus', 'rejected');
+    source = setEventField(source, e.id, 'reviewReason', `[expired ${today}] ${e.reviewReason || ''}`.trim().slice(0, 240));
+  }
+  loadEvents(source);
+  if (targets.length) fs.writeFileSync(EVENTS_PATH, source);
+  console.log(`期限切れ失効 ${targets.length}件${targets.length ? `（${targets.map((e) => e.id).join(', ')}）` : ''}`);
+}
+
+/** 失効した日ごとの件数（日次・週次の報告用） */
+function expiredOn(events, from, to) {
+  return events.filter((e) => e.reviewStatus === 'rejected').map((e) => {
+    const m = /^\[expired (\d{4}-\d{2}-\d{2})\]/.exec(e.reviewReason || '');
+    return m && m[1] >= from && m[1] <= to ? e.id : null;
+  }).filter(Boolean);
+}
+
+// ---------- 一方だけ欠けた B の公開（2026-12-11 運営者の決定） ----------
+
+function daysBetween(a, b) {
+  return Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86400000);
+}
+
+function bMissing(e) {
+  const out = [];
+  if (!e.startTime && !e.allDay) out.push('開始時刻');
+  if (!e.location && e.campus !== 'online') out.push('会場');
+  return out;
+}
+
+function bRecheckTargets(events, today) {
+  return events.filter((e) => e.bPublished && e.isPublished !== false && bMissing(e).length
+    && B_RECHECK_DAYS.includes(daysBetween(today, e.date)));
+}
+
+function bRecheck() {
+  const today = todayJst();
+  const t = bRecheckTargets(loadEvents(), today);
+  console.log(`B公開の再確認 ${t.length}件（開催の${B_RECHECK_DAYS.join('・')}日前）`);
+  for (const e of t) console.log(`  ${e.id}|${e.date}（${daysBetween(today, e.date)}日前）|${e.title}|ない項目: ${bMissing(e).join('・')}|${e.externalUrl || ''}`);
+  if (t.length) console.log('# 出典を読み直し、発表されていれば出典の表記のまま書き足す（照合で確かめられる）。なければそのまま（公開は取り消さない）。');
+}
+
+function loadIssues() {
+  try { return JSON.parse(fs.readFileSync(ISSUES_PATH, 'utf8')); } catch { return { trialStart: '2026-12-11', trialWeeks: 4, issues: [] }; }
+}
+
+function bIssue(id) {
+  const kind = opt('--kind');
+  if (!/^evt-\d+$/.test(id || '') || !B_ISSUE_KINDS.includes(kind)) {
+    throw new Error(`使い方: node scripts/review-queue.js b-issue evt-xxx --kind ${B_ISSUE_KINDS.join('|')} --note "…"`);
+  }
+  const ev = loadEvents().find((e) => e.id === id);
+  if (!ev || !ev.bPublished) throw new Error(`${id} は B公開したイベントではありません（bPublished がない）`);
+  const data = loadIssues();
+  data.issues.push({ id, kind, date: todayJst(), note: opt('--note') || '' });
+  fs.writeFileSync(ISSUES_PATH, JSON.stringify(data, null, 2) + '\n');
+  console.log(`記録しました: ${id} ${kind}`);
+}
+
+/** 週次報告の「B公開 n件／後から埋まった m件／B起因の訂正・問い合わせ k件」 */
+function bStats(events, today) {
+  const data = loadIssues();
+  const b = events.filter((e) => e.bPublished);
+  const filled = b.filter((e) => !bMissing(e).length);
+  const serious = data.issues.filter((i) => ['存在', '日付', '主催'].includes(i.kind));
+  const trialEnd = addDays(data.trialStart, data.trialWeeks * 7);
+  return { published: b.length, filled: filled.length, issues: data.issues.length, serious, trialStart: data.trialStart, trialEnd, inTrial: today <= trialEnd };
 }
 
 function readStatus() {
@@ -188,6 +290,8 @@ function finish() {
       pending: all.filter((e) => e.reviewStatus === 'pending').length,
       partial: all.filter((e) => e.reviewStatus === 'partial').length,
     },
+    // 今日の期限切れ失効（日次報告の「期限切れ失効 n件（ID一覧）」）
+    expired: expiredOn(events, today, today),
     verify: { mode: report.mode, summary: report.summary, cReasons: report.cReasons, applied: report.applied || [] },
     // 午後の定期実行がこれを Google ドライブの「要確認_YYYYMMDD.txt」に書き写す
     reviewList: buildList(events, today, DAILY_LIMIT),
@@ -207,10 +311,13 @@ if (require.main === module) try {
   else if (cmd === 'start') start();
   else if (cmd === 'finish') finish();
   else if (cmd === 'fail') fail();
-  else { console.error('使い方: node scripts/review-queue.js list|apply <file>|start|finish|fail'); process.exit(2); }
+  else if (cmd === 'expire') expire();
+  else if (cmd === 'b-recheck') bRecheck();
+  else if (cmd === 'b-issue') bIssue(args[1]);
+  else { console.error('使い方: node scripts/review-queue.js list|apply <file>|start|finish|fail|expire|b-recheck|b-issue'); process.exit(2); }
 } catch (err) {
   console.error(err.message);
   process.exit(2);
 }
 
-module.exports = { buildList, reasonCode };
+module.exports = { buildList, reasonCode, expireCandidates, expiredOn, bRecheckTargets, bMissing, bStats };

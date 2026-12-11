@@ -123,7 +123,15 @@ function main() {
   const newThisWeek = pub.filter((e) => e.lastUpdated && e.lastUpdated >= addDays(today, -7)).length;
   out.push('', '## 4. 指標（参考・操作不要）');
   out.push(`# 公開中 ${pub.length}件 / 今後30日 ${up30.length}件 / この7日に追加・更新 ${newThisWeek}件`);
-  out.push(`# 確認待ち: C ${count('pending')}件・B（試験中） ${count('partial')}件・見送り累計 ${count('rejected')}件`);
+  out.push(`# 確認待ち: C ${count('pending')}件・B（両方なし・非公開） ${count('partial')}件・見送り累計 ${count('rejected')}件`);
+  {
+    const RQ = require('./review-queue');
+    const expiredWeek = RQ.expiredOn(events, addDays(today, -6), today);
+    out.push(`# 期限切れ失効（この7日）: ${expiredWeek.length}件`);
+    const b = RQ.bStats(events, today);
+    out.push(`# B公開 ${b.published}件／後から埋まった ${b.filled}件／B起因の訂正・問い合わせ ${b.issues}件（試行 ${b.trialStart}〜${b.trialEnd}${b.inTrial ? '' : '・終了'}）`);
+    if (b.serious.length) out.push(`# ⚠ B公開で存在・日付・主催の誤りが ${b.serious.length}件あります: ${b.serious.map((i) => `${i.id}（${i.kind}・${i.date}）`).join('、')}`);
+  }
   out.push(`# 今後30日のうち 料金未確認 ${up30.filter((e) => e.feeType === 'unknown').length}件・開始時刻なし ${up30.filter((e) => !e.startTime).length}件・出典URLなし ${up30.filter((e) => !e.externalUrl).length}件`);
   if (a.counts) out.push(`# 出典監査: 対象${a.counts.checked}件 → A ${a.counts.A}・B ${a.counts.B}・C ${a.counts.C}（食い違い ${a.counts.mismatch}・決めきれない ${a.counts.weak}・読めない ${a.counts.unreadable}）`);
 

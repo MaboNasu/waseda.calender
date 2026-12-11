@@ -261,6 +261,51 @@ test('取りこぼし監査：URLが同じなら掲載済み、題名だけの�
   assert.strictEqual(OA.findListed({ title: 'ICC English Chat Club（2026/11）', start: '2026-11-04', end: '2026-11-25', url: 'https://www.waseda.jp/b/' }, events), null);
 });
 
+// ---- 2026-12-11 運営者の決定：一方だけ欠けた B の公開・期限切れ失効・SNS の優先順位 ----
+test('B：開始時刻か会場の一方だけない＋出典URLありなら公開、両方なし・URLなしは非公開', () => {
+  const V = require('./verify-event-sources');
+  assert.strictEqual(V.bPublishable({ location: '大隈講堂', externalUrl: 'https://x/' }), true);
+  assert.strictEqual(V.bPublishable({ startTime: '10:00', externalUrl: 'https://x/' }), true);
+  assert.strictEqual(V.bPublishable({ externalUrl: 'https://x/' }), false);
+  assert.strictEqual(V.bPublishable({ location: '大隈講堂' }), false);
+});
+test('失効：終了日を3日過ぎた pending/partial だけ。運営者の修正指示つきは残す', () => {
+  const RQ = require('./review-queue');
+  const evs = [
+    { id: 'evt-1', isPublished: false, reviewStatus: 'pending', date: '2026-12-08' },
+    { id: 'evt-2', isPublished: false, reviewStatus: 'partial', date: '2026-12-01', endDate: '2026-12-09' },
+    { id: 'evt-3', isPublished: false, reviewStatus: 'pending', date: '2026-12-01', reviewReason: '[mismatch] 運営者の修正指示: 会場' },
+    { id: 'evt-4', isPublished: false, reviewStatus: 'rejected', date: '2026-11-01' },
+  ];
+  assert.deepStrictEqual(RQ.expireCandidates(evs, '2026-12-11').map((e) => e.id), ['evt-1']);
+  assert.deepStrictEqual(RQ.expiredOn([{ id: 'evt-9', reviewStatus: 'rejected', reviewReason: '[expired 2026-12-11] x' }], '2026-12-05', '2026-12-11'), ['evt-9']);
+});
+test('B公開の再確認は開催14・7・1日前だけ、欠けたままのものだけ', () => {
+  const RQ = require('./review-queue');
+  const evs = [
+    { id: 'evt-1', bPublished: '2026-12-01', date: '2026-12-25', location: 'A' },
+    { id: 'evt-2', bPublished: '2026-12-01', date: '2026-12-20', location: 'A' },
+    { id: 'evt-3', bPublished: '2026-12-01', date: '2026-12-12', location: 'A', startTime: '10:00' },
+  ];
+  assert.deepStrictEqual(RQ.bRecheckTargets(evs, '2026-12-11').map((e) => e.id), ['evt-1']);
+});
+test('SNS優先順位：加点・締切切れ除外・同じ団体1日1本', () => {
+  const SP = require('./sns-priority');
+  const base = { isPublished: true, startTime: '10:00', location: '大隈講堂', externalUrl: 'https://x/', category: 'music' };
+  const events = [
+    { ...base, id: 'evt-1', date: '2026-12-12', orgId: 'A-1', feeType: 'free', registrationUrl: 'https://f/' },
+    { ...base, id: 'evt-2', date: '2026-12-12', orgId: 'A-1' },
+    { ...base, id: 'evt-3', date: '2026-12-20', orgId: 'A-2' },
+    { ...base, id: 'evt-4', date: '2026-12-14', orgId: 'A-3' },
+  ];
+  const r = SP.run({ today: '2026-12-11', events, historyText: '', checkedText: 'evt-3|ok|締切=2026-12-13\nevt-4|ok|締切=2026-12-10', exclude: '', orgs: [], accounts: { accounts: {} }, results: {} });
+  const ids = r.x.rec.map((c) => c.ev.id);
+  assert.deepStrictEqual(ids, ['evt-1', 'evt-3']); // evt-2 は同じ団体、evt-4 は締切切れ
+  assert.strictEqual(r.x.rec[0].score, 40 + 15 + 10 + 10 + 5);
+  assert.strictEqual(r.x.rec[1].score, 40 + 10 + 15 + 10); // 締切3日以内＋8〜14日後
+  assert.strictEqual(r.ig.rec.length, 0); // Instagram は対応表にないので出さない
+});
+
 (async () => {
   for (const t of tests) {
     try {
