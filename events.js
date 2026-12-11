@@ -13457,8 +13457,9 @@ const EVENTS = [
     feeText: "料金不明(チケット情報は今後公開予定)",
     description: "タップダンスサークルTAP-LOVERSの第19回定期公演「Flügel」。開場16:15(予定)。",
     externalUrl: "https://www.instagram.com/p/DflqEr8SGxr/",
-    lastUpdated: "2026-11-14",
-    isPublished: true
+    mergedInto: "evt-766",
+    lastUpdated: "2026-12-11",
+    isPublished: false
   },
   {
     id: "evt-707",
