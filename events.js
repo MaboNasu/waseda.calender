@@ -15444,6 +15444,66 @@ const EVENTS = [
     externalUrl: "https://www.waseda.jp/inst/career/news/2026/10/12/39600/",
     lastUpdated: "2026-12-12",
     isPublished: true
+  },
+
+  // ---- 2026-12-12 運営者承認済みの追加分（方針1: 学内告知の料金記載なし） ----
+  {
+    id: "evt-824",
+    title: "ダニエル・コーエン＝レヴィナス講演会「追放と居住―顔と主体性」",
+    date: "2026-12-12",
+    startTime: "14:00",
+    endTime: "18:00",
+    location: "早稲田キャンパス 26号館地下多目的講義室",
+    campus: "waseda",
+    organizer: "早稲田大学 国際教養学部",
+    category: "lecture",
+    scope: "circle",
+    target: ["student", "public"],
+    feeType: "free",
+    feeText: "無料（告知に料金記載なし）",
+    description: "学生・大学院生・教員・研究者・一般を対象とする講演会。言語は仏語（英訳付）。14時からのプレ・イヴェントと、16時からのコーエン＝レヴィナス氏の講演の2部構成で、公式ページから事前登録します。",
+    externalUrl: "https://sites.google.com/view/philosophyconcentrationatsils/jp",
+    registrationUrl: "https://forms.gle/tFxiQcay7YaUQWJUA",
+    lastUpdated: "2026-12-12",
+    isPublished: true
+  },
+  {
+    id: "evt-825",
+    title: "キリンビールpresents適正飲酒セミナー2026",
+    date: "2026-12-14",
+    startTime: "17:00",
+    endTime: "18:30",
+    location: "3号館305教室（早稲田キャンパス）",
+    campus: "waseda",
+    organizer: "早健会(早稲田大学学生健康増進互助会)",
+    category: "lecture",
+    scope: "circle",
+    target: ["student"],
+    feeType: "free",
+    feeText: "無料",
+    description: "早稲田大学の学部生・大学院生・教職員が対象。キリンビールの社員を招き、適正な飲酒について学ぶセミナーです（試飲はなし）。協力はキリンビール株式会社。申込締切は12月13日23:59。",
+    externalUrl: "https://www.waseda.jp/inst/student/news/12608",
+    lastUpdated: "2026-12-12",
+    isPublished: true
+  },
+  {
+    id: "evt-826",
+    title: "日立ソリューションズ・データ科学センター共催セミナー「フロンティアAI時代のサイバーセキュリティ」",
+    date: "2027-01-12",
+    startTime: "10:00",
+    endTime: "12:00",
+    location: "早稲田キャンパス 7号館 207教室",
+    campus: "waseda",
+    organizer: "早稲田大学データ科学センター・株式会社日立ソリューションズ",
+    category: "lecture",
+    scope: "circle",
+    target: ["student"],
+    feeType: "free",
+    feeText: "無料（告知に料金記載なし）",
+    description: "学内限定（早稲田大学の正規生が対象）。AI時代のサイバーセキュリティをテーマにした対面のセミナーです。申込締切は2027年1月11日17:00。",
+    externalUrl: "https://www.waseda.jp/inst/cds/news/10324",
+    lastUpdated: "2026-12-12",
+    isPublished: true
   }
 ];
 
