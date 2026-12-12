@@ -257,7 +257,17 @@ function organizerCheck(ev, normText, sourceUrls, orgById, dict) {
   return { ok: false, code: 'mismatch', reason: `主催の「${missing.join('」「')}」が出典に書かれていない` };
 }
 
+/** 運営者決定（2026-12-12）：大学機関・学内の告知で料金記載がないものの表記 */
+const FEE_NOT_STATED = '無料（告知に料金記載なし）';
+const INSTITUTION_RE = /早稲田大学|学部|研究科|センター|研究所|研究院|機構|事務所|学生生活課/;
+
 function feeCheck(ev, normText) {
+  if (ev.feeType === 'free' && ev.feeText === FEE_NOT_STATED) {
+    // 出典に料金の記載が「ない」ことを確かめたときだけ使える。サークル・外部主催・チケット販売は対象外
+    if (!INSTITUTION_RE.test(ev.organizer || '')) return { ok: false, code: 'mismatch', reason: '「告知に料金記載なし」は大学機関・学部・研究科などの主催にだけ使える' };
+    if (/参加費|料金|入場料|受講料|チケット|有料|前売|当日券|\d[\d,]*円/.test(normText)) return { ok: false, code: 'mismatch', reason: '出典に料金の記載があるので「告知に料金記載なし」は使えない' };
+    return { ok: true };
+  }
   if (ev.feeType === 'free') {
     return /無料|入場無料|参加無料|free|カンパ|参加費(?:は)?不要|入場料(?:は)?不要|(?:料金|入場料|チケット|参加費)[:：\s]*フリー/.test(normText) ? { ok: true } : { ok: false, code: 'weak', reason: '「無料」の根拠が出典にない' };
   }

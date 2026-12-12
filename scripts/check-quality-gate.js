@@ -320,6 +320,14 @@ test('結果の照合：早明戦は明大・明治を相手名として使う',
   assert.ok(keys.includes('明大') && keys.includes('明治'));
 });
 
+test('料金：「無料（告知に料金記載なし）」は大学機関の主催で出典に料金の記載がないときだけ', () => {
+  const V = require('./verify-event-sources');
+  const ev = { feeType: 'free', feeText: '無料（告知に料金記載なし）', organizer: '早稲田大学 国際教養学部' };
+  assert.strictEqual(V.feeCheck(ev, '日時 12月12日 場所 26号館').ok, true);
+  assert.strictEqual(V.feeCheck(ev, '参加費 1,000円').ok, false);
+  assert.strictEqual(V.feeCheck({ ...ev, organizer: '演劇研究会' }, '日時').ok, false);
+});
+
 (async () => {
   for (const t of tests) {
     try {

@@ -119,7 +119,7 @@ function scoreFor(ev, sns, ctx) {
   const orgKey = orgKeyOf(ev);
   const recentOrg = ctx.posts.some((p) => p.sns === sns && daysBetween(p.date, ctx.today) <= 7 && ctx.orgKeyById.get(p.id) === orgKey);
   if (!recentOrg) add('団体7日なし', 10);
-  if (ev.feeType === 'free') add('無料', 5);
+  if (ev.feeType === 'free' && ev.feeText !== '無料（告知に料金記載なし）') add('無料', 5); // 無料と明記されたものだけ
   return { score: parts.reduce((s, p) => s + p.n, 0), parts };
 }
 
