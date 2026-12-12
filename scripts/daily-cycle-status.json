@@ -1,37 +1,44 @@
 {
   "date": "2026-12-12",
-  "runId": "2026-12-12-44a7bd",
+  "runId": "2026-12-12-176787",
   "state": "success",
-  "startedAt": "2026-12-12T00:16:18.626Z",
-  "completedAt": "2026-12-12T00:16:36.264Z",
-  "baseCommit": "10236cac3257d1aa01bbedb8a0b5fd1632697dc6",
-  "eventsSha256": "3eb44a4d5f4864805f6abc6dcdc60e7782b145fd3adefeee761510f30184d5e7",
-  "publishedEvents": 795,
+  "startedAt": "2026-12-12T08:41:13.065Z",
+  "completedAt": "2026-12-12T08:42:11.907Z",
+  "baseCommit": "1ea2a72a0cdabb9c15fd7e2eba741b20826c310f",
+  "eventsSha256": "d6ce4fa298a6380a5b8d42c46d2317b19ceeb0e155e9bb33ad69fd0e61c164aa",
+  "publishedEvents": 799,
   "queue": {
-    "pending": 0,
+    "pending": 3,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from 10236cac3257d1aa01bbedb8a0b5fd1632697dc6",
+    "mode": "changed-from 1ea2a72a0cdabb9c15fd7e2eba741b20826c310f",
     "summary": {
-      "A": 1,
-      "B": 0,
-      "C": 0
+      "A": 0,
+      "B": 1,
+      "C": 3
     },
     "cReasons": {
       "unreadable": 0,
       "mismatch": 0,
-      "weak": 0
+      "weak": 3
     },
-    "applied": []
+    "applied": [
+      "evt-828 → pending",
+      "evt-829 → pending",
+      "evt-830 → pending"
+    ]
   },
   "reviewList": [
-    "# 要確認 2026-12-12（確認待ち 0件のうち 0件。1日10件まで）",
+    "# 要確認 2026-12-12（確認待ち 3件のうち 3件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
+    "   |evt-828|fp:954675db|2027-02-04 17:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
+    "   |evt-829|fp:a3cb09ea|2027-02-05 17:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
+    "   |evt-830|fp:eb21be57|2027-02-06 13:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "evt-819 の会場を出典本文の東伏見に修正"
+  "note": "Instagram夕方取り込み 4件（B公開1・C3）"
 }
