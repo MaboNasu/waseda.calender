@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "runId": "2026-12-12-bcfa79",
+  "runId": "2026-12-12-44a7bd",
   "state": "success",
-  "startedAt": "2026-12-12T00:14:49.326Z",
-  "completedAt": "2026-12-12T00:15:18.866Z",
-  "baseCommit": "36a032c61c83796d1192047d1ddf6d194f67515b",
-  "eventsSha256": "c7ae77e5eca497c062415c54e98aee24cf5f5b2eee334ea32327d066780e79c7",
+  "startedAt": "2026-12-12T00:16:18.626Z",
+  "completedAt": "2026-12-12T00:16:36.264Z",
+  "baseCommit": "10236cac3257d1aa01bbedb8a0b5fd1632697dc6",
+  "eventsSha256": "3eb44a4d5f4864805f6abc6dcdc60e7782b145fd3adefeee761510f30184d5e7",
   "publishedEvents": 795,
   "queue": {
     "pending": 0,
@@ -13,10 +13,10 @@
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from 36a032c61c83796d1192047d1ddf6d194f67515b",
+    "mode": "changed-from 10236cac3257d1aa01bbedb8a0b5fd1632697dc6",
     "summary": {
-      "A": 4,
-      "B": 1,
+      "A": 1,
+      "B": 0,
       "C": 0
     },
     "cReasons": {
@@ -33,5 +33,5 @@
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "Muse再確認分の追加5件（A4件・B公開1件）"
+  "note": "evt-819 の会場を出典本文の東伏見に修正"
 }
