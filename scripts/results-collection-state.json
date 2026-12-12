@@ -127,9 +127,9 @@
       "note": "見つからず（同じ試合結果一覧ページに「立教」の見出しは存在するが、evt-534と同様スコアがページ本文になくInstagram投稿への外部リンクのみ）"
     },
     "evt-494": {
-      "status": "conflict",
-      "checkedAt": "2026-11-18",
-      "note": "食い違い｜大会名｜関東大学ジュニア選手権大会 早大C vs明大C｜秋季オープン戦（対明大C）｜https://wasedasports-sousupo.com/news/rugby/men-rugby/300029/"
+      "status": "published",
+      "checkedAt": "2026-12-12",
+      "note": ""
     },
     "evt-493": {
       "status": "conflict",
@@ -902,9 +902,9 @@
       "note": ""
     },
     "evt-134": {
-      "status": "conflict",
-      "checkedAt": "2026-11-18",
-      "note": "食い違い｜対戦相手｜国士館大学世田谷｜国士舘大学世田谷（部の日程の表記）｜https://w-junkoh.com/schedule/index/year/2026/month/07"
+      "status": "not_applicable",
+      "checkedAt": "2026-12-12",
+      "note": "結果なし"
     },
     "evt-056": {
       "status": "not_applicable",

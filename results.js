@@ -1191,6 +1191,16 @@ const RESULTS = {
     detail: "早慶戦 vs慶應義塾大学",
     sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/?lng=en", label: "早稲田大学競技スポーツセンター「早慶戦」" }],
     confirmedAt: "2026-12-11"
+  },
+  // ---- 2026-12-12 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-494": {
+    kind: "match",
+    team: "早大C",
+    outcome: "loss",
+    score: "14-24",
+    detail: "練習試合 対明治大学（10月18日・上井草グラウンド）。掲載タイトルの大会名「関東大学ジュニア選手権大会」は部公式表記「練習試合」と食い違うため修正候補",
+    sources: [{ url: "https://www.wasedarugby.com/event/%e6%97%a9%e5%a4%a7-vs-%e6%98%8e%e5%a4%a7-263-3-3/", label: "早稲田大学ラグビー蹴球部" }],
+    confirmedAt: "2026-12-12"
   }
 };
 
