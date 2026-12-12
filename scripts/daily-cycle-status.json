@@ -1,22 +1,22 @@
 {
   "date": "2026-12-12",
-  "runId": "2026-12-12-dd6da0",
+  "runId": "2026-12-12-bcfa79",
   "state": "success",
-  "startedAt": "2026-12-11T23:40:52.321Z",
-  "completedAt": "2026-12-11T23:48:22.925Z",
-  "baseCommit": "82a9ef8513fe21a1204fb766fb3eeae0a93c5a36",
-  "eventsSha256": "441bac40cd1915199d91569bf97dad305a0177ed3b7b456832ea778385281f9f",
-  "publishedEvents": 790,
+  "startedAt": "2026-12-12T00:14:49.326Z",
+  "completedAt": "2026-12-12T00:15:18.866Z",
+  "baseCommit": "36a032c61c83796d1192047d1ddf6d194f67515b",
+  "eventsSha256": "c7ae77e5eca497c062415c54e98aee24cf5f5b2eee334ea32327d066780e79c7",
+  "publishedEvents": 795,
   "queue": {
     "pending": 0,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from 82a9ef8513fe21a1204fb766fb3eeae0a93c5a36",
+    "mode": "changed-from 36a032c61c83796d1192047d1ddf6d194f67515b",
     "summary": {
-      "A": 1,
-      "B": 0,
+      "A": 4,
+      "B": 1,
       "C": 0
     },
     "cReasons": {
@@ -33,5 +33,5 @@
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "今日の追加1件（A1件）"
+  "note": "Muse再確認分の追加5件（A4件・B公開1件）"
 }
