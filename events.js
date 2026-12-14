@@ -11198,6 +11198,25 @@ const EVENTS = [
     isPublished: true
   },
   {
+    id: "evt-831",
+    title: "Force Vol.14",
+    date: "2026-12-18",
+    startTime: "15:00",
+    location: "横浜 YTJホール",
+    campus: "outside",
+    organizer: "ＳｅｓＳｉｏｎ",
+    category: "theater",
+    scope: "circle",
+    orgId: "C-214",
+    target: ["student", "obog", "public"],
+    feeType: "paid",
+    feeText: "1000円(現金のみ)",
+    description: "ＳｅｓＳｉｏｎの新しい代が始動するイベント。開場14:30、チケットは現金払いのみ。",
+    externalUrl: "https://www.instagram.com/p/Dg2KtYjzIL5/",
+    lastUpdated: "2026-12-14",
+    isPublished: true
+  },
+  {
     id: "evt-600",
     title: "第32回関東女子サッカーリーグ1部後期 第7節 vs神奈川大学",
     date: "2026-11-08",
