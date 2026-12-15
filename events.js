@@ -15607,6 +15607,47 @@ const EVENTS = [
     reviewReason: "[weak] 「無料」の根拠が出典にない",
     lastUpdated: "2026-12-12",
     isPublished: false
+  },
+
+  // ---- 2026-12-15 キャリアセンターのイベント一覧から ----
+  {
+    id: "evt-832",
+    title: "第35回 海外生活を考える学生と海外稲門会のオンライントーク",
+    date: "2026-12-19",
+    startTime: "22:00",
+    endTime: "23:00",
+    location: "オンライン（Google Meet）",
+    campus: "online",
+    organizer: "早稲田大学 キャリアセンター",
+    category: "other",
+    scope: "circle",
+    target: ["student"],
+    feeType: "free",
+    feeText: "無料",
+    description: "学内向け（1年生から大学院生まで全学年）。海外で働く早稲田の卒業生や留学経験のある先輩に、海外での生活や就職について気軽に質問できるオンラインの座談会です。申込締切は12月18日22時。",
+    externalUrl: "https://www.waseda.jp/inst/career/other/2026/12/09/40306/",
+    registrationUrl: "https://forms.gle/hKfy5nGJdSt3N6757",
+    lastUpdated: "2026-12-15",
+    isPublished: true
+  },
+  {
+    id: "evt-833",
+    title: "卒業後の在留資格ガイダンス / Guidance on Status of Residence after Graduation",
+    date: "2027-01-12",
+    startTime: "12:15",
+    endTime: "13:15",
+    location: "オンライン",
+    campus: "online",
+    organizer: "早稲田大学 キャリアセンター",
+    category: "lecture",
+    scope: "circle",
+    target: ["student"],
+    feeType: "free",
+    feeText: "無料（告知に料金記載なし）",
+    description: "学内限定（留学ビザを持ち、2027年3月または9月に卒業予定の早稲田大学の正規生が対象）。卒業後の在留資格の変更と日本での就職活動について、外部の講師が説明するオンラインのガイダンスです。",
+    externalUrl: "https://www.waseda.jp/inst/career/other/2026/11/09/39825/",
+    lastUpdated: "2026-12-15",
+    isPublished: true
   }
 ];
 
