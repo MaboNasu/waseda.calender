@@ -1201,6 +1201,15 @@ const RESULTS = {
     detail: "練習試合 対明治大学（10月18日・上井草グラウンド）。掲載タイトルの大会名「関東大学ジュニア選手権大会」は部公式表記「練習試合」と食い違うため修正候補",
     sources: [{ url: "https://www.wasedarugby.com/event/%e6%97%a9%e5%a4%a7-vs-%e6%98%8e%e5%a4%a7-263-3-3/", label: "早稲田大学ラグビー蹴球部" }],
     confirmedAt: "2026-12-12"
+  },
+  // ---- 2026-12-15 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-800": {
+    kind: "match",
+    outcome: "win",
+    score: "38-22",
+    detail: "全国大学ラグビーフットボール選手権大会 3回戦 対流通経大",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/news/2026/12/14/64055/", label: "早稲田大学 競技スポーツセンター" }],
+    confirmedAt: "2026-12-15"
   }
 };
 
