@@ -2013,6 +2013,27 @@
       "status": "dry-run",
       "postId": null,
       "errorType": null
+    },
+    {
+      "postedAt": "2026-12-15T16:08:02.231Z",
+      "postType": "theme",
+      "targetDate": "2026-12-16",
+      "eventIds": [
+        "evt-150",
+        "evt-146",
+        "evt-241",
+        "evt-370",
+        "evt-769",
+        "evt-756",
+        "evt-820",
+        "evt-831",
+        "evt-821"
+      ],
+      "campaign": "theme_event",
+      "claudeUsed": false,
+      "status": "dry-run",
+      "postId": null,
+      "errorType": null
     }
   ]
 }
