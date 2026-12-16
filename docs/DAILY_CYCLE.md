@@ -41,7 +41,8 @@
 
 ### 3. 公式サイトの差分を読む
 - `node scripts/check-sources.js` を実行し、変化のあった情報源のページを実際に読んで、`EVENT_REVIEW_RULES.md` で EVENT / NOT_EVENT / REVIEW を判定する。
-  - 出力の Review Queue には、この実行で見つかった変化に加えて、**夜のCI（3:00）が36時間以内に見つけた変化**も「…に検知」と付いて出る。クラウドからは多くのサークルサイトに `fetch failed` で届かないが、WebFetch では読めることが多いので、Review Queue に出たものは取得エラーでも WebFetch で読む。
+  - 出力の Review Queue には、この実行で見つかった変化に加えて、**夜のCI（3:00）が36時間以内に見つけた変化**も「…に検知」と付いて出る。出典は**まず `node scripts/read-page.js <URL> [探す語]` で読む**（一覧ページの新しい告知は `node scripts/read-page.js --links <URL>`）。waseda.jp などはこれで読める。定期実行では WebFetch が許可待ちで止まり何も読めないことがある（2026-12-13〜16 に実際に起きた）ので、WebFetch は read-page.js で届かないサイトにだけ使い、許可が得られなければそのサイトは飛ばして先に進む（その日の更新全体を止めない）。読めなかった出典の分は追加も変更もしない。
+  - 毎朝、少なくとも次の一覧は read-page.js で新しい告知を確かめる：キャリアセンターのイベント一覧（https://www.waseda.jp/inst/career/students/events/）、競技スポーツセンターのニュース（https://www.waseda.jp/inst/athletic/news/）、WAVOC の募集（https://www.waseda.jp/inst/wavoc/tag/participate/）。
 - EVENT は `events.js` に追加・更新する。**項目は出典の文字のまま**（翻訳・略記の展開・推測をしない）。会場・団体名は `scripts/naming-dictionary.json` にあればその表示名。
 - REVIEW は追加しないで報告に書く。
 - `node scripts/official-event-audit.js` で大学公式のイベント一覧（大学全体・文化推進部・サークルガイド・ICC）と events.js を照らし、未掲載のうち今後14日以内のものを同じ手順で判定する（自動で読める一覧だけ。1回5件まで）。
