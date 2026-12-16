@@ -15648,6 +15648,27 @@ const EVENTS = [
     externalUrl: "https://www.waseda.jp/inst/career/other/2026/11/09/39825/",
     lastUpdated: "2026-12-15",
     isPublished: true
+  },
+
+  // ---- 2026-12-16 文学学術院のイベント一覧から ----
+  {
+    id: "evt-834",
+    title: "【ドイツ語ドイツ文学コース】講演会1/15「Diktatorische Verführung durch Hypnose in Thomas Manns Mario und der Zauberer 」",
+    date: "2027-01-15",
+    startTime: "17:30",
+    endTime: "19:10",
+    location: "早稲田大学戸山キャンパス33号館 16階第10会議室",
+    campus: "toyama",
+    organizer: "早稲田大学文学学術院ドイツ語ドイツ文学コース",
+    category: "lecture",
+    scope: "circle",
+    target: ["student", "public"],
+    feeType: "free",
+    feeText: "無料（告知に料金記載なし）",
+    description: "学生・教職員・一般が対象。ハノーファー大学のドイツ文学の教授を招き、トーマス・マンの作品を題材に話す講演会です。事前申込は不要です。",
+    externalUrl: "https://www.waseda.jp/flas/hss/news/2026/12/10/16508",
+    lastUpdated: "2026-12-16",
+    isPublished: true
   }
 ];
 
