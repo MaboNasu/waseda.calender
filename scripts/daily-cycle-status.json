@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-16",
-  "runId": "2026-12-16-2924d3",
-  "state": "failed",
-  "startedAt": "2026-12-15T23:40:40.747Z",
-  "completedAt": "2026-12-15T23:48:14.101Z",
-  "baseCommit": "2220a140bf797cf876722bc350d5decec78436f4",
-  "eventsSha256": "7e51087257df1fdd308107f63f8658b73285711df8ee799355a9ba519830c41f",
-  "publishedEvents": 802,
+  "date": "2026-12-17",
+  "runId": "2026-12-17-147a92",
+  "state": "success",
+  "startedAt": "2026-12-16T23:40:48.038Z",
+  "completedAt": "2026-12-16T23:44:28.888Z",
+  "baseCommit": "c6ca7d3e6cfcb8a77584a6c105bcf24fc7198230",
+  "eventsSha256": "6275c4c6e9b12f31c2a895a2d886de2578a2a23d2e6b22c174dcc1a32fb4357d",
+  "publishedEvents": 805,
   "queue": {
     "pending": 3,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from 2220a140bf797cf876722bc350d5decec78436f4",
+    "mode": "changed-from c6ca7d3e6cfcb8a77584a6c105bcf24fc7198230",
     "summary": {
-      "A": 0,
+      "A": 1,
       "B": 0,
       "C": 0
     },
@@ -27,7 +27,7 @@
     "applied": []
   },
   "reviewList": [
-    "# 要確認 2026-12-16（確認待ち 3件のうち 3件。1日10件まで）",
+    "# 要確認 2026-12-17（確認待ち 3件のうち 3件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
@@ -36,6 +36,5 @@
     "   |evt-830|fp:eb21be57|2027-02-06 13:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "今日の start の記録がない（先に node scripts/review-queue.js start を実行する）",
-  "failedAt": "2026-12-16T02:12:15.278Z"
+  "note": "今日の追加1件（A）・結果3件"
 }

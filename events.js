@@ -15671,6 +15671,27 @@ const EVENTS = [
     isPublished: true
   },
 
+  // ---- 2026-12-17 文学学術院のイベント一覧から ----
+  {
+    id: "evt-836",
+    title: "【日本語日本文学コース】研究交流会12/22「日本近現代文学を問い直す」",
+    date: "2026-12-22",
+    startTime: "13:00",
+    endTime: "17:15",
+    location: "早稲田大学戸山キャンパス33号館第1会議室",
+    campus: "toyama",
+    organizer: "早稲田大学 大学院文学研究科",
+    category: "lecture",
+    scope: "circle",
+    target: ["student"],
+    feeType: "free",
+    feeText: "参加無料",
+    description: "コロンビア大学の准教授による講演と、大学院生らによる近現代日本文学の研究発表が行われる研究交流会です。事前登録は不要です。",
+    externalUrl: "https://www.waseda.jp/flas/glas/news/2026/12/16/26357",
+    lastUpdated: "2026-12-17",
+    isPublished: true
+  },
+
   // ---- 2026-12-16 Instagram（ラグビー蹴球部 本人）から ----
   {
     id: "evt-835",

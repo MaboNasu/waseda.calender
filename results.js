@@ -1210,6 +1210,29 @@ const RESULTS = {
     detail: "全国大学ラグビーフットボール選手権大会 3回戦 対流通経大",
     sources: [{ url: "https://www.waseda.jp/inst/athletic/news/2026/12/14/64055/", label: "早稲田大学 競技スポーツセンター" }],
     confirmedAt: "2026-12-15"
+  },
+  // ---- 2026-12-17 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-485": {
+    kind: "match",
+    outcome: "win",
+    score: "4-3",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/", label: "早稲田大学 競技スポーツセンター(早慶戦勝敗一覧)" }],
+    confirmedAt: "2026-12-17"
+  },
+  "evt-503": {
+    kind: "match",
+    outcome: "win",
+    score: "11-9",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/", label: "早稲田大学 競技スポーツセンター(早慶戦勝敗一覧)" }],
+    confirmedAt: "2026-12-17"
+  },
+  "evt-788": {
+    kind: "match",
+    outcome: "win",
+    score: "1-0",
+    detail: "前半0-0／後半1-0",
+    sources: [{ url: "https://www.waseda-afc.jp/news-men/150667", label: "早稲田大学ア式蹴球部公式サイト" }],
+    confirmedAt: "2026-12-17"
   }
 };
 

@@ -1048,7 +1048,7 @@
     },
     "evt-050": {
       "status": "not_found",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-17",
       "note": "見つからず"
     },
     "evt-097": {
@@ -1079,6 +1079,41 @@
     "evt-800": {
       "status": "published",
       "checkedAt": "2026-12-15",
+      "note": ""
+    },
+    "evt-719": {
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "note": "見つからず"
+    },
+    "evt-051": {
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "note": "見つからず"
+    },
+    "evt-794": {
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "note": "見つからず"
+    },
+    "evt-827": {
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "note": "見つからず"
+    },
+    "evt-485": {
+      "status": "published",
+      "checkedAt": "2026-12-17",
+      "note": ""
+    },
+    "evt-503": {
+      "status": "published",
+      "checkedAt": "2026-12-17",
+      "note": ""
+    },
+    "evt-788": {
+      "status": "published",
+      "checkedAt": "2026-12-17",
       "note": ""
     }
   }
