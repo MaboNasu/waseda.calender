@@ -15669,6 +15669,27 @@ const EVENTS = [
     externalUrl: "https://www.waseda.jp/flas/hss/news/2026/12/10/16508",
     lastUpdated: "2026-12-16",
     isPublished: true
+  },
+
+  // ---- 2026-12-16 Instagram（ラグビー蹴球部 本人）から ----
+  {
+    id: "evt-835",
+    title: "全国大学ラグビーフットボール選手権大会 準々決勝 早稲田大学 vs 天理大学",
+    date: "2026-12-20",
+    startTime: "14:30",
+    location: "ヤンマースタジアム長居",
+    campus: "outside",
+    organizer: "早稲田大学ラグビー蹴球部",
+    category: "sports",
+    scope: "circle",
+    orgId: "T-004",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "全国大学ラグビーフットボール選手権大会の準々決勝。3回戦で流通経済大学に勝った早稲田が、天理大学と対戦します。開場は11:00。",
+    externalUrl: "https://www.instagram.com/p/Dg9-GyRBbuX/",
+    lastUpdated: "2026-12-16",
+    isPublished: true
   }
 ];
 
