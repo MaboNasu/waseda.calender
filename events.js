@@ -15711,6 +15711,27 @@ const EVENTS = [
     externalUrl: "https://www.instagram.com/p/Dg9-GyRBbuX/",
     lastUpdated: "2026-12-16",
     isPublished: true
+  },
+
+  // ---- 2026-12-18 公式サイトの差分（文学学術院 イベント一覧）から ----
+  {
+    id: "evt-837",
+    title: "Becoming-Media: Cases in Postwar Mountaineering Films",
+    date: "2027-01-08",
+    startTime: "17:00",
+    endTime: "18:45",
+    location: "早稲田大学戸山キャンパス36号館382教室",
+    campus: "toyama",
+    organizer: "総合人文科学研究センター角田柳作記念国際日本学研究所・SGU国際日本学拠点・WCANS「環境人文学の基盤形成―いのちをめぐる真正性」プロジェクト・早稲田大学高等研究所「人新世と人文学」プロジェクト",
+    category: "lecture",
+    scope: "circle",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "1950年代の山岳ドキュメンタリー映画と戦後の登山ブームを、メディアの観点から考える公開講座。使用言語は英語・日本語。",
+    externalUrl: "https://www.waseda.jp/flas/rilas/news/2026/12/15/18073",
+    lastUpdated: "2026-12-18",
+    isPublished: true
   }
 ];
 
