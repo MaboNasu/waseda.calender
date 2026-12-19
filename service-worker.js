@@ -52,7 +52,7 @@ const OFFLINE_RESPONSE = () => new Response('オフラインのため表示で�
 function isFreshnessCritical(url, request) {
   if (request.mode === 'navigate') return true;
   if (url.pathname === '/' || url.pathname.endsWith('.html')) return true;
-  return /\/(events|organizations|script|auth-ui|pwa-install|image-generator|recommendation|event-page|org-page|organizations-page|mypage|results|results-page|ux-improvements|ux-polish|calendar-fixes|mobile-fixes|mobile-home|academic-calendar|facilities|campus-calendar)\.js$/.test(url.pathname)
+  return /\/(events|organizations|script|auth-ui|pwa-install|image-generator|recommendation|event-page|org-page|organizations-page|mypage|results|results-page|ux-improvements|ux-polish|calendar-fixes|mobile-fixes|mobile-home|academic-calendar|facilities|campus-services|campus-calendar)\.js$/.test(url.pathname)
     || /\/(style|ux-improvements|ux-polish|calendar-fixes|mobile-fixes|mobile-home|campus-calendar)\.css$/.test(url.pathname);
 }
 
