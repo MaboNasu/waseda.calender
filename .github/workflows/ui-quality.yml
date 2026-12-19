@@ -98,6 +98,7 @@ jobs:
             service-worker.js \
             academic-calendar.js \
             facilities.js \
+            campus-services.js \
             campus-calendar.js
           do
             echo "Checking $file"

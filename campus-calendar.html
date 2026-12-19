@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>学内カレンダー・図書館開館情報 | Waseda Calendar</title>
-  <meta name="description" content="早稲田大学の大学暦・長期休業・式典の日程と図書館の開館情報を日付・キャンパス別に確認できます。">
+  <title>学内カレンダー・施設営業時間 | Waseda Calendar</title>
+  <meta name="description" content="早稲田大学の大学暦、図書館、生協・学食、学生会館、トレーニングセンター、文化施設、PCルームの日程を確認できます。">
   <link rel="canonical" href="https://wasedacalendar.com/campus-calendar.html">
   <meta name="theme-color" content="#8B0000">
-  <meta property="og:title" content="学内カレンダー・図書館開館情報 | Waseda Calendar">
-  <meta property="og:description" content="早稲田大学の大学暦と図書館開館情報をまとめて確認。">
+  <meta property="og:title" content="学内カレンダー・施設営業時間 | Waseda Calendar">
+  <meta property="og:description" content="早稲田大学の大学暦と学内施設の開館・営業日程をまとめて確認。">
   <meta property="og:url" content="https://wasedacalendar.com/campus-calendar.html">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/icon.png?v=2">
   <link rel="stylesheet" href="style.css?v=47">
-  <link rel="stylesheet" href="campus-calendar.css?v=1">
+  <link rel="stylesheet" href="campus-calendar.css?v=2">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-F4NHVEBKTK"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F4NHVEBKTK');</script>
 </head>
@@ -30,7 +30,7 @@
   <main class="cc-wrap cc-main">
     <div class="cc-intro">
       <h1>学内カレンダー</h1>
-      <p>大学暦と図書館の開館情報を、ひとつのページで。</p>
+      <p>大学暦、図書館、生協・学食、学内施設の日程をひとつのページで。</p>
     </div>
     <section class="cc-picker" aria-label="日付を選択">
       <div>
@@ -72,22 +72,32 @@
             <option value="所沢">所沢</option>
           </select>
         </label>
-        <p class="cc-notice">中央・高田早苗記念・戸山・所沢の4館は2026年度年間予定、主要6館・室は12/22〜1/5の冬季日程を収録。未収録日は通常時間を参考として表示します。</p>
+        <p class="cc-notice">中央・高田早苗記念・戸山・所沢の4館は2026年度年間予定、主要6館・室は12/22〜1/5の冬季日程を収録。日付別の確認済み予定のみ表示します。</p>
         <div id="cc-libraries" aria-live="polite"></div>
         <p class="cc-note">最終確認：2026年12月19日。臨時変更・利用対象・サービス時間は公式案内で確認してください。</p>
         <a class="cc-source" href="https://www.waseda.jp/library/news/2026/11/25/30819/">冬季休業期間の図書館案内</a>
       </section>
     </div>
     <section class="cc-panel cc-other" aria-labelledby="cc-other-title">
-      <h2 id="cc-other-title">その他の学内日程・営業時間</h2>
-      <ul>
-        <li><a href="https://www.waseda.jp/inst/student/news/12549">2026年度冬季休業期間中の学内施設情報</a></li>
-        <li><a href="https://www.wcoop.ne.jp/shop/">早稲田大学生協・食堂の営業カレンダー</a></li>
-        <li><a href="https://www.waseda.jp/inst/student/facility/training">トレーニングセンター</a></li>
-        <li><a href="https://www.waseda.jp/inst/student/facility/studentcenter/about">学生会館</a></li>
-        <li><a href="https://www.waseda.jp/culture/about/facilities/">ミュージアム・文化施設</a></li>
-        <li><a href="https://crai.waseda.jp/clv/i/">PCルーム利用スケジュール</a></li>
-      </ul>
+      <div class="cc-panel-top">
+        <div><h2 id="cc-other-title">学内施設・店舗</h2><span class="cc-muted" id="cc-service-count" aria-live="polite"></span></div>
+        <a class="cc-source" href="https://www.waseda.jp/inst/student/news/12549">公式冬季休業案内</a>
+      </div>
+      <div class="cc-service-filters">
+        <label class="cc-filter" for="cc-category">施設の種類
+          <select id="cc-category">
+            <option value="">すべて</option><option value="coop">生協・学食</option><option value="sport">トレーニングセンター</option><option value="hall">学生会館</option><option value="culture">文化施設</option><option value="pc">PCルーム</option>
+          </select>
+        </label>
+        <label class="cc-filter" for="cc-service-campus">キャンパス
+          <select id="cc-service-campus">
+            <option value="">すべて</option><option value="早稲田">早稲田</option><option value="戸山">戸山</option><option value="西早稲田">西早稲田</option><option value="所沢">所沢</option>
+          </select>
+        </label>
+      </div>
+      <p class="cc-notice">生協27店舗：2026年12月〜2027年1月。学生会館・トレーニングセンター：2026年度。文化施設：主に12〜1月。PCルームは西早稲田A〜Gの冬季休業期間と前後の確認済み日程を収録。日付別の確認済み予定のみ表示します。</p>
+      <div id="cc-services" aria-live="polite"></div>
+      <p class="cc-note">最終確認：2026年12月19日。表示は公表された予定で、リアルタイムの営業・混雑状況ではありません。臨時変更・利用条件は公式情報をご確認ください。</p>
     </section>
   </main>
   <footer class="cc-footer">
@@ -99,6 +109,7 @@
   </footer>
   <script src="academic-calendar.js?v=1"></script>
   <script src="facilities.js?v=1"></script>
-  <script src="campus-calendar.js?v=1"></script>
+  <script src="campus-services.js?v=1"></script>
+  <script src="campus-calendar.js?v=2"></script>
 </body>
 </html>

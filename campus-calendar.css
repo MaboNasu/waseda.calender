@@ -71,3 +71,18 @@
 .cc-home-entry strong { font-size:.95rem; }
 .cc-home-entry span { font-size:.8rem; color:var(--text-secondary); }
 .cc-home-entry:focus-visible { outline:2px solid var(--enjy); outline-offset:2px; }
+
+/* 多数の店舗・施設をコンパクトなカードで比較する。 */
+.cc-service-filters { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px; }
+.cc-service-filters .cc-filter { justify-content:space-between; }
+.cc-service-filters .cc-filter select { min-width:0; flex:1; max-width:250px; }
+#cc-services { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 16px; }
+.cc-service { min-width:0; padding:12px; border:1px solid var(--border); border-radius:7px; overflow-wrap:anywhere; }
+.cc-service .cc-library-heading { gap:4px 8px; }
+.cc-service .cc-library-info { margin-bottom:0; }
+.cc-service .cc-muted { margin-top:4px; }
+@media(max-width:720px) {
+  .cc-service-filters,#cc-services { grid-template-columns:minmax(0,1fr); }
+  .cc-service-filters .cc-filter { margin:5px 0; }
+  .cc-service-filters { margin-bottom:12px; }
+}
