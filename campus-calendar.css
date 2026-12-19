@@ -1,0 +1,73 @@
+/* 学内カレンダー専用。既存ページのレイアウトを変更しない。 */
+.cc-wrap { max-width: 1120px; margin: 0 auto; padding-inline: 24px; }
+.cc-header { background: var(--enjy); color: white; }
+.cc-header-inner { min-height: 64px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; padding-block:10px; }
+.cc-logo { color:white; font-family:var(--font-heading); font-size:1.3rem; font-weight:700; white-space:nowrap; }
+.cc-header nav { display:flex; gap:6px; flex-wrap:wrap; }
+.cc-header nav a { color:white; font-size:.85rem; font-weight:600; padding:8px 12px; border-radius:6px; }
+.cc-header nav a[aria-current] { background:rgba(255,255,255,.16); }
+.cc-main { padding-block:36px 48px; }
+.cc-intro { margin-bottom:24px; }
+.cc-intro h1 { font-size:clamp(1.65rem,4.5vw,2.3rem); font-family:var(--font-heading); color:var(--enjy); }
+.cc-intro p { color:var(--text-secondary); margin-top:6px; }
+.cc-picker { padding:18px 20px; margin-bottom:20px; display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:12px; background:white; border:1px solid var(--border); border-radius:12px; }
+.cc-picker h2 { font-size:1.25rem; font-variant-numeric:tabular-nums; }
+.cc-controls { display:flex; gap:6px; flex-wrap:wrap; }
+.cc-controls button,.cc-controls input,.cc-filter select { padding:8px 10px; min-height:44px; border:1px solid #cbd0d6; border-radius:7px; background:white; color:var(--text-primary); font-size:1rem; }
+.cc-controls button { min-width:44px; font-weight:600; }
+.cc-controls button:hover,.cc-controls button:focus-visible { border-color:var(--enjy); background:var(--enjy-pale); }
+.cc-controls button:disabled { opacity:.5; cursor:default; }
+.cc-controls input { min-width:0; max-width:100%; }
+.cc-layout { display:grid; grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr); gap:18px; align-items:start; }
+.cc-panel { min-width:0; background:white; border:1px solid var(--border); border-radius:12px; padding:20px; }
+.cc-panel-top { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
+.cc-panel h2 { font-size:1.3rem; line-height:1.4; font-weight:700; }
+.cc-panel h3 { font-size:1rem; }
+.cc-source { color:var(--enjy); font-size:.83rem; font-weight:600; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+.cc-muted { color:var(--text-secondary); font-size:.84rem; }
+.cc-divider { border-top:1px solid var(--border); margin:20px 0; }
+.cc-academic-item { display:flex; flex-direction:column; padding:10px 12px; border-left:3px solid var(--enjy); background:var(--gray-50); margin-top:8px; border-radius:5px; }
+.cc-academic-item span { font-size:.85rem; color:var(--text-secondary); }
+.cc-ceremony { border-color:#2a6f8d; }
+.cc-break { border-color:#946200; }
+.cc-agenda-item { display:grid; grid-template-columns: minmax(100px, .95fr) minmax(0, 1.2fr); gap:12px; padding:12px 0; border-bottom:1px solid var(--border); line-height:1.5; }
+.cc-agenda-item span { font-size:.83rem; color:var(--text-secondary); }
+.cc-agenda-item strong { font-size:.92rem; }
+.cc-filter { display:flex; align-items:center; gap:10px; font-size:.9rem; font-weight:600; margin:12px 0; }
+.cc-filter select { width:100%; max-width:220px; }
+.cc-notice { background:#f8f3e9; border-radius:6px; color:#684820; padding:10px 12px; font-size:.82rem; margin-bottom:12px; }
+.cc-library { padding:13px 0; border-bottom:1px solid var(--border); }
+.cc-library-heading { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; }
+.cc-library-info { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:6px 0; }
+.cc-status { padding:4px 8px; border-radius:5px; font-size:.9rem; font-weight:700; }
+.cc-status-scheduled { background:#e5f5ec; color:#155c38; }
+.cc-status-closed { background:#fceced; color:#8b2020; }
+.cc-status-unknown { background:#f3f4f6; color:#374151; }
+.cc-note { color:var(--text-secondary); font-size:.82rem; margin-top:16px; }
+.cc-other { margin-top:18px; }
+.cc-other ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 20px; margin-top:14px; }
+.cc-other a { text-decoration:underline; text-underline-offset:3px; }
+.cc-footer { background:#f1f1f3; padding:24px 0; font-size:.85rem; }
+.cc-footer p { color:var(--text-secondary); margin:10px 0; }
+.cc-footer a { text-decoration:underline; }
+.cc-main :focus-visible, .cc-header :focus-visible { outline:2px solid #a52020; outline-offset:3px; }
+@media(max-width:720px) {
+  .cc-wrap { padding-inline:14px; }
+  .cc-main { padding-block:20px 32px; }
+  .cc-header-inner { flex-direction:column; align-items:flex-start; gap:4px; }
+  .cc-header nav { gap:4px; }
+  .cc-header nav a { min-height:40px; padding:7px 9px; }
+  .cc-layout { grid-template-columns:minmax(0,1fr); gap:14px; }
+  .cc-picker,.cc-panel { padding:14px; }
+  .cc-picker { gap:8px; }
+  .cc-other ul { grid-template-columns:1fr; }
+  .cc-controls { width:100%; }
+  .cc-controls input { flex:1 1 110px; width:110px; padding-inline:4px; }
+  .cc-controls button { padding-inline:6px; }
+}
+
+/* ホームの独立した入口。モバイルのhero非表示ルールに依存しない。 */
+.cc-home-entry { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; min-height:44px; margin-top:10px; padding:10px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:white; color:var(--enjy); }
+.cc-home-entry strong { font-size:.95rem; }
+.cc-home-entry span { font-size:.8rem; color:var(--text-secondary); }
+.cc-home-entry:focus-visible { outline:2px solid var(--enjy); outline-offset:2px; }

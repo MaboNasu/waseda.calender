@@ -1,0 +1,42 @@
+name: Campus calendar browser checks
+on:
+  pull_request:
+    paths:
+      - 'campus-calendar.*'
+      - 'academic-calendar.js'
+      - 'facilities.js'
+      - 'index.html'
+      - 'scripts/check-campus-calendar-browser.js'
+      - '.github/workflows/campus-calendar-ui.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'campus-calendar.*'
+      - 'academic-calendar.js'
+      - 'facilities.js'
+      - 'index.html'
+      - 'scripts/check-campus-calendar-browser.js'
+      - '.github/workflows/campus-calendar-ui.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install test-only browser dependency
+        run: |
+          npm install --prefix "$RUNNER_TEMP/wc-browser" --no-save --no-package-lock playwright@1.56.1
+          "$RUNNER_TEMP/wc-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Check campus calendar at 320–1280px
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/wc-http.log 2>&1 &
+          trap 'kill $!' EXIT
+          for i in {1..20}; do
+            if curl -fsS http://127.0.0.1:8765/campus-calendar.html >/dev/null; then break; fi
+            sleep 1
+          done
+          NODE_PATH="$RUNNER_TEMP/wc-browser/node_modules" node scripts/check-campus-calendar-browser.js

@@ -158,7 +158,7 @@ assertIncludes(generator, '/image-generator.js?v=8', '生成イベントペー�
 assertIncludes(generator, '/auth-ui.js?v=9', '生成イベントページ auth UI version');
 assertIncludes(contactHtml, 'organizations.js?v=9', '問い合わせページ organization data version');
 assertIncludes(serviceWorker, 'image-generator', 'Service Worker freshness-critical assets');
-assertIncludes(serviceWorker, "wc-cache-v19", 'Service Worker cache version');
+assertIncludes(serviceWorker, "wc-cache-v20", 'Service Worker cache version');
 
 // 実データに長文が増えても、UI側に長文対策が残っていることを確認する。
 // 現時点で長文データが無い環境でもチェック自体は失敗させない。

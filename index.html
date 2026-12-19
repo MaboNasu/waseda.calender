@@ -41,6 +41,7 @@
 
   <!-- スタイルシート -->
   <link rel="stylesheet" href="style.css?v=47">
+  <link rel="stylesheet" href="campus-calendar.css?v=1">
 </head>
 <body>
 
@@ -80,6 +81,7 @@
   <button class="nav-btn" onclick="scrollToSection('today-section')">本日のイベント</button>
   <button class="nav-btn" onclick="scrollToSection('upcoming-section')">明日から7日間</button>
   <button class="nav-btn" onclick="scrollToSection('calendar-section')">カレンダー</button>
+  <a class="nav-btn" href="campus-calendar.html">学内カレンダー</a>
   <a class="nav-btn" href="organizations.html">公認団体</a>
   <a class="nav-btn" href="results.html">試合結果</a>
   <a class="nav-btn" href="contact.html">掲載依頼・問い合わせ</a>
@@ -131,6 +133,9 @@
       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"></polyline></svg>
     </span>
   </button>
+  <a id="campus-calendar-entry" class="cc-home-entry" href="campus-calendar.html">
+    <strong>学内カレンダー</strong><span>大学暦・図書館の開館情報 ›</span>
+  </a>
 </div>
 
 
@@ -242,6 +247,7 @@
       <a href="#today-section" onclick="scrollToSection('today-section')">本日のイベント</a>
       <a href="#upcoming-section" onclick="scrollToSection('upcoming-section')">明日から7日間</a>
       <a href="#calendar-section" onclick="scrollToSection('calendar-section')">カレンダー</a>
+      <a href="campus-calendar.html">学内カレンダー</a>
       <a href="organizations.html">公認団体</a>
       <a href="results.html">試合結果</a>
       <a href="contact.html">掲載依頼・問い合わせ</a>

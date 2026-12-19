@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学内カレンダー・図書館開館情報 | Waseda Calendar</title>
+  <meta name="description" content="早稲田大学の大学暦・長期休業・式典の日程と図書館の開館情報を日付・キャンパス別に確認できます。">
+  <link rel="canonical" href="https://wasedacalendar.com/campus-calendar.html">
+  <meta name="theme-color" content="#8B0000">
+  <meta property="og:title" content="学内カレンダー・図書館開館情報 | Waseda Calendar">
+  <meta property="og:description" content="早稲田大学の大学暦と図書館開館情報をまとめて確認。">
+  <meta property="og:url" content="https://wasedacalendar.com/campus-calendar.html">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon.png?v=2">
+  <link rel="stylesheet" href="style.css?v=47">
+  <link rel="stylesheet" href="campus-calendar.css?v=1">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F4NHVEBKTK"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F4NHVEBKTK');</script>
+</head>
+<body>
+  <header class="cc-header">
+    <div class="cc-wrap cc-header-inner">
+      <a class="cc-logo" href="index.html">Waseda Calendar</a>
+      <nav aria-label="サイト内ナビゲーション">
+        <a href="index.html">イベント</a>
+        <a href="campus-calendar.html" aria-current="page">学内カレンダー</a>
+      </nav>
+    </div>
+  </header>
+  <main class="cc-wrap cc-main">
+    <div class="cc-intro">
+      <h1>学内カレンダー</h1>
+      <p>大学暦と図書館の開館情報を、ひとつのページで。</p>
+    </div>
+    <section class="cc-picker" aria-label="日付を選択">
+      <div>
+        <p class="cc-muted">選択中の日付</p>
+        <h2 id="cc-selected" aria-live="polite">日付を選択</h2>
+      </div>
+      <div class="cc-controls">
+        <button type="button" id="cc-prev" aria-label="前の日">‹</button>
+        <input type="date" id="cc-date" aria-label="確認する日付" min="1900-01-01" max="2099-12-31">
+        <button type="button" id="cc-next" aria-label="次の日">›</button>
+        <button type="button" id="cc-today">今日</button>
+      </div>
+    </section>
+    <noscript><p class="cc-notice">日付別表示にはJavaScriptが必要です。<a href="https://www.waseda.jp/top/about/work/organizations/academic-affairs-division/academic-calendar">大学暦</a>・<a href="https://www.waseda.jp/library/services/calendar/">開館カレンダー</a>を確認できます。</p></noscript>
+    <div class="cc-layout">
+      <section class="cc-panel" aria-labelledby="cc-academic-title">
+        <div class="cc-panel-top">
+          <div><h2 id="cc-academic-title">大学暦</h2><span class="cc-muted">2026年度（全学共通）</span></div>
+          <a class="cc-source" href="https://www.waseda.jp/top/about/work/organizations/academic-affairs-division/academic-calendar">公式大学暦</a>
+        </div>
+        <h3 id="cc-academic-date">選択中の日付</h3>
+        <div id="cc-academic-list" aria-live="polite"></div>
+        <div class="cc-divider"></div>
+        <h3>今後の日程</h3>
+        <div id="cc-upcoming"></div>
+        <p class="cc-note">学部・研究科の個別日程は異なる場合があります。</p>
+      </section>
+      <section class="cc-panel" aria-labelledby="cc-library-title">
+        <div class="cc-panel-top">
+          <div><h2 id="cc-library-title">図書館</h2><span class="cc-muted">主要6館・室</span></div>
+          <a class="cc-source" href="https://www.waseda.jp/library/services/calendar/">公式開館カレンダー</a>
+        </div>
+        <label class="cc-filter" for="cc-campus">キャンパス
+          <select id="cc-campus">
+            <option value="">すべて</option>
+            <option value="早稲田">早稲田</option>
+            <option value="戸山">戸山</option>
+            <option value="西早稲田">西早稲田</option>
+            <option value="所沢">所沢</option>
+          </select>
+        </label>
+        <p class="cc-notice">中央・高田早苗記念・戸山・所沢の4館は2026年度年間予定、主要6館・室は12/22〜1/5の冬季日程を収録。未収録日は通常時間を参考として表示します。</p>
+        <div id="cc-libraries" aria-live="polite"></div>
+        <p class="cc-note">最終確認：2026年12月19日。臨時変更・利用対象・サービス時間は公式案内で確認してください。</p>
+        <a class="cc-source" href="https://www.waseda.jp/library/news/2026/11/25/30819/">冬季休業期間の図書館案内</a>
+      </section>
+    </div>
+    <section class="cc-panel cc-other" aria-labelledby="cc-other-title">
+      <h2 id="cc-other-title">その他の学内日程・営業時間</h2>
+      <ul>
+        <li><a href="https://www.waseda.jp/inst/student/news/12549">2026年度冬季休業期間中の学内施設情報</a></li>
+        <li><a href="https://www.wcoop.ne.jp/shop/">早稲田大学生協・食堂の営業カレンダー</a></li>
+        <li><a href="https://www.waseda.jp/inst/student/facility/training">トレーニングセンター</a></li>
+        <li><a href="https://www.waseda.jp/inst/student/facility/studentcenter/about">学生会館</a></li>
+        <li><a href="https://www.waseda.jp/culture/about/facilities/">ミュージアム・文化施設</a></li>
+        <li><a href="https://crai.waseda.jp/clv/i/">PCルーム利用スケジュール</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="cc-footer">
+    <div class="cc-wrap">
+      <a href="index.html">イベントカレンダーへ戻る</a>
+      <p>Waseda Calendarは早稲田大学公式サイトではありません。掲載情報は公式公開資料をもとに整理しています。</p>
+      <a href="contact.html">情報の修正・お問い合わせ</a>
+    </div>
+  </footer>
+  <script src="academic-calendar.js?v=1"></script>
+  <script src="facilities.js?v=1"></script>
+  <script src="campus-calendar.js?v=1"></script>
+</body>
+</html>
