@@ -7,7 +7,7 @@ const origin = 'http://127.0.0.1:8765';
   const browser = await chromium.launch({headless:true});
   try {
     for (const width of [320,375,390,768,1280]) {
-      const page = await browser.newPage({viewport:{width,height:900}});
+      const page = await browser.newPage({viewport:{width,height:900},serviceWorkers:"block"});
       const errors = [];
       page.on('pageerror',err=>errors.push(err.message));
       // Tests use only repository resources; avoid requests to analytics, fonts and Firebase.
