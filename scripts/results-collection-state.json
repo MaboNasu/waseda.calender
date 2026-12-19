@@ -1048,7 +1048,7 @@
     },
     "evt-050": {
       "status": "not_found",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-20",
       "note": "見つからず"
     },
     "evt-097": {
@@ -1063,7 +1063,7 @@
     },
     "evt-767": {
       "status": "not_found",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-20",
       "note": "見つからず"
     },
     "evt-773": {
@@ -1082,23 +1082,23 @@
       "note": ""
     },
     "evt-719": {
-      "status": "not_found",
-      "checkedAt": "2026-12-17",
-      "note": "見つからず"
+      "status": "published",
+      "checkedAt": "2026-12-20",
+      "note": ""
     },
     "evt-051": {
       "status": "not_found",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-20",
       "note": "見つからず"
     },
     "evt-794": {
       "status": "not_found",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-20",
       "note": "見つからず"
     },
     "evt-827": {
       "status": "not_found",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-20",
       "note": "見つからず"
     },
     "evt-485": {
@@ -1115,6 +1115,11 @@
       "status": "published",
       "checkedAt": "2026-12-17",
       "note": ""
+    },
+    "evt-525": {
+      "status": "not_found",
+      "checkedAt": "2026-12-20",
+      "note": "見つからず"
     }
   }
 }

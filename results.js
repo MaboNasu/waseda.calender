@@ -1233,6 +1233,14 @@ const RESULTS = {
     detail: "前半0-0／後半1-0",
     sources: [{ url: "https://www.waseda-afc.jp/news-men/150667", label: "早稲田大学ア式蹴球部公式サイト" }],
     confirmedAt: "2026-12-17"
+  },
+  // ---- 2026-12-20 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-719": {
+    kind: "report",
+    detail: "団体の部",
+    award: "準優勝",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/news/2026/12/17/64175/", label: "早稲田大学 競技スポーツセンター" }],
+    confirmedAt: "2026-12-20"
   }
 };
 
