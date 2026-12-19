@@ -16,6 +16,7 @@ on:
       - 'scripts/generate-sitemap.js'
       - 'scripts/check-scale-ui.js'
       - 'scripts/check-home-sections.js'
+      - 'scripts/check-campus-calendar.js'
       - 'scripts/check-analytics-contract.js'
       - 'docs/SEO_MEASUREMENT_PLAN.md'
       - 'scripts/check-seo-links.js'
@@ -44,6 +45,7 @@ on:
       - 'scripts/generate-sitemap.js'
       - 'scripts/check-scale-ui.js'
       - 'scripts/check-home-sections.js'
+      - 'scripts/check-campus-calendar.js'
       - 'scripts/check-analytics-contract.js'
       - 'docs/SEO_MEASUREMENT_PLAN.md'
       - 'scripts/check-seo-links.js'
@@ -93,7 +95,10 @@ jobs:
             mypage.js \
             contact.js \
             image-generator.js \
-            service-worker.js
+            service-worker.js \
+            academic-calendar.js \
+            facilities.js \
+            campus-calendar.js
           do
             echo "Checking $file"
             node --check "$file"
@@ -107,6 +112,9 @@ jobs:
 
       - name: Check home event classification
         run: node scripts/check-home-sections.js
+
+      - name: Check campus calendar dates and facilities
+        run: node scripts/check-campus-calendar.js
 
       - name: Check event data (format, fee wording, forbidden venue names)
         run: node scripts/check-event-data.js --upcoming 60
