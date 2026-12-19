@@ -35,7 +35,7 @@ const origin = 'http://127.0.0.1:8765';
       assert(await page.locator('#cc-date').inputValue());
       assert.deepEqual(errors,[]);
       await page.goto(origin+'/');
-      const link=page.locator('.hero-cta a[href="campus-calendar.html"]');
+      const link=page.locator('#campus-calendar-entry');
       assert(await link.isVisible());
       assert(await link.evaluate(e=>e.getBoundingClientRect().right<=innerWidth+1));
       await link.click();
@@ -45,6 +45,7 @@ const origin = 'http://127.0.0.1:8765';
         await page.goto(origin+'/?m=v2');
         // v2 uses the existing hamburger navigation; verify its link is present.
         assert.equal(await page.locator('#mobile-nav a[href="campus-calendar.html"]').count(),1);
+        assert(await page.locator('#campus-calendar-entry').isVisible());
       }
       await page.close();
     }
