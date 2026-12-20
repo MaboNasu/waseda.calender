@@ -8904,6 +8904,24 @@ const EVENTS = [
     isPublished: true
   },
   {
+    id: "evt-838",
+    title: "第90回早慶アイスホッケー秋季定期戦",
+    date: "2027-01-09",
+    startTime: "12:00",
+    location: "東伏見ダイドードリンコアイスアリーナ",
+    campus: "outside",
+    organizer: "スケート部ホッケー部門",
+    category: "sports",
+    scope: "circle",
+    target: ["student", "obog", "public"],
+    feeType: "paid",
+    feeText: "有料（金額未掲載）",
+    description: "スケート部ホッケー部門と慶應義塾大学によるアイスホッケーの早慶定期戦。12:00の大OB戦・OB戦から始まり、現役戦は17:30開始。自由席は当日受付、指定席はチケットぴあで販売。",
+    externalUrl: "https://www.waseda.jp/inst/athletic/news/2026/12/21/64261/",
+    lastUpdated: "2026-12-21",
+    isPublished: true
+  },
+  {
     id: "evt-481",
     title: "早慶戦(自転車部)",
     date: "2026-11-15",
