@@ -2058,6 +2058,26 @@
       "status": "dry-run",
       "postId": null,
       "errorType": null
+    },
+    {
+      "postedAt": "2026-12-21T01:25:30.706Z",
+      "postType": "weekly",
+      "targetDate": "2026-12-21",
+      "eventIds": [
+        "evt-146",
+        "evt-241",
+        "evt-370",
+        "evt-786",
+        "evt-821",
+        "evt-766",
+        "evt-681",
+        "evt-749"
+      ],
+      "campaign": "weekly_waseda",
+      "claudeUsed": false,
+      "status": "dry-run",
+      "postId": null,
+      "errorType": null
     }
   ]
 }
