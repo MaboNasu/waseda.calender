@@ -154,7 +154,7 @@ for (const [asset, version] of [['events.js', '8'], ['script.js', '43'], ['auth-
 // キャッシュ/静的生成の版ズレ防止。
 assertIncludes(generator, '/style.css?v=47', '生成イベントページ style version');
 assertIncludes(generator, '/script.js?v=43', '生成イベントページ script version');
-assertIncludes(generator, '/image-generator.js?v=8', '生成イベントページ image generator version');
+assertIncludes(generator, '/image-generator.js?v=9', '生成イベントページ image generator version');
 assertIncludes(generator, '/auth-ui.js?v=9', '生成イベントページ auth UI version');
 assertIncludes(contactHtml, 'organizations.js?v=9', '問い合わせページ organization data version');
 assertIncludes(serviceWorker, 'image-generator', 'Service Worker freshness-critical assets');

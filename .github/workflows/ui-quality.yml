@@ -167,7 +167,7 @@ jobs:
         run: |
           test -n "$(find event -maxdepth 1 -name '*.html' -print -quit)"
           test -n "$(find org -maxdepth 1 -name '*.html' -print -quit)"
-          grep -q '/image-generator.js?v=8' event/*.html
+          grep -q '/image-generator.js?v=9' event/*.html
           grep -q '/style.css?v=47' event/*.html
           grep -q '/style.css?v=47' org/*.html
           grep -q '<urlset' sitemap.xml

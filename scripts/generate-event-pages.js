@@ -540,7 +540,7 @@ function renderEventPageHtml(ev, labelFns, publishedEvents) {
 <script src="/events.js?v=8"></script>
 <script src="/results.js?v=1"></script>
 <script src="/script.js?v=43"></script>
-<script src="/image-generator.js?v=8"></script>
+<script src="/image-generator.js?v=9"></script>
 <script src="/event-page.js?v=15"></script>
 <script type="module" src="/firebase-init.js?v=3"></script>
 <script src="/auth-ui.js?v=9"></script>

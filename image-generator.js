@@ -30,6 +30,7 @@ function loadPostImageBackground() {
 }
 
 /** 行頭に来てはいけない文字（句読点・閉じ括弧・長音などの禁則文字） */
+const KINSOKU_NO_LINE_END = new Set('「『（【〔［｛〈《“‘(['.split(''));
 const KINSOKU_NO_LINE_START = new Set('、。，．・：；？！ヽヾゝゞ々’”）〕］｝〉》」』】ー%,.:;!?)'.split(''));
 
 /** 指定幅に収まるよう末尾を…で省略する */
@@ -42,17 +43,40 @@ function trimTextToWidth(ctx, text, maxWidth) {
   return result + '…';
 }
 
-/** テキストをmaxWidthに収まるよう1文字ずつ折り返す（禁則処理付き）。ctx.fontは呼び出し前に設定しておくこと */
+/**
+ * 折り返しの単位に分ける。英数字の語（"Flügel" "COVID-19" など）とカタカナ語（「ボランティア」など）は
+ * 途中で切らないよう1つの単位にし、それ以外（漢字・ひらがな・記号・空白）は1文字ずつにする。
+ */
+const POST_IMAGE_WORD_RE = /[A-Za-z0-9\u00C0-\u024F'’\-\.&_#@+]+|[\u30A0-\u30FF\u31F0-\u31FF\uFF66-\uFF9F]+|./gsu;
+function splitWrapUnits(text) {
+  return String(text).match(POST_IMAGE_WORD_RE) || [];
+}
+
+/** テキストをmaxWidthに収まるよう折り返す（語の途中で切らない・禁則処理付き）。ctx.fontは呼び出し前に設定しておくこと */
 function wrapTextForCanvas(ctx, text, maxWidth) {
   if (!text) return [''];
 
   const lines = [];
   let current = '';
-  for (const ch of String(text)) {
+  const pushChar = (ch) => {
     const test = current + ch;
     if (current && ctx.measureText(test).width > maxWidth) {
       lines.push(current);
       current = ch;
+    } else {
+      current = test;
+    }
+  };
+  for (const unit of splitWrapUnits(text)) {
+    if (ctx.measureText(unit).width > maxWidth) {
+      // 1行に収まらない長い語だけは、やむを得ず1文字ずつ折り返す
+      for (const ch of unit) pushChar(ch);
+      continue;
+    }
+    const test = current + unit;
+    if (current && ctx.measureText(test).width > maxWidth) {
+      lines.push(current.replace(/\s+$/, ''));
+      current = unit.replace(/^\s+/, '');
     } else {
       current = test;
     }
@@ -68,11 +92,20 @@ function wrapTextForCanvas(ctx, text, maxWidth) {
         lines[i - 1] = candidate;
         lines[i] = lines[i].slice(1);
       } else {
-        const lastChar = lines[i - 1].slice(-1);
-        if (!lastChar) break;
-        lines[i - 1] = lines[i - 1].slice(0, -1);
-        lines[i] = lastChar + lines[i];
+        // 前行の末尾を次行へ戻す。英数字・カタカナの語は途中で切らず、語ごと戻す
+        const units = splitWrapUnits(lines[i - 1]);
+        const lastUnit = units.length > 1 ? units[units.length - 1] : lines[i - 1].slice(-1);
+        if (!lastUnit) break;
+        lines[i - 1] = lines[i - 1].slice(0, -lastUnit.length);
+        lines[i] = lastUnit + lines[i];
       }
+    }
+  }
+  // 開き括弧（「『（【など）で行が終わらないよう、次の行へ送る
+  for (let i = 0; i < lines.length - 1; i++) {
+    while (lines[i].length > 1 && KINSOKU_NO_LINE_END.has(lines[i].slice(-1))) {
+      lines[i + 1] = lines[i].slice(-1) + lines[i + 1];
+      lines[i] = lines[i].slice(0, -1);
     }
   }
 
@@ -245,14 +278,24 @@ function drawPostImageCanvas(ev, bgImage) {
 
   // イベント名：1行化のために縮めず、「2行以内に収まる最大サイズ」を選ぶ
   ctx.textBaseline = 'alphabetic';
-  const titleFit = fitTextBlock(ctx, ev.title || '', {
-    fontWeight: 700,
-    maxWidth: innerWidth,
-    maxFontSize: 54,
-    minFontSize: 26,
-    maxLines: 4,
-    lineHeightRatio: 1.25
-  });
+  // 情報欄（日時・会場・主催）が24px以上で読めるよう、残りの高さを見ながらタイトルの大きさを決める
+  const dateTextForFit = (typeof formatEventDateDisplay === 'function') ? formatEventDateDisplay(ev) : ev.date;
+  const fitRows = [
+    { text: dateTextForFit || '', maxLines: 1 },
+    ...(ev.location ? [{ text: ev.location, maxLines: 2 }] : []),
+    { text: ev.organizer || '', maxLines: 2 }
+  ];
+  const infoHeightAt = (fontSize) => Math.round(fontSize * 0.95) + fitRows.reduce((sum, row) => sum + measureInfoRow(ctx, row.text, innerWidth - 44, fontSize, row.maxLines), 0);
+  const infoBottom = (cardY + cardHeight) - cardBottomPadding;
+  let titleFit = null;
+  for (let maxFont = 54; maxFont >= 30 && !titleFit; maxFont -= 4) {
+    const fit = fitTextBlock(ctx, ev.title || '', { fontWeight: 700, maxWidth: innerWidth, maxFontSize: maxFont, minFontSize: 26, maxLines: 4, lineHeightRatio: 1.25 });
+    const infoTop = cursorY + fit.lines.length * fit.lineHeight + 18 + 18;
+    if (infoTop + infoHeightAt(24) <= infoBottom) titleFit = fit;
+  }
+  if (!titleFit) {
+    titleFit = fitTextBlock(ctx, ev.title || '', { fontWeight: 700, maxWidth: innerWidth, maxFontSize: 30, minFontSize: 26, maxLines: 4, lineHeightRatio: 1.25 });
+  }
   ctx.font = `700 ${titleFit.fontSize}px \"${POST_IMAGE_FONT}\", sans-serif`;
   ctx.fillStyle = c.textPrimary;
   titleFit.lines.forEach((line, i) => {
@@ -267,7 +310,7 @@ function drawPostImageCanvas(ev, bgImage) {
   ctx.moveTo(innerX, cursorY);
   ctx.lineTo(innerX + innerWidth, cursorY);
   ctx.stroke();
-  cursorY += 22;
+  cursorY += 18;
 
   // 日時・会場・主催団体：アイコン列を固定し、長い文字列の2行目を本文位置へ揃える。
   // 残り高さを先に測り、30→28→26→24→22pxの順で最大サイズを採用する。
@@ -282,9 +325,11 @@ function drawPostImageCanvas(ev, bgImage) {
   const remainingHeight = (cardY + cardHeight) - cardBottomPadding - cursorY;
   const infoFontCandidates = [30, 28, 26, 24, 22, 20, 18];
   let chosenInfoFont = infoFontCandidates[infoFontCandidates.length - 1];
+  // 文字はベースライン（文字の下端）に描くので、1行目は文字の高さ分だけ下げないと区切り線に重なる
+  const infoAscent = (fontSize) => Math.round(fontSize * 0.95);
 
   for (const sizeCandidate of infoFontCandidates) {
-    const totalHeight = infoRows.reduce((sum, row) => {
+    const totalHeight = infoAscent(sizeCandidate) + infoRows.reduce((sum, row) => {
       return sum + measureInfoRow(ctx, row.text, infoTextWidth, sizeCandidate, row.maxLines);
     }, 0);
     if (totalHeight <= remainingHeight) {
@@ -292,6 +337,7 @@ function drawPostImageCanvas(ev, bgImage) {
       break;
     }
   }
+  cursorY += infoAscent(chosenInfoFont);
 
   ctx.fillStyle = c.textSecondary;
   infoRows.forEach(row => {
