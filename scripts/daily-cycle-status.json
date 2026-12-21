@@ -1,40 +1,43 @@
 {
   "date": "2026-12-21",
-  "runId": "2026-12-21-64abd9",
+  "runId": "2026-12-21-7db8a4",
   "state": "success",
-  "startedAt": "2026-12-20T23:40:42.094Z",
-  "completedAt": "2026-12-20T23:44:51.777Z",
-  "baseCommit": "d850c0daca573bed8aeeae13d488c56a40f9de7b",
-  "eventsSha256": "51556f8538781953e45af38e79eb9b71cff0e30aee75f6c624099e1f1c1de909",
+  "startedAt": "2026-12-21T08:41:01.930Z",
+  "completedAt": "2026-12-21T08:41:53.492Z",
+  "baseCommit": "9d6a7cc34ffbc54ced7ca77e955b7bda1729542b",
+  "eventsSha256": "b60ead5460f5d03acb0a3995422ef01388fced3c84ab62d2b3c97d83cc49e06a",
   "publishedEvents": 807,
   "queue": {
-    "pending": 3,
+    "pending": 4,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from d850c0daca573bed8aeeae13d488c56a40f9de7b",
+    "mode": "changed-from 9d6a7cc34ffbc54ced7ca77e955b7bda1729542b",
     "summary": {
-      "A": 1,
+      "A": 0,
       "B": 0,
-      "C": 0
+      "C": 1
     },
     "cReasons": {
       "unreadable": 0,
-      "mismatch": 0,
+      "mismatch": 1,
       "weak": 0
     },
-    "applied": []
+    "applied": [
+      "evt-839 → pending"
+    ]
   },
   "reviewList": [
-    "# 要確認 2026-12-21（確認待ち 3件のうち 3件。1日10件まで）",
+    "# 要確認 2026-12-21（確認待ち 4件のうち 4件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
+    "   |evt-839|fp:07d6deb5|2026-12-21 11:00|早慶展|写真部|デザインフェスタギャラリー原宿WEST 2-A, 2-B|食い違い: 終了日 2026-12-26 が出典に書かれていない|https://www.instagram.com/p/DhC4MBekXX2/",
     "   |evt-828|fp:954675db|2027-02-04 17:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "   |evt-829|fp:a3cb09ea|2027-02-05 17:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "   |evt-830|fp:eb21be57|2027-02-06 13:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "今日の追加1件（A 1件）、結果0件"
+  "note": "Instagram取り込み 追加1件（確認待ち1件）"
 }
