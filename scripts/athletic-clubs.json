@@ -1,0 +1,1003 @@
+{
+  "fetchedAt": "2026-12-21",
+  "source": "https://www.waseda.jp/inst/athletic/club/",
+  "clubs": [
+    {
+      "slug": "baseball",
+      "name": "野球部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/baseball/",
+      "schedule": {
+        "2": "下旬～3月上旬 春季キャンプ 3月中旬～4月上旬 春季オープン戦 4月上旬～6月上旬 春季リーグ戦 ※春季リーグ戦の最終週が早慶戦 ※春季リーグ戦終了後、新人戦が行われる 6月中旬 全日本大学野球選手権大会 ※リーグ戦優勝チームのみ出場 8月中旬～9月上旬 夏季オープン戦 9月上旬～11月上旬 秋季リーグ戦 ※秋季リーグ戦の最終週が早慶戦 ※秋季リーグ戦終了後、新人戦が行われる 11月中旬 明治神宮野球大会 ※リーグ戦優勝チームのみ出場"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_baseball"
+        ],
+        "x": [
+          "wasedabbc1901"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "tennis",
+      "name": "庭球部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/tennis/",
+      "schedule": {
+        "2": "関東学生新進テニス選手権大会",
+        "3": "Team REC・早稲田大学インターナショナルテニスオープン",
+        "4": "新勧期",
+        "5": "関東学生テニストーナメント大会 早慶戦",
+        "7": "関東学生テニス選手権大会",
+        "8": "全日本学生テニス選手権大会",
+        "9": "関東テニスリーグ 早慶戦",
+        "10": "全日本大学対抗テニス王座決定試合",
+        "11": "全日本テニス選手権大会",
+        "12": "全日本学生室内テニス選手権大会"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_tennis_team"
+        ],
+        "x": [
+          "wasedatennis"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "rowing",
+      "name": "漕艇部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/rowing/",
+      "schedule": {
+        "4": "早慶対校競漕大会(早慶レガッタ) 5月下旬～6月上旬 全日本選手権大会",
+        "9": "全日本大学選手権大会",
+        "10": "全日本新人選手権大会"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_rowing"
+        ],
+        "x": [
+          "wasedarowing"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "kendo",
+      "name": "剣道部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/kendo/",
+      "schedule": {
+        "1": "寒稽古・予餞会",
+        "2": "オフ",
+        "3": "遠征",
+        "4": "新入生歓迎会",
+        "5": "関東大会（個人）",
+        "6": "早慶合同稽古",
+        "7": "全日本大会（個人）",
+        "8": "合宿",
+        "9": "関東大会（団体）",
+        "10": "全日本大会（団体）",
+        "11": "早慶戦",
+        "12": "新人戦"
+      },
+      "sns": {
+        "instagram": [
+          "wasedakendo"
+        ],
+        "x": [
+          "wasedakendo"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "judo",
+      "name": "柔道部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/judo/",
+      "schedule": {
+        "5": "東京学生柔道優勝大会",
+        "6": "全日本柔道優勝大会",
+        "9": "東京学生柔道体重別選手権大会",
+        "10": "全日本学生柔道体重別選手権大会 全日本学生柔道体重別団体優勝大会",
+        "11": "早慶対抗柔道戦"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_judo"
+        ],
+        "x": [
+          "waseda_judo"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "kyudo",
+      "name": "弓道部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/kyudo/",
+      "schedule": {
+        "3": "新人戦",
+        "4": "女子部記録会",
+        "5": "都学連百射会 早慶明遠的大会 慶應義塾大学定期戦",
+        "6": "全関東学生弓道選手権大会 全国大学弓道選抜大会",
+        "8": "全日本学生弓道選手権大会",
+        "9": "リーグ戦",
+        "10": "リーグ戦",
+        "11": "全日本学生弓道王座決定戦 東西学生弓道選抜対抗試合"
+      },
+      "sns": {
+        "instagram": [
+          "wasedakyudo125"
+        ],
+        "x": [
+          "wasedakyudo125"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "swimming",
+      "name": "水泳部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/swimming/",
+      "schedule": {
+        "1": "冬期六大学対抗戦",
+        "4": "日本選手権 春季六大学",
+        "6": "ジャパンオープン",
+        "7": "早慶戦",
+        "9": "日本学生選手権"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_swimming",
+          "waseda_waterpolo",
+          "waseda_waterpolo_womens",
+          "waseda_artisticswimming"
+        ],
+        "x": [
+          "waseda_swimming",
+          "wasedawp",
+          "wasedamermaid"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "track-field",
+      "name": "競走部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/track-field/",
+      "schedule": {
+        "1": "箱根駅伝",
+        "4": "東京六大学対校",
+        "5": "関東インカレ",
+        "6": "日本選手権",
+        "9": "全日本インカレ",
+        "10": "出雲駅伝",
+        "11": "全日本駅伝"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_kyoso"
+        ],
+        "x": [
+          "Waseda_Kyoso",
+          "Waseda_Kyoso_LD"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "sumo",
+      "name": "相撲部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/sumo/",
+      "schedule": {
+        "4": "全日本大学選抜相撲宇和島大会",
+        "5": "全国大学選抜相撲宇佐大会 東日本学生相撲新人選手権大会",
+        "6": "東日本学生相撲選手権大会",
+        "7": "全日本大学選抜相撲金沢大会 東日本学生相撲個人体重別選手権大会",
+        "8": "全日本大学選抜相撲十和田大会",
+        "9": "全国学生相撲個人体重別選手権大会 東日本学生相撲リーグ戦",
+        "11": "全国学生相撲選手権大会",
+        "12": "全日本相撲選手権大会"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_sumo"
+        ],
+        "x": [],
+        "website": []
+      }
+    },
+    {
+      "slug": "rugby",
+      "name": "ラグビー蹴球部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/rugby/",
+      "schedule": {},
+      "sns": {
+        "instagram": [
+          "wasedarugby_1918",
+          "wurfcwomen"
+        ],
+        "x": [
+          "waseda_rugby",
+          "rugby_waseda"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "alpine",
+      "name": "山岳部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/alpine/",
+      "schedule": {
+        "2": "春山合宿",
+        "3": "スキー合宿",
+        "4": "新歓期",
+        "5": "残雪期合宿",
+        "6": "新人合宿",
+        "8": "夏山合宿",
+        "11": "新雪期合宿",
+        "12": "冬山合宿"
+      },
+      "sns": {
+        "instagram": [
+          "wasedaalpineclub"
+        ],
+        "x": [
+          "1920_wac"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "skiing",
+      "name": "スキー部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/skiing/",
+      "schedule": {
+        "1": "試合期（国体、全日本学生選手権、全日本選手権および国際大会）",
+        "2": "試合期（国体、全日本学生選手権、全日本選手権および国際大会）",
+        "3": "試合期（国体、全日本学生選手権、全日本選手権および国際大会）",
+        "5": "GW雪上合宿",
+        "6": "ミニ合宿、夏季インカレ",
+        "7": "ミニ合宿、夏季インカレ",
+        "8": "全体合宿・部門別合宿",
+        "9": "全体合宿・部門別合宿",
+        "10": "月海外雪上合宿",
+        "11": "月海外雪上合宿"
+      },
+      "sns": {
+        "instagram": [
+          "wasedaskiteam"
+        ],
+        "x": [],
+        "website": []
+      }
+    },
+    {
+      "slug": "skating",
+      "name": "スケート部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/skating/",
+      "schedule": {},
+      "sns": {
+        "instagram": [
+          "waseda.icehockey",
+          "waseda_speedskatingteam",
+          "waseda_figureskate"
+        ],
+        "x": [
+          "Wasedaicehockey",
+          "Wasedaspeed",
+          "was_figureskate"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "basketball",
+      "name": "バスケットボール部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/basketball/",
+      "schedule": {
+        "1": "天皇杯・皇后杯 全日本総合バスケットボール選手権大会（男女）",
+        "3": "東京六大学リーグ戦（男子）",
+        "4": "京王電鉄杯（男子）",
+        "5": "関東大学バスケットボール選手権大会（男女）、早関バスケットボール定期戦（男子）",
+        "6": "関東大学バスケットボール新人戦（男女）、早慶バスケットボール定期戦（男女）",
+        "8": "夏合宿",
+        "9": "関東大学バスケットボールリーグ戦（男女）",
+        "10": "関東大学バスケットボールリーグ戦（男女）",
+        "11": "全日本大学バスケットボール選手権大会（男女）、東京六大学リーグ戦（女子）"
+      },
+      "sns": {
+        "instagram": [
+          "waseda__bigbearsbb",
+          "waseda_basketball_bigbears"
+        ],
+        "x": [
+          "w_basketball"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "soccer",
+      "name": "ア式蹴球部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/soccer/",
+      "schedule": {},
+      "sns": {
+        "instagram": [
+          "waseda.univ.afc",
+          "waseda_ajyo"
+        ],
+        "x": [
+          "wasedasoccer",
+          "WasedaAjyo"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "equestrian",
+      "name": "馬術部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/equestrian/",
+      "schedule": {
+        "3": "東京六大学馬術大会",
+        "5": "関東学生選手権大会",
+        "6": "関東学生三大大会",
+        "9": "関東学生争覇戦・早学戦",
+        "11": "全日本学生馬術競技大会・早慶戦",
+        "12": "全日本学生馬術選手権大会"
+      },
+      "sns": {
+        "instagram": [
+          "whrc1927"
+        ],
+        "x": [
+          "umaumauma01927"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "table-tennis",
+      "name": "卓球部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/table-tennis/",
+      "schedule": {
+        "1": "天皇杯・皇后杯 全日本選手権",
+        "5": "春季関東学生卓球リーグ戦",
+        "7": "全日本大学総合卓球選手権大会・団体の部",
+        "9": "秋季関東学生卓球リーグ戦",
+        "10": "全日本大学総合卓球選手権大会・個人の部"
+      },
+      "sns": {
+        "instagram": [
+          "wasedattc"
+        ],
+        "x": [
+          "wasedatt"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "boxing",
+      "name": "ボクシング部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/boxing/",
+      "schedule": {
+        "5": "～7月 関東大学リーグ・トーナメント戦 8月～10月 国民体育大会予選・全日本選手権予選",
+        "10": "国民体育大会・早明戦",
+        "11": "全日本選手権",
+        "12": "早慶戦 随時 オープン戦"
+      },
+      "sns": {
+        "instagram": [
+          "wasedaboxing"
+        ],
+        "x": [
+          "wasedaboxing"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "gymnastics",
+      "name": "体操部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/gymnastics/",
+      "schedule": {
+        "4": "下旬 東日本グループ選手権大会（東日本学生選手権大会予選） 全日本個人総合選手権大会 5月中旬 NHK杯 5月下旬 東日本学生選手権大会 6月下旬 全日本種目別選手権大会 8月上旬 全日本学生選手権大会 10月下旬 関東学生新人・交流選手権大会 11月下旬 全日本団体選手権大会 早慶対抗定期戦"
+      },
+      "sns": {
+        "instagram": [],
+        "x": [],
+        "website": []
+      }
+    },
+    {
+      "slug": "karate",
+      "name": "空手部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/karate/",
+      "schedule": {
+        "1": "寒稽古（7日間）",
+        "2": "自主稽古期間",
+        "3": "正規練習開始",
+        "4": "六大戦（8日）、前期合同練習会（中旬）",
+        "5": "関東個人（上旬）、新人歓迎会（中旬）、東日本団体（下旬）",
+        "6": "全日本個人（中旬）",
+        "7": "前期納会（中旬）",
+        "8": "夏合宿（7泊8日）",
+        "9": "後期合同練習会（中旬）",
+        "10": "関東個人（上旬）、関東団体（下旬）",
+        "11": "早慶戦（上旬）、全日本団体（中旬）",
+        "12": "後期納会（中旬）"
+      },
+      "sns": {
+        "instagram": [
+          "wasedakarate"
+        ],
+        "x": [
+          "WasedaKaratebu"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "volleyball",
+      "name": "バレーボール部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/volleyball/",
+      "schedule": {
+        "4": "春季リーグ戦",
+        "5": "春季リーグ戦",
+        "6": "東日本インカレ、早慶戦",
+        "9": "秋季リーグ戦",
+        "10": "秋季リーグ戦",
+        "12": "全日本インカレ"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_volley",
+          "waseda_volleyball"
+        ],
+        "x": [
+          "waseda_vb"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "wrestling",
+      "name": "レスリング部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/wrestling/",
+      "schedule": {
+        "3": "東京六大学戦",
+        "4": "ジュニアクイーンズカップ、JOCジュニアオリンピックカップ、",
+        "5": "東日本学生リーグ戦",
+        "6": "東日本学生春季新人戦、東日本女子学生選手権、明治杯全日本選抜",
+        "8": "夏合宿、全日本学生選手権",
+        "9": "早慶関戦、早慶関関戦",
+        "10": "国民体育大会、全日本女子オープン選手権、全日本大学グレコローマン選手権",
+        "11": "内閣総理大臣杯全日本大学選手権、東日本学生秋季新人戦",
+        "12": "天皇杯全日本選手権、早慶戦"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_wrestling"
+        ],
+        "x": [
+          "WasedaWrestling"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "automobile",
+      "name": "自動車部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/automobile/",
+      "schedule": {
+        "3": "全関東学生自動車運転競技選手権大会",
+        "5": "入部式、全関東学生ジムカーナ選手権大会",
+        "6": "全関東学生ダートトライアル選手権大会",
+        "7": "全日本学生ダートトライアル選手権大会",
+        "8": "正課授業自動車、全日本学生ジムカーナ選手権大会",
+        "9": "部員合宿",
+        "10": "GT Young Challenge 予選大会",
+        "11": "全日本学生自動車運転競技選手権大会",
+        "12": "早慶対抗ジムカーナ定期戦、 GT Young Challenge 決勝大会、卒部式、納会"
+      },
+      "sns": {
+        "instagram": [
+          "wuac_107"
+        ],
+        "x": [
+          "wuac_waseda"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "american-football",
+      "name": "米式蹴球部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/american-football/",
+      "schedule": {
+        "1": "日本選手権「ライスボウル」、関東学生オールスター戦「カレッジボウル」",
+        "2": "高校キャラバン",
+        "3": "アメリカンフットボール体験イベント、高校キャラバン",
+        "4": "早慶戦、春季オープン戦",
+        "5": "体育会新人パレード、春季オープン戦",
+        "6": "関西大学定期戦、春季オープン戦、ボランティア",
+        "7": "高校クリニック",
+        "8": "夏合宿",
+        "9": "秋季リーグ戦",
+        "10": "秋季リーグ戦",
+        "11": "秋季リーグ戦",
+        "12": "秋季リーグ戦、東日本代表校決定戦、全日本大学選手権「毎日甲子園ボウル」"
+      },
+      "sns": {
+        "instagram": [
+          "wasedafootball"
+        ],
+        "x": [
+          "wasedafootball"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "sailing",
+      "name": "ヨット部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/sailing/",
+      "schedule": {
+        "5": "春季関東学生ヨット選手権大会",
+        "6": "関東学生ヨット個人選手権大会 早稲田同志社ヨット定期戦",
+        "7": "早慶ヨット定期戦",
+        "8": "全日本学生ヨット個人選手権大会",
+        "9": "全日本学生女子ヨット選手権大会",
+        "10": "秋季関東学生ヨット選手権大会",
+        "11": "全日本学生ヨット選手権大会"
+      },
+      "sns": {
+        "instagram": [
+          "wasedayacht"
+        ],
+        "x": [
+          "Sailwaseda"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "handball",
+      "name": "ハンドボール部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/handball/",
+      "schedule": {},
+      "sns": {
+        "instagram": [
+          "waseda_handball",
+          "waseda_f_handball"
+        ],
+        "x": [
+          "waseda_hand"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "hockey",
+      "name": "ホッケー部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/hockey/",
+      "schedule": {
+        "4": "春季関東学生ホッケーリーグ",
+        "5": "春季関東学生ホッケーリーグ",
+        "6": "春季関東学生ホッケーリーグ、全日本学生王座決定戦",
+        "8": "合宿",
+        "9": "秋季関東学生ホッケーリーグ",
+        "10": "秋季関東学生ホッケーリーグ",
+        "11": "インカレ、早慶戦"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_hockey",
+          "wasedahockey_girls"
+        ],
+        "x": [
+          "waseda_hockey"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "fencing",
+      "name": "フェンシング部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/fencing/",
+      "schedule": {},
+      "sns": {
+        "instagram": [
+          "waseda.fencing__official"
+        ],
+        "x": [
+          "wasedafencing"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "cheerleading",
+      "name": "応援部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/cheerleading/",
+      "schedule": {
+        "1": "箱根駅伝応援、東京都大学アンサンブルコンテスト",
+        "3": "春季合宿、卒部式",
+        "4": "新勧期、東京六大学野球春季リーグ戦応援",
+        "5": "華の早慶戦(六大学野球)、体育各部新人パレード",
+        "6": "「六旗の下に」",
+        "7": "各部早慶戦応援、東京六大学応援団連盟合同演奏会",
+        "8": "東京都大学吹奏楽コンクール、USA チアリーディング&ダンス学生選手権大会、夏合宿、東京都マーチングコンテスト",
+        "9": "東京六大学野球秋季リーグ戦応援",
+        "10": "早慶戦前夜祭 稲穂祭、華の早慶戦(六大学野球)",
+        "12": "吹奏楽団定期演奏会、早明ラグビー、チアリーディングステージ、代交代式"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_ouen"
+        ],
+        "x": [
+          "WU_ouen",
+          "wuccband"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "soft-tennis",
+      "name": "軟式庭球部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/soft-tennis/",
+      "schedule": {
+        "1": "オフ明け",
+        "2": "労務期間",
+        "3": "高知合宿",
+        "4": "春季六大学リーグ戦、個人戦",
+        "5": "春季関東リーグ戦、選手権、シングルス",
+        "6": "春季早慶戦、東日本学生大学対抗",
+        "7": "春季早慶戦、東日本学生大学対抗",
+        "8": "全日本大学対抗、選手権、シングルス",
+        "9": "早関戦、秋季六大学リーグ戦",
+        "10": "秋季関東リーグ戦",
+        "11": "各種インドア大会、全早慶戦",
+        "12": "東西六大学、オフ"
+      },
+      "sns": {
+        "instagram": [],
+        "x": [
+          "wasedanantei_"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "junko-baseball",
+      "name": "準硬式野球部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/junko-baseball/",
+      "schedule": {
+        "3": "関東選手権大会",
+        "4": "春季六大学リーグ",
+        "5": "春季六大学リーグ",
+        "6": "春季六大学リーグ、全日本大会予選",
+        "8": "全日本選手権大会",
+        "9": "秋季六大学リーグ",
+        "10": "秋季六大学リーグ",
+        "11": "秋季六大学リーグ、関東王座決定戦"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_junko"
+        ],
+        "x": [
+          "waseda_junko"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "cycling",
+      "name": "自転車部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/cycling/",
+      "schedule": {
+        "3": "明治神宮外苑大学クリテリウム 春合宿",
+        "5": "ゴールデンウィーク合宿 東日本学生選手権トラック自転車競技大会 全日本学生選手権チームロードタイムトライアル大会",
+        "6": "全日本学生選手権個人ロードタイムトライアル大会 全日本学生選手権個人ロードレース大会",
+        "7": "全日本学生選手権トラック自転車競技大会",
+        "8": "夏合宿 全日本大学対抗選手権",
+        "10": "東日本学生選手権 新人戦 国民体育大会",
+        "11": "早慶戦 六大学対抗戦"
+      },
+      "sns": {
+        "instagram": [
+          "wasedacycling"
+        ],
+        "x": [
+          "waseda_cycling"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "badminton",
+      "name": "バドミントン部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/badminton/",
+      "schedule": {},
+      "sns": {
+        "instagram": [
+          "wsd.bad"
+        ],
+        "x": [
+          "waseda_bad"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "aviation",
+      "name": "航空部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/aviation/",
+      "schedule": {
+        "2": "長期合宿",
+        "3": "全日本学生グライダー競技選手権大会 早慶対抗グライダー競技会",
+        "4": "新歓・新入生体験搭乗会",
+        "5": "新人合宿",
+        "6": "部会",
+        "8": "長期合宿",
+        "9": "東京六大学対抗グライダー競技会",
+        "10": "全日本グライダー新人競技会 関東学生グライダー競技会",
+        "11": "OB・OG・保護者搭乗会",
+        "12": "納会"
+      },
+      "sns": {
+        "instagram": [
+          "waseda.aviation"
+        ],
+        "x": [
+          "waseda_aviation"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "wandervogel",
+      "name": "ワンダーフォーゲル部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/wandervogel/",
+      "schedule": {
+        "2": "プレ春合宿",
+        "3": "春合宿",
+        "4": "新歓合宿",
+        "6": "練成合宿",
+        "8": "夏合宿",
+        "10": "秋合宿",
+        "12": "冬合宿"
+      },
+      "sns": {
+        "instagram": [
+          "wasedawangel"
+        ],
+        "x": [
+          "wwv1949"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "golf",
+      "name": "ゴルフ部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/golf/",
+      "schedule": {
+        "2": "春季合宿",
+        "3": "春季合宿",
+        "4": "新歓期 春季合宿",
+        "5": "春季リーグ戦",
+        "6": "全国大学ゴルフ対抗戦",
+        "8": "関東学生ゴルフ選手権 日本学生ゴルフ選手権 夏季合宿 早慶戦",
+        "9": "夏季合宿 秋季リーグ戦",
+        "10": "朝日杯争奪日本学生ゴルフ選手権 信夫杯争奪日本大学ゴルフ対抗戦",
+        "12": "会長杯争奪関東学生ゴルフ選手権"
+      },
+      "sns": {
+        "instagram": [
+          "wasedauniv_golf"
+        ],
+        "x": [
+          "Waseda_Golf"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "weightlifting",
+      "name": "ウエイトリフティング部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/weightlifting/",
+      "schedule": {
+        "3": "全日本ジュニア選手権大会 春合宿 予餞会",
+        "5": "全日本学生個人選手権大会 新入生歓迎会",
+        "6": "全日本選手権",
+        "7": "東日本大学対抗選手権大会",
+        "8": "夏合宿",
+        "9": "東日本個人選手権大会 東日本新人選手権大会 都道府県対抗女子選手権大会",
+        "10": "国民体育大会 全日本学生新人選手権大会 早慶戦",
+        "11": "全日本大学対抗選手権大会 レディースカップ全日本女子選抜選手権大会",
+        "12": "納会"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_weightlifting"
+        ],
+        "x": [],
+        "website": []
+      }
+    },
+    {
+      "slug": "shooting",
+      "name": "射撃部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/shooting/",
+      "schedule": {
+        "3": "春合宿",
+        "4": "新人合宿",
+        "5": "春季関東大会",
+        "6": "春季東京六大学定期戦、東日本大会、新人ビームライフル大会",
+        "7": "学生選抜大会",
+        "8": "夏合宿、デジタルライフル大会",
+        "9": "秋季関東大会",
+        "10": "全日本大会、秋季東京六大学定期戦",
+        "11": "新人戦、早慶戦"
+      },
+      "sns": {
+        "instagram": [
+          "waseda.shooting_pr"
+        ],
+        "x": [
+          "WRSC_PR"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "aikido",
+      "name": "合気道部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/aikido/",
+      "schedule": {
+        "1": "寒稽古",
+        "3": "春合宿、二十大学合同稽古会",
+        "4": "五大学合同稽古会",
+        "5": "関東学生合気道新人競技大会、新歓コンパ",
+        "6": "関東学生合気道競技春季大会、昇級昇段審査",
+        "7": "前期納会",
+        "8": "夏合宿",
+        "9": "関東学生合気道競技個人選手権、昇級昇段審査",
+        "10": "早慶合気道定期競技大会",
+        "11": "関東学生合気道競技秋季大会",
+        "12": "昇級昇段審査、後期納会"
+      },
+      "sns": {
+        "instagram": [
+          "waseda.aikido_club"
+        ],
+        "x": [
+          "waseda_aikido"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "archery",
+      "name": "アーチェリー部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/archery/",
+      "schedule": {
+        "1": "射初め会",
+        "2": "インカレインドア",
+        "3": "春合宿、歓送会",
+        "4": "新歓、リーグ戦",
+        "6": "王座決定戦",
+        "7": "総会、インカレフィールド予選、前期納射会",
+        "8": "インカレターゲット予選、夏合宿、同志社大学定期戦",
+        "9": "インカレターゲット、早立戦",
+        "10": "六大学定期戦、インカレフィールド、早慶明新人戦",
+        "11": "学連新人戦、早慶戦、オール早稲田",
+        "12": "インカレインドア予選、後期納射会"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_archery1960"
+        ],
+        "x": [
+          "WasedaArchery"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "softball",
+      "name": "ソフトボール部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/softball/",
+      "schedule": {},
+      "sns": {
+        "instagram": [
+          "waseda_softball_mens",
+          "waseda_softball"
+        ],
+        "x": [
+          "w_softball2013"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "nippon-kempo",
+      "name": "日本拳法部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/nippon-kempo/",
+      "schedule": {
+        "5": "東日本大学リーグ戦",
+        "6": "全国大学選抜選手権大会・矢野杯争奪東日本学生個人選手権大会",
+        "7": "東京都日本拳法選手権大会",
+        "9": "日本拳法総合選手権大会",
+        "10": "東日本大学選手権大会、全日本学生拳法個人選手権大会、東日本総合選手権、東日本新人戦",
+        "11": "早慶戦",
+        "12": "全日本学生拳法選手権大会"
+      },
+      "sns": {
+        "instagram": [
+          "waseda_nikken"
+        ],
+        "x": [],
+        "website": []
+      }
+    },
+    {
+      "slug": "lacrosse",
+      "name": "ラクロス部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/lacrosse/",
+      "schedule": {
+        "3": "春合宿",
+        "4": "六大戦",
+        "5": "早慶戦、ルネッサンスオープン、新人戦あすなろカップ、スーパーカップ",
+        "6": "ファンリーグ",
+        "7": "フレッシュマンキャンプ",
+        "8": "夏合宿、関東学生ラクロスリーグ戦、Bリーグ、新人戦サマーステージ",
+        "9": "関東学生ラクロスリーグ戦、Bリーグ",
+        "10": "関東学生ラクロスリーグ戦、Bリーグ",
+        "11": "関東学生ラクロスリーグ戦FINAL4・FINAL、全日本大学選手権大会",
+        "12": "全日本選手権大会、新人戦ウインターステージ、長期オフ"
+      },
+      "sns": {
+        "instagram": [
+          "wasedalax_redbats",
+          "wasedalax"
+        ],
+        "x": [
+          "redbats_waseda",
+          "blog"
+        ],
+        "website": []
+      }
+    },
+    {
+      "slug": "shorinji-kempo",
+      "name": "少林寺拳法部",
+      "sourceUrl": "https://www.waseda.jp/inst/athletic/club/shorinji-kempo/",
+      "schedule": {
+        "3": "本部合宿",
+        "4": "新歓活動",
+        "5": "少林寺拳法関東学生大会",
+        "6": "新入生合宿",
+        "7": "東京都大会",
+        "9": "夏合宿 関東学生新人大会",
+        "11": "少林寺拳法全日本学生大会",
+        "12": "早慶定期戦"
+      },
+      "sns": {
+        "instagram": [
+          "wasedashorinji2026"
+        ],
+        "x": [
+          "wasedashorinji"
+        ],
+        "website": []
+      }
+    }
+  ]
+}
