@@ -3,6 +3,60 @@
     "the_haruki_murakami_library": {
       "organizer": "早稲田大学国際文学館(村上春樹ライブラリー)",
       "approvedAt": "2026-12-07"
+    },
+    "waseda_speedskatingteam": {
+      "orgId": "T-027",
+      "organizer": "早稲田大学スケート部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/skating/"
+    },
+    "waseda_figureskate": {
+      "orgId": "T-027",
+      "organizer": "早稲田大学スケート部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/skating/"
+    },
+    "waseda_volleyball": {
+      "orgId": "T-032",
+      "organizer": "早稲田大学バレーボール部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/volleyball/"
+    },
+    "waseda_f_handball": {
+      "orgId": "T-036",
+      "organizer": "早稲田大学ハンドボール部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/handball/"
+    },
+    "wasedahockey_girls": {
+      "orgId": "T-037",
+      "organizer": "早稲田大学ホッケー部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/hockey/"
+    },
+    "waseda_softball": {
+      "orgId": "T-045",
+      "organizer": "早稲田大学ソフトボール部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/softball/"
+    },
+    "waseda_waterpolo": {
+      "orgId": "T-005",
+      "organizer": "早稲田大学水泳部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/swimming/"
+    },
+    "waseda_waterpolo_womens": {
+      "orgId": "T-005",
+      "organizer": "早稲田大学水泳部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/swimming/"
+    },
+    "waseda_artisticswimming": {
+      "orgId": "T-005",
+      "organizer": "早稲田大学水泳部",
+      "approvedAt": "2026-12-21",
+      "evidence": "https://www.waseda.jp/inst/athletic/club/swimming/"
     }
   }
 }
