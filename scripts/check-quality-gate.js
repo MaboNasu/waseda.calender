@@ -328,6 +328,30 @@ test('料金：「無料（告知に料金記載なし）」は大学機関の�
   assert.strictEqual(V.feeCheck({ ...ev, organizer: '演劇研究会' }, '日時').ok, false);
 });
 
+test('体育各部の年間スケジュールを月ごとに読む（中身が空の月を飛ばす）', () => {
+  const A = require('./athletic-clubs');
+  const t = '部員数 222名 スケジュール 10月 稲穂祭 11月 12月 吹奏楽団定期演奏会、チアリーディングステージ 1月 箱根駅伝応援 2月 3月 卒部式 練習日時 火';
+  const sch = A.parseSchedule(t);
+  assert.strictEqual(sch['12'], '吹奏楽団定期演奏会、チアリーディングステージ');
+  assert.strictEqual(sch['11'], undefined);
+  assert.strictEqual(sch['3'], '卒部式');
+});
+test('恒例行事の見張り：載っていない行事だけ出し、合宿・納会は出さない', () => {
+  const W = require('./annual-watch');
+  assert.ok(W.INTERNAL_RE.test('冬山合宿') && W.INTERNAL_RE.test('後期納会') && !W.INTERNAL_RE.test('チアリーディングステージ'));
+});
+test('Chrome で読む情報源：local で直近に変化したものだけ、重要度順', () => {
+  const Q = require('./local-read-queue');
+  const now = Date.parse('2026-12-21T00:00:00Z');
+  const q = Q.queue({ now, sources: [
+    { id: 'a', preferredReader: 'local', priority: 'B', lastChangedAt: '2026-12-20T20:00:00Z' },
+    { id: 'b', preferredReader: 'local', priority: 'A', lastChangedAt: '2026-12-19T20:00:00Z' },
+    { id: 'c', preferredReader: 'cloud', priority: 'A', lastChangedAt: '2026-12-20T20:00:00Z' },
+    { id: 'd', preferredReader: 'local', priority: 'A', lastChangedAt: '2026-12-10T20:00:00Z' },
+  ] });
+  assert.deepStrictEqual(q.map((s) => s.id), ['b', 'a']);
+});
+
 (async () => {
   for (const t of tests) {
     try {

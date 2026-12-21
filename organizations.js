@@ -6801,7 +6801,7 @@ const ORGANIZATIONS = [
     registrationType: "体育各部",
     description: "",
     instagramUrl: "https://www.instagram.com/wasedakyudo125/",
-    twitterUrl: "",
+    twitterUrl: "https://x.com/wasedakyudo125",
     guideUrl: "",
     websiteUrl: "https://www.waseda-kyudo.net/game2026/",
     relatedEventIds: []
@@ -6815,7 +6815,7 @@ const ORGANIZATIONS = [
     registrationType: "体育各部",
     description: "",
     instagramUrl: "https://www.instagram.com/waseda.univ.afc/",
-    twitterUrl: "",
+    twitterUrl: "https://x.com/wasedasoccer",
     guideUrl: "",
     websiteUrl: "https://www.waseda-afc.jp/",
     relatedEventIds: []
@@ -6843,7 +6843,7 @@ const ORGANIZATIONS = [
     registrationType: "体育各部",
     description: "",
     instagramUrl: "https://www.instagram.com/wasedarugby_1918/",
-    twitterUrl: "",
+    twitterUrl: "https://x.com/waseda_rugby",
     guideUrl: "",
     websiteUrl: "https://www.wasedarugby.com/schedule",
     relatedEventIds: []
@@ -6856,8 +6856,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/waseda_swimming/",
+    twitterUrl: "https://x.com/waseda_swimming",
     guideUrl: "",
     websiteUrl: "https://wasedaswim.com/schedule",
     relatedEventIds: []
@@ -6871,7 +6871,7 @@ const ORGANIZATIONS = [
     registrationType: "体育各部",
     description: "",
     instagramUrl: "https://www.instagram.com/waseda__bigbearsbb/",
-    twitterUrl: "",
+    twitterUrl: "https://x.com/w_basketball",
     guideUrl: "",
     websiteUrl: "https://waseda-basketball.com/schedule",
     relatedEventIds: []
@@ -6899,7 +6899,7 @@ const ORGANIZATIONS = [
     registrationType: "体育各部",
     description: "",
     instagramUrl: "https://www.instagram.com/waseda_baseball/",
-    twitterUrl: "",
+    twitterUrl: "https://x.com/wasedabbc1901",
     guideUrl: "",
     websiteUrl: "http://www.wasedabbc.org/",
     relatedEventIds: []
@@ -6912,8 +6912,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/wuac_107/",
+    twitterUrl: "https://x.com/wuac_waseda",
     guideUrl: "",
     websiteUrl: "http://wuac.com/posts/schedule/",
     relatedEventIds: []
@@ -6941,7 +6941,7 @@ const ORGANIZATIONS = [
     registrationType: "体育各部",
     description: "",
     instagramUrl: "https://www.instagram.com/waseda_junko/",
-    twitterUrl: "",
+    twitterUrl: "https://x.com/waseda_junko",
     guideUrl: "",
     websiteUrl: "https://w-junkoh.com/schedule",
     relatedEventIds: []
@@ -6954,8 +6954,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/waseda_ouen/",
+    twitterUrl: "https://x.com/WU_ouen",
     guideUrl: "",
     websiteUrl: "http://www.w-ouen.com/",
     relatedEventIds: []
@@ -6968,8 +6968,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/wasedakendo/",
+    twitterUrl: "https://x.com/wasedakendo",
     guideUrl: "",
     websiteUrl: "http://www.waseda-kendo.com/",
     relatedEventIds: []
@@ -6982,8 +6982,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/wsd.bad/",
+    twitterUrl: "https://x.com/waseda_bad",
     guideUrl: "",
     websiteUrl: "https://waseda-bad.com/blog/年間スケジュール/",
     relatedEventIds: []
@@ -6997,7 +6997,7 @@ const ORGANIZATIONS = [
     registrationType: "体育各部",
     description: "",
     instagramUrl: "https://www.instagram.com/waseda_tennis_team/",
-    twitterUrl: "",
+    twitterUrl: "https://x.com/wasedatennis",
     guideUrl: "",
     websiteUrl: "https://www.wasedatennis.net/",
     relatedEventIds: []
@@ -7010,8 +7010,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/waseda_kyoso/",
+    twitterUrl: "https://x.com/Waseda_Kyoso",
     guideUrl: "",
     websiteUrl: "https://waseda-ac.jp/competition/schedule",
     relatedEventIds: []
@@ -7024,8 +7024,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/waseda_judo/",
+    twitterUrl: "https://x.com/waseda_judo",
     guideUrl: "",
     websiteUrl: "http://www.waseda-judo.com/",
     relatedEventIds: []
@@ -7038,8 +7038,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/wasedashorinji2026/",
+    twitterUrl: "https://x.com/wasedashorinji",
     guideUrl: "",
     websiteUrl: "http://waseda-shorinji.com/schedule/",
     relatedEventIds: []
@@ -7052,8 +7052,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/waseda.shooting_pr/",
+    twitterUrl: "https://x.com/WRSC_PR",
     guideUrl: "",
     websiteUrl: "https://waseda-shooting.com/schedule",
     relatedEventIds: []
@@ -7066,8 +7066,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/wasedaboxing/",
+    twitterUrl: "https://x.com/wasedaboxing",
     guideUrl: "",
     websiteUrl: "http://www.waseda-boxing.com/",
     relatedEventIds: []
@@ -7080,8 +7080,8 @@ const ORGANIZATIONS = [
     genre: "体育各部",
     registrationType: "体育各部",
     description: "",
-    instagramUrl: "",
-    twitterUrl: "",
+    instagramUrl: "https://www.instagram.com/waseda.fencing__official/",
+    twitterUrl: "https://x.com/wasedafencing",
     guideUrl: "",
     websiteUrl: "https://wasedafencing.com/schedule/",
     relatedEventIds: []
@@ -7109,7 +7109,7 @@ const ORGANIZATIONS = [
     registrationType: "体育各部",
     description: "",
     instagramUrl: "https://www.instagram.com/waseda_basketball_bigbears/",
-    twitterUrl: "",
+    twitterUrl: "https://x.com/w_basketball",
     guideUrl: "",
     websiteUrl: "",
     relatedEventIds: []

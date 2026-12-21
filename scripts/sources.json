@@ -47,14 +47,14 @@
       "url": "https://www.uaa.keio.ac.jp/competition/pdf/soukeisen_2026.pdf",
       "lastChecked": "2026-12-20T23:41:14.972Z",
       "contentHash": "27c31bdf87213e6cd3822e46503544b67775d4d57bc5d4cc69ab7b64d5dc9fcb",
-      "notes": "早稲田公式より更新が早いことがある。2026-08-18: PDFがテキスト抽出不可(pdftotextでも文字化け、画像/特殊フォント埋め込みの可能性)。並行して追っているwaseda-sokeisen(早稲田公式)側は今回無変更だったため、既存データとの矛盾は無いと判断し見送り。どうしても中身が必要な場合は目視確認が必要。",
+      "notes": "早稲田公式より更新が早いことがある。2026-08-18: PDFがテキスト抽出不可(pdftotextでも文字化け、画像/特殊フォント埋め込みの可能性)。並行して追っているwaseda-sokeisen(早稲田公式)側は今回無変更だったため、既存データとの矛盾は無いと判断し見送り。どうしても中身が必要な場合は目視確認が必要。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "7c4060bc63013af77e926b9724be6b65abd9c3d3d9b8f627fe93ecabbc6d81d7",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -172,14 +172,14 @@
       "url": "https://wasedaswim.com/schedule",
       "lastChecked": "2026-12-20T23:41:20.536Z",
       "contentHash": "87a8acc3a73ed7c0a3c33bbb038b20d02a0ba67f1ee0b1f62fc3eb75d6d7648f",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -189,14 +189,14 @@
       "url": "https://waseda-ac.jp/competition/schedule",
       "lastChecked": "2026-12-20T23:41:20.537Z",
       "contentHash": "9f38e4c25e0ae4bec5b2d02c1fe6c1f65a23fb884e14d36f70d8a3ef37d93a47",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-19T20:37:46.180Z",
       "lastChangeStatus": "changed-other"
@@ -208,14 +208,14 @@
       "url": "https://wasedasumo-website.com/schedule",
       "lastChecked": "2026-12-20T23:41:20.539Z",
       "contentHash": "a26dc588fdc879614aa3bba6c11c2496d2bcc21eb6f4ca4891e34588ed155127",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -244,14 +244,14 @@
       "url": "http://wasedaalpineclub.com/",
       "lastChecked": "2026-12-20T23:41:21.924Z",
       "contentHash": "efbf74daccf871b5efe9282ce250208cb9ce53019e9bd3366a460340f94b004a",
-      "notes": "情報なし(2026-07-30時点)。事後報告ブログのみ",
+      "notes": "情報なし(2026-07-30時点)。事後報告ブログのみ 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "be88bb7a127861555e47823e821e0d867c01a0c57f25cbced240c8bbf4bb362e",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -261,14 +261,14 @@
       "url": "https://wasedaski.jp/schedule",
       "lastChecked": "2026-12-20T23:41:21.926Z",
       "contentHash": "009639aede47e9429d20190641ad3d340d2dda669009892fd0c2d0a1a5fa7d1d",
-      "notes": "情報なし(2026-07-30時点)",
+      "notes": "情報なし(2026-07-30時点) 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -278,14 +278,14 @@
       "url": "http://wasedaicehockey.jp/schedule",
       "lastChecked": "2026-12-20T23:41:21.927Z",
       "contentHash": "9f628335e3ab3abb170e72d625f960e4b49da2e1bf784c2b879804e029d52a46",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -295,14 +295,14 @@
       "url": "https://waseda-basketball.com/schedule",
       "lastChecked": "2026-12-20T23:41:21.928Z",
       "contentHash": "034ca0c7902a4a77c23d9be8f16460feb54d0bec87406253fa7d7b6d2ef7bf39",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-13T07:06:20.939Z",
       "lastChangeStatus": "changed-other"
@@ -334,13 +334,13 @@
       "lastChecked": "2026-12-20T23:41:24.853Z",
       "contentHash": "cfab9067bbd5366c75d99bbd4d1991d70015dcf77da326d7aa3dd6e52e1f3a33",
       "jsRendered": true,
-      "notes": "JS描画のため単純fetchでは取得不可の可能性あり（ヘッドレスブラウザ要検討）",
+      "notes": "JS描画のため単純fetchでは取得不可の可能性あり（ヘッドレスブラウザ要検討） 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "07244675787857512759e80bf5964c81daa8bbb0fb9b42a92bae591d4c048fd3",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
+      "cloudAccessible": false,
       "preferredReader": "local",
       "priority": "B"
     },
@@ -370,14 +370,14 @@
       "url": "http://wasedatt.jp/",
       "lastChecked": "2026-12-20T23:41:25.064Z",
       "contentHash": "472db6506f16ce775b281535aefab42c51ed333634a272724884a7a41feb2a4d",
-      "notes": "対戦カードまでは載っていない",
+      "notes": "対戦カードまでは載っていない 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "1f7563eee2c28d06a2c2b0f93b5735e2882086baa0868cad04e1ba414ca4c1ce",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -406,14 +406,14 @@
       "url": "https://waseda-gymnastics.jp/",
       "lastChecked": "2026-12-20T23:41:27.609Z",
       "contentHash": "8cfa34244df747dc0e637fa47d79089c8393b0e96718f361c45e8ba1d9ecea0e",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -442,14 +442,14 @@
       "url": "https://wasedavolley.org/",
       "lastChecked": "2026-12-20T23:41:30.087Z",
       "contentHash": "ca351396162301bcf89fc541c2134f6b76b91ba2260b942da62b481510d01dd5",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "b83ae387fec1558871ea0c31e74b8dd5673516f28cc678205ce27a6bc8ea3ca5",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-11T08:42:16.332Z",
       "lastChangeStatus": "changed-dates"
@@ -461,14 +461,14 @@
       "url": "https://waseda-wrestling.net/",
       "lastChecked": "2026-12-20T23:41:30.088Z",
       "contentHash": "f1b3996fb15a71d573f071a1e4a812b1b056404d1586c76b172946c40a7aa2e2",
-      "notes": "情報なし(2026-07-30時点)。日程ページが404。2026-08-18再確認も変化なし(直近大会結果と2025/2026冬合宿の案内のみ、対戦相手つき日程は引き続き掲載なし)。",
+      "notes": "情報なし(2026-07-30時点)。日程ページが404。2026-08-18再確認も変化なし(直近大会結果と2025/2026冬合宿の案内のみ、対戦相手つき日程は引き続き掲載なし)。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "854fd9f9f2a558fc3c19ba192265a01d9f6f6df5f6d6e81f9c94cbf746d197cd",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "C",
       "lastChangedAt": "2026-12-20T20:49:21.106Z",
       "lastChangeStatus": "changed-other"
@@ -480,14 +480,14 @@
       "url": "http://wuac.com/posts/schedule/",
       "lastChecked": "2026-12-20T23:41:30.089Z",
       "contentHash": "04093ab6dfbf8d8bd81836e0fa4c7ffe706c8cc1b0f3b7533291f042b306b563",
-      "notes": "SSL証明書エラーあり。「去年度準拠」の注記に注意",
+      "notes": "SSL証明書エラーあり。「去年度準拠」の注記に注意 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "545f4ee8150e89a85984330ff811d76240e25f0cf7483b4c3b170e0035838a0f",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -516,14 +516,14 @@
       "url": "https://wasedayacht.net/",
       "lastChecked": "2026-12-20T23:41:30.325Z",
       "contentHash": "57a061ec8eabb9bf745c49a95d64d517f57a9d09b044f525ccc46e197ddac670",
-      "notes": "情報なし(2026-07-30時点)。日程ページ自体が存在しない",
+      "notes": "情報なし(2026-07-30時点)。日程ページ自体が存在しない 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -533,14 +533,14 @@
       "url": "http://wasedahandball.com/",
       "lastChecked": "2026-12-20T23:41:30.326Z",
       "contentHash": "5bb0511a7f42db003fd61af3272b4ca4468cd64243e5d8f7aa6f309446651ca8",
-      "notes": "SSL証明書エラー(WebFetch不可、curl -kなら可)。2026-09-12再確認: トップページのnav「2026シーズン日程表」リンクは相変わらず春リーグ(4-5月)のみで、秋リーグの一覧ページは今回も見つからず。ただしInstagram埋め込みで男女とも秋季リーグが進行中と確認(男子第1-3戦は8/29,8/30,9/12、女子第3-4節は9/5,9/12)。試合ごとの単発告知のみで、複数試合をまとめた今後の日程一覧は引き続き非公開の模様。次回チェック時も日程表ページの新設有無を確認すること。",
+      "notes": "SSL証明書エラー(WebFetch不可、curl -kなら可)。2026-09-12再確認: トップページのnav「2026シーズン日程表」リンクは相変わらず春リーグ(4-5月)のみで、秋リーグの一覧ページは今回も見つからず。ただしInstagram埋め込みで男女とも秋季リーグが進行中と確認(男子第1-3戦は8/29,8/30,9/12、女子第3-4節は9/5,9/12)。試合ごとの単発告知のみで、複数試合をまとめた今後の日程一覧は引き続き非公開の模様。次回チェック時も日程表ページの新設有無を確認すること。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "16248f63afec1c4ffd427b072059b427c802b144071cef588bf35d66b73c6a99",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "C",
       "lastChangedAt": "2026-12-14T07:14:26.980Z",
       "lastChangeStatus": "changed-dates"
@@ -569,14 +569,14 @@
       "url": "https://wasedafencing.com/schedule/",
       "lastChecked": "2026-12-20T23:41:30.779Z",
       "contentHash": "4417e89e2778568d8939a2e71462beb72fd0e26e137127d0ff464019cf83fbc0",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "5c1612ff5b1152c07b5bab67178b1408cb671589975c9e242b1f9a921abeca31",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -603,14 +603,14 @@
       "url": "http://waseda-nantei.com/schedule",
       "lastChecked": "2026-12-20T23:41:31.678Z",
       "contentHash": "39f770af53ede357f5daa6eabdcf8355cda34e2ce5c4946e5fd0bea2e69d51fe",
-      "notes": "SSL証明書不一致、httpのみ",
+      "notes": "SSL証明書不一致、httpのみ 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -620,14 +620,14 @@
       "url": "https://w-junkoh.com/schedule",
       "lastChecked": "2026-12-20T23:41:31.680Z",
       "contentHash": "6a3e88e9e0c086395b8435f861d6e027a18f55c182aff0f0803d4067409e9f4b",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "1cbabfb16132c34e91be2ad91d10925c6ceeae95af935f317b57a27423644ec1",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-18T21:21:38.033Z",
       "lastChangeStatus": "changed-other"
@@ -639,14 +639,14 @@
       "url": "http://wasedacycle.com/",
       "lastChecked": "2026-12-20T23:41:31.680Z",
       "contentHash": "5c1ce917f293de5116d69e517cb011b35b0bf8bc5bbdefe291adc3547a913411",
-      "notes": "情報なし(2026-07-30時点)。動的読み込みで取得不可",
+      "notes": "情報なし(2026-07-30時点)。動的読み込みで取得不可 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -656,14 +656,14 @@
       "url": "https://waseda-bad.com/blog/%E5%B9%B4%E9%96%93%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/",
       "lastChecked": "2026-12-20T23:41:31.681Z",
       "contentHash": "62ef3bfa38a5eafc788bb1455688990522f1bdf3b2f8d3339e283825af4bf0e5",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -673,14 +673,14 @@
       "url": "http://koukuubu.weebly.com/",
       "lastChecked": "2026-12-20T23:41:31.755Z",
       "contentHash": "33267bc5326259f5032202ca133041293383caafa9c789c0dfe206353de38732",
-      "notes": "情報なし(2026-07-30時点)",
+      "notes": "情報なし(2026-07-30時点) 2026-12-21: クラウドの作業環境から届かないことを確認（cloudflare）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -747,14 +747,14 @@
       "url": "https://waseda-shooting.com/schedule",
       "lastChecked": "2026-12-20T23:41:35.323Z",
       "contentHash": "e25a2375a7b7796e6251f23107063cd4e9ad1842053967b5ebc3c24b4d7e3b68",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "5b023b7eb5849e1ae9579454b4baa793519965835b702672f8195fd126116052",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -798,14 +798,14 @@
       "url": "http://waseda-softball-man.com/",
       "lastChecked": "2026-12-20T23:41:36.564Z",
       "contentHash": "b5e9a02660fa0e9001e6e1d6dc66a305a554edf3f44862f52dd3367a59800d8f",
-      "notes": "情報なし(2026-07-30時点)",
+      "notes": "情報なし(2026-07-30時点) 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-13T07:07:05.596Z",
       "lastChangeStatus": "changed-dates"
@@ -850,14 +850,14 @@
       "url": "http://wlax-redbats.com/schedule/",
       "lastChecked": "2026-12-20T23:41:36.809Z",
       "contentHash": "b86e288bf2f71c52befd370adda5a9f2790734a73528743f34fd5e420d365d8c",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "7f97f5046757f033b96897822d85792b3f74d357efd2b334db9efc22b3b93ea4",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -867,14 +867,14 @@
       "url": "http://w-lax.com/schedule/",
       "lastChecked": "2026-12-20T23:41:36.812Z",
       "contentHash": "0d85dcc94b12bd45c5ec72933b1f3053b6ad66a51087da31c1fe9a353d1367de",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "70a2c03892e015e799a557c490ef64dbba97c9336b3428ee7252bb4ec99c75e0",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -884,14 +884,14 @@
       "url": "http://waseda-shorinji.com/schedule/",
       "lastChecked": "2026-12-20T23:41:36.814Z",
       "contentHash": "771c92fe0ad25879b6d724a469efebaa656c98cf6b9a5941cdf6f7f878f7f588",
-      "notes": "",
+      "notes": "2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "sports"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1178,15 +1178,15 @@
       "url": "https://wasedasports-sousupo.com/",
       "lastChecked": "2026-12-20T23:42:05.450Z",
       "contentHash": "b58f371ea6871e6dd30dfafdcadd5cdedd79e83a474c05cc47ce1e7348d42caa",
-      "notes": "organizations.js A-002。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-002。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-002",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-20T20:50:09.407Z",
       "lastChangeStatus": "changed-other"
@@ -1198,15 +1198,15 @@
       "url": "http://kouyoukai.kill.jp/shigenobu/",
       "lastChecked": "2026-12-20T23:42:05.451Z",
       "contentHash": "ff6c427f71bebed7bb9a8b083e9e83f66ba68c704627be9c0e735033bf570de0",
-      "notes": "organizations.js A-005。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-005。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "90337e0bcb24cfbd06bf6f34ddf1b337a72923dff8081e05bbb4f033d9fa26f0",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-005",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-20T20:50:11.713Z",
       "lastChangeStatus": "changed-other"
@@ -1218,15 +1218,15 @@
       "url": "https://wasedamarketing.net/",
       "lastChecked": "2026-12-20T23:42:05.452Z",
       "contentHash": "2527d83d86ddf9d6b8fede70013a2db0335b83de6e02f0f2741dafea6ec4419c",
-      "notes": "organizations.js A-027。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-027。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "f4d8e55c7bfcdf512cceaa020c19a6cd3d7951a599d1f4cc7f73ecb4c1560d0b",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-027",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1236,15 +1236,15 @@
       "url": "https://hoshikai-waseda.com/",
       "lastChecked": "2026-12-20T23:42:05.454Z",
       "contentHash": "cc3c3dc4312a4e46bd58bb4fba320d82f61aa84f686904512c9734354bed8681",
-      "notes": "organizations.js A-033。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-033。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-033",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1254,15 +1254,15 @@
       "url": "https://sen-i.org/",
       "lastChecked": "2026-12-20T23:42:05.455Z",
       "contentHash": "bf259e27a8a46c0e94e683a7ac2417f9ba04f5edc2adac3a97c75c1e9bdf4b2a",
-      "notes": "organizations.js A-041。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-041。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-041",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1290,15 +1290,15 @@
       "url": "https://www.wps-exhibition.com/activities",
       "lastChecked": "2026-12-20T23:42:05.458Z",
       "contentHash": "a8d29794fbf5f4167ea2de60cb7d42784870affb9fc2e94a8e8eda7678f0f10c",
-      "notes": "organizations.js A-049。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-049。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-049",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1308,15 +1308,15 @@
       "url": "https://soudaimanken.wordpress.com/",
       "lastChecked": "2026-12-20T23:42:05.459Z",
       "contentHash": "425329516e4ffe4a28fc49d36834bbc1e96bf39469d2a84bbb4e65345be72069",
-      "notes": "organizations.js A-052。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-052。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "ea7f38917ee247694aec41b1635a5b59322d13f1984fea38c4818e400f84cbff",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-052",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-16T23:39:48.273Z",
       "lastChangeStatus": "changed-dates"
@@ -1328,15 +1328,15 @@
       "url": "https://inahogama.hccj.co.jp/",
       "lastChecked": "2026-12-20T23:42:05.460Z",
       "contentHash": "e19a8e4746b3fd0763e73cf325ae0d4b986328a78be9ab3b5d760f15a0428ca8",
-      "notes": "organizations.js A-057。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-057。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-057",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1346,15 +1346,15 @@
       "url": "https://wso-tokyo.jp/concertinfo/",
       "lastChecked": "2026-12-20T23:42:05.461Z",
       "contentHash": "eaf314a78de1151f4acae22a459f5567e3aaf25175f697ed40af34dd3122092e",
-      "notes": "organizations.js A-060。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 [URL変更 2026-09-14] トップページから演奏会情報専用ページへ変更。2026-09-17/23の2公演が具体的な日時・会場付きで掲載されており、トップページより明確に情報量が多い。",
+      "notes": "organizations.js A-060。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 [URL変更 2026-09-14] トップページから演奏会情報専用ページへ変更。2026-09-17/23の2公演が具体的な日時・会場付きで掲載されており、トップページより明確に情報量が多い。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "d8f14fd099df9a4fc94f7cb10a6e6d113b29bf9dc68c7c6e40b7b1abbaa9674d",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-060",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "jsRendered": false,
       "lastChangedAt": "2026-12-20T20:50:19.660Z",
@@ -1367,15 +1367,15 @@
       "url": "https://wasedamandolin.net/concert/",
       "lastChecked": "2026-12-20T23:42:05.462Z",
       "contentHash": "6e63ee35df1f23248fd87eaf0fac52a9a2cdf31f6ef5a057e498f6f6568cfe4d",
-      "notes": "organizations.js A-063。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 [URL変更 2026-09-14] トップページから演奏会情報専用ページへ変更。80年以上の演奏会履歴＋直近2件(2026-08-30/12-18)の詳細情報を確認。",
+      "notes": "organizations.js A-063。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 [URL変更 2026-09-14] トップページから演奏会情報専用ページへ変更。80年以上の演奏会履歴＋直近2件(2026-08-30/12-18)の詳細情報を確認。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "4a0d1f8fb943aa4ac93a604ea95bec09210906f38408a400f1aac7968d5bab63",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-063",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "jsRendered": false,
       "lastChangedAt": "2026-12-12T09:00:00.186Z",
@@ -1388,15 +1388,15 @@
       "url": "https://rizdor.github.io/official/",
       "lastChecked": "2026-12-20T23:42:05.464Z",
       "contentHash": "458597b79a2a36efff637faa7f2b0c9d60e9e05aec3293d01ec431bd087abf61",
-      "notes": "organizations.js A-069。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-069。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "1b5861a041ac0fc510ef26dbbcce2eaebe7cb1003509833d73fb56bd5a50f1e4",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-069",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1406,15 +1406,15 @@
       "url": "https://wasephil.com/",
       "lastChecked": "2026-12-20T23:42:05.466Z",
       "contentHash": "ca46ae97b3932653ae3938d2f025dd8718633cc22bf518aa10be0527742d4680",
-      "notes": "organizations.js A-071。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-071。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "dcde96661535c1ef5134e32c520e83ae011cde8950eddbd739b4b7acedb63094",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-071",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-08T05:50:36.808Z",
       "lastChangeStatus": "changed-dates"
@@ -1426,15 +1426,15 @@
       "url": "https://waseda-chopin.github.io/website/",
       "lastChecked": "2026-12-20T23:42:05.467Z",
       "contentHash": "cfe983527ae69c09000a705569ea93e196020b62aae6214b94be7d42455a5a6d",
-      "notes": "organizations.js A-072。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-072。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-072",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1444,15 +1444,15 @@
       "url": "http://w-piano.com",
       "lastChecked": "2026-12-20T23:42:05.468Z",
       "contentHash": "bc6e611264e5a487b99df0a789cc9bec5e8a0ccbec1ef586735fe63de202bf04",
-      "notes": "organizations.js A-079。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-079。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "0dbf323a84e3dd6990c7db430fb2cf6ffe5c32c1a0d910776083468f785e3f7d",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-079",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1462,15 +1462,15 @@
       "url": "https://wasedachorus.com/",
       "lastChecked": "2026-12-20T23:42:05.469Z",
       "contentHash": "ec652f3b87fed4835c86ddffead08c0ba0635f89fa6efa8f1310adb93aecf6a8",
-      "notes": "organizations.js A-080。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-080。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "c6eeadff852d362da2a25cf4ca829ce6e29aa848708e5832eff7430128e2ecd5",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-080",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1480,15 +1480,15 @@
       "url": "https://www.wasedaglee.com/",
       "lastChecked": "2026-12-20T23:42:05.470Z",
       "contentHash": "e227d0dbb5689709140f695883472daecf5d036c319f1469f7b1f49d3f142a13",
-      "notes": "organizations.js A-081。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-081。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-081",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-12T09:00:05.826Z",
       "lastChangeStatus": "changed-other"
@@ -1500,15 +1500,15 @@
       "url": "https://chorfluegel.org/",
       "lastChecked": "2026-12-20T23:42:05.472Z",
       "contentHash": "730fa40c49340f438ca0aad765952a2cca226a19719b4ecf04ed3e2185eed351",
-      "notes": "organizations.js A-082。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-082。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-082",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1518,15 +1518,15 @@
       "url": "https://soukon.com/",
       "lastChecked": "2026-12-20T23:42:05.474Z",
       "contentHash": "0c72a5f0e457c49d46b5b4555a9c49cbbb3357703949af1ba6af39f8ea9ef2dd",
-      "notes": "organizations.js A-083。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-083。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "52b400572aec0ed403d47877ccf8c3bc5695306406e666bca67c3dce396874fd",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-083",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-12T09:00:07.993Z",
       "lastChangeStatus": "changed-dates"
@@ -1538,15 +1538,15 @@
       "url": "https://acappellascs.jp",
       "lastChecked": "2026-12-20T23:42:05.476Z",
       "contentHash": "9ad66431765b69cc8c3c1eb45b6c22cf70c2e0c8eb2cf722ad21c3b692e2a3c2",
-      "notes": "organizations.js A-085。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-085。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-085",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-13T07:08:03.607Z",
       "lastChangeStatus": "changed-other"
@@ -1558,15 +1558,15 @@
       "url": "https://sodaigekiken.com/",
       "lastChecked": "2026-12-20T23:42:05.478Z",
       "contentHash": "ef6f3c0897108daeaf6375c79f56a6b9d17fd87db892d6ba81537293b6c8112d",
-      "notes": "organizations.js A-098。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-098。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "b163d5ea337f6d7ddd953af54664aa083c37b6f74e3ec28dac7b0c934908edc6",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-098",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1576,15 +1576,15 @@
       "url": "https://tomon-scenario-club.github.io/tomon-scenario-club/",
       "lastChecked": "2026-12-20T23:42:05.480Z",
       "contentHash": "97c1580a0a76bcfcae80f2dec75987e38b664355128a0861e387dc3ef4b22f9b",
-      "notes": "organizations.js A-101。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-101。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "1a92908df77915cd75602332b5373c371abaab415052dbc13103ec5f311418ec",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-101",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1594,15 +1594,15 @@
       "url": "https://enkurasite2020.wixsite.com/enkura",
       "lastChecked": "2026-12-20T23:42:05.481Z",
       "contentHash": "2443b7cfc7c9c1c389bc26fefabef95999fff36ae99331bd23432d82c6668a84",
-      "notes": "organizations.js A-103。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-103。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-103",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "C"
     },
     {
@@ -1612,15 +1612,15 @@
       "url": "https://www.teatro50.com/",
       "lastChecked": "2026-12-20T23:42:05.483Z",
       "contentHash": "6eee90ca22a47d3c92fbf15c3e81a48bf1c65e2966d7dd29cbd388107595e248",
-      "notes": "organizations.js A-105。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-105。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-105",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1630,15 +1630,15 @@
       "url": "https://wasedakaruta.com/",
       "lastChecked": "2026-12-20T23:42:05.484Z",
       "contentHash": "d319091b82cb94d6880dc96ab02fe1ededbe2d44a55ab12b2eb2304375cc428e",
-      "notes": "organizations.js A-111。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-111。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-111",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1648,15 +1648,15 @@
       "url": "https://maimutou.info",
       "lastChecked": "2026-12-20T23:42:05.485Z",
       "contentHash": "d119858fbf7845841915f1e4789bdce6c402dd15203c027febafe2c3eb5b5ccf",
-      "notes": "organizations.js A-117。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-117。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "3e57d7fe9f8b0890c328c41d49938046feefdba241a15ca3bbc2e729e652cf98",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-117",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1666,15 +1666,15 @@
       "url": "https://mitsudomoe.wixsite.com/mitsudome",
       "lastChecked": "2026-12-20T23:42:05.486Z",
       "contentHash": "0c54feab50f810672218b350c8d006db8e67969dc47e04e74ed9fbed25492b66",
-      "notes": "organizations.js A-118。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-118。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-118",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1684,15 +1684,15 @@
       "url": "https://wasedarbbc.wixsite.com/my-site",
       "lastChecked": "2026-12-20T23:42:05.487Z",
       "contentHash": "9efcdd148d1d42e1865d6a0883abd75489ed90d2b46f206d5b761cff29b28218",
-      "notes": "organizations.js A-121。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-121。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "a5cc50f1126bfd37c760a386ca9b42603ff4a3ec2a734aa07e2227422d590582",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-121",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1702,15 +1702,15 @@
       "url": "https://wasedagwrugby.com/",
       "lastChecked": "2026-12-20T23:42:05.488Z",
       "contentHash": "bb530e4b7062878f46e73bc928d390fe0961fdd69df9d21a44cb3ed8726053f9",
-      "notes": "organizations.js A-122。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-122。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-122",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1720,15 +1720,15 @@
       "url": "https://wubls.netlify.app/",
       "lastChecked": "2026-12-20T23:42:05.490Z",
       "contentHash": "9f2aa73ceb12bbaa7d9e761dd7f89804c606fc9ac8e93e69e9f08f812248ed39",
-      "notes": "organizations.js A-124。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-124。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-124",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1738,15 +1738,15 @@
       "url": "https://www.gakubunkai.net/",
       "lastChecked": "2026-12-20T23:42:05.491Z",
       "contentHash": "11a12a26e70f627028b0f39708e715f6edc60799931555f02385b81a018e9c95",
-      "notes": "organizations.js A-134。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-134。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-134",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1756,15 +1756,15 @@
       "url": "https://ameblo.jp/waseda-ballroomdance/",
       "lastChecked": "2026-12-20T23:42:05.492Z",
       "contentHash": "a294a4353bab2ce5a1da08503f6313420ce4ddca42b9c05613136f0437431563",
-      "notes": "organizations.js A-155。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-155。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-155",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-16T23:40:43.106Z",
       "lastChangeStatus": "changed-other"
@@ -1776,15 +1776,15 @@
       "url": "https://www.waseda.run/",
       "lastChecked": "2026-12-20T23:42:05.493Z",
       "contentHash": "042f1f77e5d27f09cd1ab324ebd5c1db7217cdaf78571962495de56f7b4e0bd3",
-      "notes": "organizations.js A-159。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-159。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-159",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1794,15 +1794,15 @@
       "url": "https://www.wasedaultimate.com/",
       "lastChecked": "2026-12-20T23:42:05.494Z",
       "contentHash": "e2fbc62b2fa6df1a409fbbe335a33997608fd27ad4d89a7ae6a8e38f7d67dd18",
-      "notes": "organizations.js A-160。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-160。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-160",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1812,15 +1812,15 @@
       "url": "https://jikenwaseda.jimdofree.com/",
       "lastChecked": "2026-12-20T23:42:05.495Z",
       "contentHash": "13b2751745e5c3d0a373c577c617746e050b578e0c44df52991101e48cdedaea",
-      "notes": "organizations.js A-170。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-170。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3eae2f272b108c677eab2c768d07025cb49a21a0f907436091a2cbb9e9e8a54",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-170",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1830,15 +1830,15 @@
       "url": "https://wmc-mw.sakura.ne.jp/",
       "lastChecked": "2026-12-20T23:42:05.496Z",
       "contentHash": "b10b294b33996cc4c0507239a37cbf1d09885525125686d3c8024acbcba5d3da",
-      "notes": "organizations.js A-176。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-176。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "ad21300b607a8fb0c0d839ea7d252f8db17faa1dd04ec1cc8307abc401adc1fd",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-176",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1848,15 +1848,15 @@
       "url": "https://www.envrodorigues.com",
       "lastChecked": "2026-12-20T23:42:05.497Z",
       "contentHash": "2d33e07b97acb784c5b31f5ba5a120ff22ef3131cfc3a6fe2fe490937b1ec1a4",
-      "notes": "organizations.js A-179。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js A-179。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-179",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-14T07:15:37.548Z",
       "lastChangeStatus": "changed-other"
@@ -1868,15 +1868,15 @@
       "url": "https://waseda-massken.com/",
       "lastChecked": "2026-12-20T23:42:05.499Z",
       "contentHash": "efa36b1c9565690b62afb697c051c6fd13b96d70218c693c2d668f7a22455ab0",
-      "notes": "organizations.js C-001。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-001。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "267034f778e9e8b30110dc00a1cec1e4f07e2a0d159fac738086e6c04b289d26",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-001",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-20T20:50:34.646Z",
       "lastChangeStatus": "changed-other"
@@ -1888,15 +1888,15 @@
       "url": "http://spk.picaso.jp/",
       "lastChecked": "2026-12-20T23:42:05.500Z",
       "contentHash": "4d869fcf36def52c1b0fc3b8859b5533b593ccfca53b3a2586006f79c4e8d2e0",
-      "notes": "organizations.js C-003。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-003。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "ec34e3040e6057197e07de3420f820d1eab79ea7a023246d6752c34bdb60038d",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-003",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-20T20:50:36.572Z",
       "lastChangeStatus": "changed-dates"
@@ -1908,15 +1908,15 @@
       "url": "https://mokuyouzazen.jimdofree.com/",
       "lastChecked": "2026-12-20T23:42:05.501Z",
       "contentHash": "8859e86606aacb5bbd550bac50713ff2c965217b9700534d4bd6c12ae56ff944",
-      "notes": "organizations.js C-012。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-012。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "683a0f59e17c4691340f6f25496736259d92128b19f1ced2e4926e752d4ccd2e",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-012",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -1926,15 +1926,15 @@
       "url": "https://www.winc.ne.jp/",
       "lastChecked": "2026-12-20T23:42:05.503Z",
       "contentHash": "67989b1f1529ef475b5f45494611782792ab23ee3509c05dba46aea6b883d8ab",
-      "notes": "organizations.js C-047。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-047。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "0374935aa53183b290c7286331ef3e835599732180e1eeaed675da9382590574",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-047",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-08T05:50:57.556Z",
       "lastChangeStatus": "changed-other"
@@ -1946,15 +1946,15 @@
       "url": "https://robostep.sakura.ne.jp/blog/",
       "lastChecked": "2026-12-20T23:42:05.504Z",
       "contentHash": "eb813ac197bed2307ea43bde0567d8e121ee78b7dc5fc2494ae8b9ac4b623d69",
-      "notes": "organizations.js C-049。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-049。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "8f927dc5e39daeb2c7ce8e3d04ce82c8c7a150b09fb468d965fda40f390d4864",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-049",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-20T20:50:40.698Z",
       "lastChangeStatus": "changed-other"
@@ -1966,15 +1966,15 @@
       "url": "http://www.waseda-mmg.net/",
       "lastChecked": "2026-12-20T23:42:05.505Z",
       "contentHash": "99778a0365b0b2ea0d3075e425f634bb33072a091486a22b1d020f221caaaa26",
-      "notes": "organizations.js C-060。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-060。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-060",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -1984,15 +1984,15 @@
       "url": "https://soudaiomunibus.wixsite.com/omnibus",
       "lastChecked": "2026-12-20T23:42:05.508Z",
       "contentHash": "c9a248ce26fdd935ae182c1102136287831d3b7a53860b0c064a88da711780b0",
-      "notes": "organizations.js C-077。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-077。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-077",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2002,15 +2002,15 @@
       "url": "https://kurumeru05.wixsite.com/kurumerutheater",
       "lastChecked": "2026-12-20T23:42:05.510Z",
       "contentHash": "96c3f4f06910a5a8ebe7f8765ebca552abf6827b8c63fe6c7da965aaf6c8fc8d",
-      "notes": "organizations.js C-079。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-079。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-079",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2020,15 +2020,15 @@
       "url": "https://www.kontsert.jp",
       "lastChecked": "2026-12-20T23:42:05.511Z",
       "contentHash": "97435eda9c6a095346daf8c2814d9cd211036005d0f59f8991ef52fe97f689d2",
-      "notes": "organizations.js C-080。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-080。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-080",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-17T21:34:48.130Z",
       "lastChangeStatus": "changed-other"
@@ -2040,15 +2040,15 @@
       "url": "https://gekidanshin2020.wixsite.com/shin",
       "lastChecked": "2026-12-20T23:42:05.513Z",
       "contentHash": "10f0550c20c2ab9029f594e76c548f3bb1d6eb3e93408a693ca9be2cc8a22b6e",
-      "notes": "organizations.js C-082。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-082。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-082",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2058,15 +2058,15 @@
       "url": "https://www.seiren-musical-project.com/",
       "lastChecked": "2026-12-20T23:42:05.514Z",
       "contentHash": "165f97626490f072ea33c3f0bef8d288c158fe81e22447b786935a42389f640a",
-      "notes": "organizations.js C-095。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-095。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e6b54bf2ebaa869aa21c13769982a0163240978890fb7ab239c6b2bb81372114",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-095",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-09T02:58:35.889Z",
       "lastChangeStatus": "changed-other"
@@ -2078,15 +2078,15 @@
       "url": "https://wask.anisei.net/",
       "lastChecked": "2026-12-20T23:42:05.516Z",
       "contentHash": "2d1f896a95950c4a66458169d93e53e846b5c31bfb5706943c0a940fcde77e2e",
-      "notes": "organizations.js C-103。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-103。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e226aa56291162dcca2033a61ceead6c1afbda2332bd247a050898392a18eae3",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-103",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2096,15 +2096,15 @@
       "url": "https://odorisamurai-official.studio.site/",
       "lastChecked": "2026-12-20T23:42:05.517Z",
       "contentHash": "46998b1c1fe394185e29baf64d1899376271a91fb830177173d3a605aa0ff017",
-      "notes": "organizations.js C-118。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-118。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-118",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2114,15 +2114,15 @@
       "url": "https://www.tokyohanabi-official.com/%E5%87%BA%E6%BC%94%E4%BA%88%E5%AE%9A",
       "lastChecked": "2026-12-20T23:42:05.518Z",
       "contentHash": "2bbfaa829c8ba410f5b95ea56eb9ecf6c7b29a65f7bf986c9313d248d6b85f22",
-      "notes": "organizations.js C-121。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 [URL変更 2026-09-14] トップページから出演予定専用ページへ変更。WebFetch(JS実行あり)では2026年8-9月の具体的な出演日程(8/29-30, 9/20-21, 9/26-27)を確認できたが、check-sources.jsの素のfetch(JS非実行)ではテキストがほぼ空(204文字)で日付トークンも0件だったため、jsRendered:trueとし機械検知の精度が低い前提で運用する。",
+      "notes": "organizations.js C-121。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 [URL変更 2026-09-14] トップページから出演予定専用ページへ変更。WebFetch(JS実行あり)では2026年8-9月の具体的な出演日程(8/29-30, 9/20-21, 9/26-27)を確認できたが、check-sources.jsの素のfetch(JS非実行)ではテキストがほぼ空(204文字)で日付トークンも0件だったため、jsRendered:trueとし機械検知の精度が低い前提で運用する。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-121",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "jsRendered": true,
       "lastChangedAt": "2026-12-15T13:32:31.813Z",
@@ -2135,15 +2135,15 @@
       "url": "https://www.shockers.jp/",
       "lastChecked": "2026-12-20T23:42:05.520Z",
       "contentHash": "89e753c7c6a2287bf7288c0510435723579872ec17e6744b424be1fe5b691150",
-      "notes": "organizations.js C-122。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-122。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "08712fb65f90baeeda3e478903cfccbc29e3bab3aa0bbb5244641a8ff21c2baf",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-122",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-18T21:23:33.703Z",
       "lastChangeStatus": "changed-other"
@@ -2155,15 +2155,15 @@
       "url": "https://wssski.wordpress.com",
       "lastChecked": "2026-12-20T23:42:05.521Z",
       "contentHash": "bd5323c03b0af47240c2864cbc7e16f77f4ba09b3285b762d07f1f86efc53b56",
-      "notes": "organizations.js C-199。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-199。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-199",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "C",
       "lastChangedAt": "2026-12-19T20:39:51.881Z",
       "lastChangeStatus": "changed-other"
@@ -2175,15 +2175,15 @@
       "url": "https://wsdoasis.wixsite.com/oasisjazz",
       "lastChecked": "2026-12-20T23:42:05.522Z",
       "contentHash": "dcd4f388a7bf9d793f4165d2f6c3b3317d50302fda89cc48d5c75ccf9e0ef3c7",
-      "notes": "organizations.js C-209。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-209。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-209",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2193,15 +2193,15 @@
       "url": "https://ciel2007.wixsite.com/wasedaballet",
       "lastChecked": "2026-12-20T23:42:05.524Z",
       "contentHash": "eac65cde0f55d8984fab284b401d542a17962dec56e6245a952a65658f232466",
-      "notes": "organizations.js C-218。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-218。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-218",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2211,15 +2211,15 @@
       "url": "https://wasedawindsurfing.com/",
       "lastChecked": "2026-12-20T23:42:05.525Z",
       "contentHash": "32975a3412efb793becc2f462f95872e080a147741b4fc2a01f0fa1b23ce8ec1",
-      "notes": "organizations.js C-230。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-230。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-230",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2229,15 +2229,15 @@
       "url": "https://www.highso-waseda.com/live-information",
       "lastChecked": "2026-12-20T23:42:05.527Z",
       "contentHash": "d4155c5a3d0d20462747f1d9b3fe903ef3df0c4899605b43022288762c208e3e",
-      "notes": "organizations.js C-263。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 [URL変更 2026-09-14] トップページからLIVE INFO専用ページへ変更。WebFetchでは複数の今後のライブ予定を確認できたが、素のfetchではテキストが薄く(1354文字)日付トークン0件のため、jsRendered:trueとし機械検知の精度が低い前提で運用する。",
+      "notes": "organizations.js C-263。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 [URL変更 2026-09-14] トップページからLIVE INFO専用ページへ変更。WebFetchでは複数の今後のライブ予定を確認できたが、素のfetchではテキストが薄く(1354文字)日付トークン0件のため、jsRendered:trueとし機械検知の精度が低い前提で運用する。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-263",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "jsRendered": true
     },
@@ -2248,15 +2248,15 @@
       "url": "https://nogakujuku.github.io/official/",
       "lastChecked": "2026-12-20T23:42:05.528Z",
       "contentHash": "5d8fb7cbbdcf64755412d6d7a4cb0c28c86c9acbc5416c0806a19c4e177cbed7",
-      "notes": "organizations.js C-265。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-265。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-265",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2266,15 +2266,15 @@
       "url": "https://wasedafemalechorus.wixsite.com/wasejo",
       "lastChecked": "2026-12-20T23:42:05.530Z",
       "contentHash": "6b499602b3b12ebb6d6ad21d5a894a94dd5cacb7d096df9233f62cabfcf1fd46",
-      "notes": "organizations.js C-274。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-274。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "b8af55be59ae034df926fe0b0dda964473ac75f6e50b6fef3c8448fa471a6506",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-274",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2284,15 +2284,15 @@
       "url": "https://waseda-futsal.com/",
       "lastChecked": "2026-12-20T23:42:05.531Z",
       "contentHash": "9626396618b0cac8e09ddab5c7daaaaf3ce75958136591010b80fae975ef3b31",
-      "notes": "organizations.js C-275。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-275。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "79e029430f273719aa033fb906937ac37c8991e14ab68bef8833ea57aac86dee",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-275",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2302,15 +2302,15 @@
       "url": "https://www.rotary-waseda.com/",
       "lastChecked": "2026-12-20T23:42:05.532Z",
       "contentHash": "9dbe786ef3294f4c6ae67b3320ac0ac260577226b01b3cdb3b955ecbde841aea",
-      "notes": "organizations.js C-276。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-276。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-276",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2320,15 +2320,15 @@
       "url": "https://www.waseda-career-society-wcs.com/",
       "lastChecked": "2026-12-20T23:42:05.533Z",
       "contentHash": "42aba91e5032137767ff8ec9134abc93a9dc47c6049648e148ba072ddbb12af7",
-      "notes": "organizations.js C-295。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-295。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-295",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2338,15 +2338,15 @@
       "url": "https://www.tedxwasedau.com/",
       "lastChecked": "2026-12-20T23:42:05.535Z",
       "contentHash": "60b6f60bb2ba5f0e1fffaad738fa5bb1bdb73163a88a1b228018f0ff09a11ef3",
-      "notes": "organizations.js C-300。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-300。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-300",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2356,15 +2356,15 @@
       "url": "https://waseda.vken.org/",
       "lastChecked": "2026-12-20T23:42:05.537Z",
       "contentHash": "b07c4d2cf4e4f727850e66a98a4b469e524811075e75d60b944e047dc6df8fc5",
-      "notes": "organizations.js C-302。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-302。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "49b6f5eb17b299bd4214431c2f531aae5c2afa829bcc5c9040bef56f6a948a15",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-302",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2374,15 +2374,15 @@
       "url": "https://www.littleyangonpr.com/",
       "lastChecked": "2026-12-20T23:42:05.538Z",
       "contentHash": "94550d28f2004c4772f6b1b4a6790d1b6cd79298053e665da0e453110777ac8d",
-      "notes": "organizations.js C-319。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js C-319。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "同好会"
       ],
       "orgId": "C-319",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2392,15 +2392,15 @@
       "url": "https://wasedabacchus.com/",
       "lastChecked": "2026-12-20T23:42:05.540Z",
       "contentHash": "8fadbfcaff58d0decf3678764ce96db38b48209a79eed391a3a7244a78e62bb1",
-      "notes": "organizations.js EN-002。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js EN-002。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "37a8a5dada8e9c817e227d0101ee3db703c49fc73447d0435dc7da31d629134c",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "EN-002",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2410,15 +2410,15 @@
       "url": "https://rikovolley.com/",
       "lastChecked": "2026-12-20T23:42:05.541Z",
       "contentHash": "7d23ac0e411a7a4a72ca9867a7941071ca58f25e02e370345d0142af39a7d409",
-      "notes": "organizations.js EN-009。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js EN-009。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "EN-009",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2428,15 +2428,15 @@
       "url": "https://rikotaibig6.com/team/waseda/",
       "lastChecked": "2026-12-20T23:42:05.543Z",
       "contentHash": "5f99626825c1e3c460b96026f2048bbdba0b26b0190d05b62e745b6e50622d39",
-      "notes": "organizations.js EN-017。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js EN-017。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "49ae274aa6ddba1e8a96a175af8ead78dad8d6399608edb48d24336436a59d06",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "EN-017",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-19T20:40:05.790Z",
       "lastChangeStatus": "changed-other"
@@ -2448,15 +2448,15 @@
       "url": "https://www.wasesui.net/",
       "lastChecked": "2026-12-20T23:42:05.544Z",
       "contentHash": "cc66e10278006b196d43e75997282618cd6aa537994c6718804e20db682ad07f",
-      "notes": "organizations.js EN-023。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js EN-023。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "b8c5e5214ec4327bba0238c9c33264813ad121e5abfe18d559032dc84c911b67",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "EN-023",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2466,15 +2466,15 @@
       "url": "https://wce.jp/",
       "lastChecked": "2026-12-20T23:42:05.545Z",
       "contentHash": "df500ebf8d3b972c06d852f674d2aee1bc12fc5c63041541d4ccc15171d37e19",
-      "notes": "organizations.js EN-034。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js EN-034。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "4112e948664b63b0423e07601cd14b04f627cea0fbec9aae13e6b5a274289a76",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "EN-034",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-19T20:40:09.314Z",
       "lastChangeStatus": "changed-dates"
@@ -2504,15 +2504,15 @@
       "url": "https://laissez-faire-tc.com/",
       "lastChecked": "2026-12-20T23:42:05.548Z",
       "contentHash": "635dee65736e2028f69e5913a0171b65076648d34ee7f683a31f9124152a59b1",
-      "notes": "organizations.js EN-037。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js EN-037。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "EN-037",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-19T20:40:10.392Z",
       "lastChangeStatus": "changed-other"
@@ -2524,15 +2524,15 @@
       "url": "https://circle.rikoten.com",
       "lastChecked": "2026-12-20T23:42:05.549Z",
       "contentHash": "058a9e94cea7bce0ebc88064edc53053520903e90d6adb2ca1c2556771d7e8e7",
-      "notes": "organizations.js EN-038。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js EN-038。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "1d321f423cceec89ae80d88ef38bc1f6914bb9dee9ef0d8944867db7b00ecafa",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "EN-038",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2542,15 +2542,15 @@
       "url": "https://igem-waseda.netlify.app/",
       "lastChecked": "2026-12-20T23:42:05.553Z",
       "contentHash": "b1ba300f1ca991841facd0631024b90db4c684072de32453ae574813f3ccbf36",
-      "notes": "organizations.js EN-040。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js EN-040。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "EN-040",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2560,15 +2560,15 @@
       "url": "https://soukon.com/tokorozawa/",
       "lastChecked": "2026-12-20T23:42:05.555Z",
       "contentHash": "29141b08cd948a510583cb44a963d1205652d7ff783f676cf5ddae73bc908183",
-      "notes": "organizations.js ET-009。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。",
+      "notes": "organizations.js ET-009。GPT(ChatGPT)による全件Web検索調査(2026-09-10)で現行公式サイトとして確認。このセッションからはegressポリシーによりアクセス不可、確認・監視はlocal/gpt側で行う。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学術院承認サークル"
       ],
       "orgId": "ET-009",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2654,7 +2654,7 @@
       "url": "https://wasedasai.net/",
       "lastChecked": "2026-12-20T23:42:11.540Z",
       "contentHash": "d3f4626ebcbb4638abbc22c9b6bb5fc68ffcc195a70d28e77c02680bc6bf8a8a",
-      "notes": "2026-09-11実査時点では2025年度(11/1-2開催)の情報のまま。450企画超を検索できる企画検索ページ(/search)を持つ大規模discoveryソース。2026年度版に切り替わるタイミング自体が重要な変更シグナルになるため、現状の「まだ2025年のまま」の状態も含めて追跡する意義がある。2026年度の参加団体募集サイトは別途 https://wasedasai.github.io/2026-sansan/ で稼働中(2026-09-11時点は募集要項が中心で企画詳細なし、参考リンクとして記録のみ)。",
+      "notes": "2026-09-11実査時点では2025年度(11/1-2開催)の情報のまま。450企画超を検索できる企画検索ページ(/search)を持つ大規模discoveryソース。2026年度版に切り替わるタイミング自体が重要な変更シグナルになるため、現状の「まだ2025年のまま」の状態も含めて追跡する意義がある。2026年度の参加団体募集サイトは別途 https://wasedasai.github.io/2026-sansan/ で稼働中(2026-09-11時点は募集要項が中心で企画詳細なし、参考リンクとして記録のみ)。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "4112e948664b63b0423e07601cd14b04f627cea0fbec9aae13e6b5a274289a76",
       "sourceType": "seasonal",
       "expectedGenres": [
@@ -2663,8 +2663,8 @@
         "theater",
         "community"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2674,7 +2674,7 @@
       "url": "https://site2026pre.rikoten.com/",
       "lastChecked": "2026-12-20T23:42:11.543Z",
       "contentHash": "6c0895244459114b929ad2735412137db5136d7f718d9ea1e7947818374dafa0",
-      "notes": "既存のcircle-rikoten(https://circle.rikoten.com)は理工展を運営する「理工展連絡会」という団体自体のサイト。こちらは理工展というイベント自体の公式サイトで別物(2026-09-11、オーナー指摘により区別して追加)。2026-09-11実査時点で開催日程(2026/11/7-8)は確定済みだが出展団体一覧等はプレサイト段階でまだ未掲載。",
+      "notes": "既存のcircle-rikoten(https://circle.rikoten.com)は理工展を運営する「理工展連絡会」という団体自体のサイト。こちらは理工展というイベント自体の公式サイトで別物(2026-09-11、オーナー指摘により区別して追加)。2026-09-11実査時点で開催日程(2026/11/7-8)は確定済みだが出展団体一覧等はプレサイト段階でまだ未掲載。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "seasonal",
       "expectedGenres": [
@@ -2682,8 +2682,8 @@
         "lecture",
         "other"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2693,7 +2693,7 @@
       "url": "https://tokosai.net/",
       "lastChecked": "2026-12-20T23:42:11.545Z",
       "contentHash": "7e488aa197a488461247df442289634b00a4a36682251c100485a5955174686a",
-      "notes": "所沢キャンパス祭実行委員会公式。robots.txt自体が存在しない(404)ドメインで、明示的な巡回制限なし。2026-09-11実査時点では開催日程・企画一覧とも未掲載(芸能人企画/教室内企画/ステージ企画/屋台のカテゴリ名のみ、詳細はkikaku.html等の別ページ参照)。開催が近づくにつれ情報が充実する季節性ソース。",
+      "notes": "所沢キャンパス祭実行委員会公式。robots.txt自体が存在しない(404)ドメインで、明示的な巡回制限なし。2026-09-11実査時点では開催日程・企画一覧とも未掲載(芸能人企画/教室内企画/ステージ企画/屋台のカテゴリ名のみ、詳細はkikaku.html等の別ページ参照)。開催が近づくにつれ情報が充実する季節性ソース。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "seasonal",
       "expectedGenres": [
@@ -2701,8 +2701,8 @@
         "community",
         "other"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A"
     },
     {
@@ -2712,7 +2712,7 @@
       "url": "https://camp-fire.jp/projects/search?sort=fresh&word=%E6%97%A9%E7%A8%B2%E7%94%B0",
       "lastChecked": "2026-12-20T23:42:11.547Z",
       "contentHash": "7d3c77ee1a9baded74cd0be54b0d8f2a886e69a7262726c0348b167ac1052b78",
-      "notes": "2026-09-11実査: robots.txtは一般UAに対してprojects/search配下を禁止しておらず(禁止対象はmypage/backers等の会員機能のみ)、AIクローラー向けの別グループでもClaudeBot等はprofile/previewのみ制限、利用規約(第27条禁止行為)にも自動収集を明示的に禁じる条項は無し。通常のHTTP GETで実際に早稲田関連プロジェクト名が生HTML内に含まれることを確認済み(例: 合同新歓公演頂2026、RIDE2026等)。ただし本文に支援金額・支援者数が埋め込まれており、これらは寄付があるたびに変動するため、素のcontentHashだと変更通知が非常に多くなる(高ノイズ)見込み。タイトル+URLだけを抽出する専用の正規化ロジックへの改修が望ましいが、2026-09-11時点ではcheck-sources.js本体は未変更(オーナー確認後に着手)。また「sort=fresh」は新着順のため、募集終了済み・話題性のピークを過ぎた案件(実査時点の例: 万色祭2026)は検索結果に出てこないことがある点に注意(的中率の限界)。",
+      "notes": "2026-09-11実査: robots.txtは一般UAに対してprojects/search配下を禁止しておらず(禁止対象はmypage/backers等の会員機能のみ)、AIクローラー向けの別グループでもClaudeBot等はprofile/previewのみ制限、利用規約(第27条禁止行為)にも自動収集を明示的に禁じる条項は無し。通常のHTTP GETで実際に早稲田関連プロジェクト名が生HTML内に含まれることを確認済み(例: 合同新歓公演頂2026、RIDE2026等)。ただし本文に支援金額・支援者数が埋め込まれており、これらは寄付があるたびに変動するため、素のcontentHashだと変更通知が非常に多くなる(高ノイズ)見込み。タイトル+URLだけを抽出する専用の正規化ロジックへの改修が望ましいが、2026-09-11時点ではcheck-sources.js本体は未変更(オーナー確認後に着手)。また「sort=fresh」は新着順のため、募集終了済み・話題性のピークを過ぎた案件(実査時点の例: 万色祭2026)は検索結果に出てこないことがある点に注意(的中率の限界)。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "discovery",
       "expectedGenres": [
@@ -2721,8 +2721,8 @@
         "theater",
         "community"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-20T20:51:22.596Z",
       "lastChangeStatus": "changed-other"
@@ -2734,14 +2734,14 @@
       "url": "https://smartse.connpass.com/ja.atom",
       "lastChecked": "2026-12-20T23:42:11.549Z",
       "contentHash": "7968be408f364a46b9ec3da8ac9f04f97141897a36893f05815026ca177f15d0",
-      "notes": "2026-09-11実査: connpass全体のrobots.txtは一般UAに対しHTMLページを原則Disallow(/)しているが、/*/ja.atom(Atomフィード)は明示的にAllow対象。このURLは実際にHTTP 200で構造化されたイベント情報(日時・会場含む)を返すことを確認済み(早稲田大学西早稲田キャンパスでの共催イベント例あり)。早稲田大学との共催実績がある研究会グループとしてSmartSEを選定。lectureカテゴリの強化に有用と判断し追加。他のWaseda関連connpassグループが見つかった場合も同じ/ja.atomパターンで追加できる。",
+      "notes": "2026-09-11実査: connpass全体のrobots.txtは一般UAに対しHTMLページを原則Disallow(/)しているが、/*/ja.atom(Atomフィード)は明示的にAllow対象。このURLは実際にHTTP 200で構造化されたイベント情報(日時・会場含む)を返すことを確認済み(早稲田大学西早稲田キャンパスでの共催イベント例あり)。早稲田大学との共催実績がある研究会グループとしてSmartSEを選定。lectureカテゴリの強化に有用と判断し追加。他のWaseda関連connpassグループが見つかった場合も同じ/ja.atomパターンで追加できる。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "bc44927f9f2ae9e3f0954e8c91ad73ff4a76f4dc8287cf13510ef08880d7da5b",
       "sourceType": "institutional",
       "expectedGenres": [
         "lecture"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-10T07:13:29.598Z",
       "lastChangeStatus": "changed-other"
@@ -2753,15 +2753,15 @@
       "url": "https://ameblo.jp/ludo-waseda/",
       "lastChecked": "2026-12-20T23:42:11.550Z",
       "contentHash": "53e59b3777667ae3ff1c0d4b0802fc26f66dab14eb4bcca2c4a264f4eac6bc91",
-      "notes": "organizations.js C-114。2026-09-14にこのセッション(cloud)で直接確認。ブログ本文に『早稲田大学公認のお笑いサークル』と明記、直近投稿2026-07-22(大隈記念講堂ライブ2026告知)。候補にあった別URL(waseda-kyogen.work)は早稲田大学狂言研究会という別団体の公式サイトのため不採用。",
+      "notes": "organizations.js C-114。2026-09-14にこのセッション(cloud)で直接確認。ブログ本文に『早稲田大学公認のお笑いサークル』と明記、直近投稿2026-07-22(大隈記念講堂ライブ2026告知)。候補にあった別URL(waseda-kyogen.work)は早稲田大学狂言研究会という別団体の公式サイトのため不採用。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "66473161161c078122c214aa6303b5db00b84756bae88e00b3b3ef7b88bec062",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "C-114",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-12T09:01:01.753Z",
       "lastChangeStatus": "changed-other"
@@ -2773,15 +2773,15 @@
       "url": "https://wasedarailfan.wordpress.com/",
       "lastChecked": "2026-12-20T23:42:11.552Z",
       "contentHash": "5a28a8ab2604f8dc6ad3188a35b7e74f9ef6d3b16f5fe70ddbc754ed1ac3b218",
-      "notes": "organizations.js A-047。2026-09-14にこのセッション(cloud)で直接確認。直近投稿2026-09-08(夏旅合宿の活動報告)で更新頻度が高い部類。",
+      "notes": "organizations.js A-047。2026-09-14にこのセッション(cloud)で直接確認。直近投稿2026-09-08(夏旅合宿の活動報告)で更新頻度が高い部類。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "55d888e511de78e743e7c87885ef6cd019a6e76ee3d4c024632eb97c780b4ce8",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-047",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "A",
       "lastChangedAt": "2026-12-20T20:51:24.143Z",
       "lastChangeStatus": "changed-other"
@@ -2793,15 +2793,15 @@
       "url": "https://wasedabankara17.wixsite.com/bankaraizm/about-1",
       "lastChecked": "2026-12-20T23:42:11.554Z",
       "contentHash": "734c2f3fcecf96a79ae378aec046e061993dfd465fbf913228374e31295954cd",
-      "notes": "organizations.js C-271。2026-09-14にこのセッション(cloud)で直接確認。出演情報・代替わりブログ(2025年3月/11月付の投稿)を掲載、年次の代替わりペースで更新。 [URL変更 2026-09-14] トップページから出演情報専用ページへ変更。2025〜2026年の具体的な出演日程(7/26, 8/1-2, 8/11等)を時系列で確認、トップページより情報量が多い。",
+      "notes": "organizations.js C-271。2026-09-14にこのセッション(cloud)で直接確認。出演情報・代替わりブログ(2025年3月/11月付の投稿)を掲載、年次の代替わりペースで更新。 [URL変更 2026-09-14] トップページから出演情報専用ページへ変更。2025〜2026年の具体的な出演日程(7/26, 8/1-2, 8/11等)を時系列で確認、トップページより情報量が多い。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "42a93fb8b4033d5874cec7992a1af971ebc6a172950f2001a5d7fcea4738a9a0",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "C-271",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "jsRendered": false,
       "lastChangedAt": "2026-12-11T08:44:42.232Z",
@@ -2814,15 +2814,15 @@
       "url": "https://ameblo.jp/wasedamynx/",
       "lastChecked": "2026-12-20T23:42:11.555Z",
       "contentHash": "e24a9ab482031ea177fc162a6766124ecf23b59290a1522e9f6aeb502c9cc500",
-      "notes": "organizations.js C-222。2026-09-14にこのセッション(cloud)で直接確認。ブログ本文に『MYNXの公式ブログです』と明記、直近投稿2026-08-20。公式サイト本体(wasedamynx.jimdofree.com)はイベント専用ページが無く、こちらのブログの方が変化検知に適するため採用。候補にあったLinktreeはサイト・ブログと重複するため不採用。",
+      "notes": "organizations.js C-222。2026-09-14にこのセッション(cloud)で直接確認。ブログ本文に『MYNXの公式ブログです』と明記、直近投稿2026-08-20。公式サイト本体(wasedamynx.jimdofree.com)はイベント専用ページが無く、こちらのブログの方が変化検知に適するため採用。候補にあったLinktreeはサイト・ブログと重複するため不採用。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "eb0e6656cea9f380967aef908760905c9d5dbc8ab64381112fb000bc1750732e",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "C-222",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "lastChangedAt": "2026-12-10T07:13:30.449Z",
       "lastChangeStatus": "changed-other"
@@ -2834,15 +2834,15 @@
       "url": "https://getappers.wixsite.com/homepage",
       "lastChecked": "2026-12-20T23:42:11.557Z",
       "contentHash": "f01b1cc2b1dd8e02b71555c3c11da35ab13d1f48f721281950c5e84e8169122e",
-      "notes": "organizations.js C-217。2026-09-14にこのセッション(cloud)で直接確認。『早稲田大学公認サークル』と明記、年度ごとの演舞紹介ページあり。 [2026-09-14再検証] メニューに演舞紹介以外の専用イベントページなし。素のfetchで日付トークン0件のためjsRendered:trueに変更(URL・既存ハッシュは変更なし)。",
+      "notes": "organizations.js C-217。2026-09-14にこのセッション(cloud)で直接確認。『早稲田大学公認サークル』と明記、年度ごとの演舞紹介ページあり。 [2026-09-14再検証] メニューに演舞紹介以外の専用イベントページなし。素のfetchで日付トークン0件のためjsRendered:trueに変更(URL・既存ハッシュは変更なし)。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "C-217",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "C",
       "jsRendered": true,
       "lastChangedAt": "2026-12-10T07:13:30.515Z",
@@ -2855,15 +2855,15 @@
       "url": "https://www.waseda-ad.com/",
       "lastChecked": "2026-12-20T23:42:11.559Z",
       "contentHash": "660fa2d3d725ae8cec05e8393c7223daa22b59a34017f26ae443f29d006639af",
-      "notes": "organizations.js A-043。2026-09-14にこのセッション(cloud)で直接確認。『早稲田大学公認サークル』と明記された専用サイト。新歓期限定と思われる別候補URLは継続性が低いため不採用。",
+      "notes": "organizations.js A-043。2026-09-14にこのセッション(cloud)で直接確認。『早稲田大学公認サークル』と明記された専用サイト。新歓期限定と思われる別候補URLは継続性が低いため不採用。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "ca6e6482446a77ca21247cddf3a8ec81a10126a00985164cb30280665e54c644",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-043",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B"
     },
     {
@@ -2873,15 +2873,15 @@
       "url": "https://wasedacelt.wixsite.com/mysite",
       "lastChecked": "2026-12-20T23:42:11.561Z",
       "contentHash": "c4553ab72d952f3207d4d1c07a87da5bab4dd1e4d6ef221948d9289878050a12",
-      "notes": "organizations.js A-189。2026-09-14にこのセッション(cloud)で直接確認。『年間行事』ページに演奏会情報。確認時点の表示上の最終更新は2025-03-31で更新頻度はやや低め。",
+      "notes": "organizations.js A-189。2026-09-14にこのセッション(cloud)で直接確認。『年間行事』ページに演奏会情報。確認時点の表示上の最終更新は2025-03-31で更新頻度はやや低め。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-189",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "C",
       "lastChangedAt": "2026-12-19T20:40:28.572Z",
       "lastChangeStatus": "changed-other"
@@ -2893,14 +2893,14 @@
       "url": "https://gekidankodama.studio.site/",
       "lastChecked": "2026-12-20T23:42:11.563Z",
       "contentHash": "a9e76d4f386511f3a6ad75d049611a7849fb811a1e788348fbe7ae8e6a2c00c7",
-      "notes": "organizations.jsには該当エントリなし。サイト自身のmeta description(og:description)に『早稲田大学の演劇サークル『劇団木霊』の公式ホームページです』と明記されており、これを一次証拠として公式性を確認(2026-09-14、curlで生HTMLを直接確認)。早稲田大学どらま館の公式ニュース(waseda.jp/culture/dramakan/news/10065)でevt-246(2026年9月公演)の実在も確認済み。STUDIO製サイトでNEWS/公演情報等の本文がJavaScriptでレンダリングされており、素のfetchではテキストがほぼ空(4文字)のためjsRendered:true。旧サイト(gekidankodama.com)は現在www.gekidankodama.comへ301リダイレクトされ内容未確認のため、公式が現在案内するSTUDIO版を優先。",
+      "notes": "organizations.jsには該当エントリなし。サイト自身のmeta description(og:description)に『早稲田大学の演劇サークル『劇団木霊』の公式ホームページです』と明記されており、これを一次証拠として公式性を確認(2026-09-14、curlで生HTMLを直接確認)。早稲田大学どらま館の公式ニュース(waseda.jp/culture/dramakan/news/10065)でevt-246(2026年9月公演)の実在も確認済み。STUDIO製サイトでNEWS/公演情報等の本文がJavaScriptでレンダリングされており、素のfetchではテキストがほぼ空(4文字)のためjsRendered:true。旧サイト(gekidankodama.com)は現在www.gekidankodama.comへ301リダイレクトされ内容未確認のため、公式が現在案内するSTUDIO版を優先。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "jsRendered": true
     },
@@ -2911,15 +2911,15 @@
       "url": "https://butabi.daa.jp/%e6%98%a5%e5%ad%a3%e7%a0%94%e7%a9%b6%e4%bc%9a%e5%85%ac%e6%bc%94%e3%83%bb%e7%a7%8b%e5%ad%a3%e7%a0%94%e7%a9%b6%e4%bc%9a%e5%85%ac%e6%bc%94/",
       "lastChecked": "2026-12-20T23:42:11.565Z",
       "contentHash": "292d2878caa4927a9fdc1d652c14af8f8fb6d13e271b05b86064ef8811816f1b",
-      "notes": "organizations.js A-102。2026-09-14にこのセッション(cloud)で直接確認。『早稲田大学舞台美術研究会』と明記、70年以上の歴史を持つ裏方専門サークル。トップページは単なるナビゲーションのみで情報量が薄く(257文字)、個別公演ページ(例:2026年度春期公演の専用ページ)は公演終了後に陳腐化するため、2020年度〜現在まで全公演タイトルを年代順に列挙する『春季研究会公演・秋季研究会公演』一覧ページを採用(直近: 2026年度春季研究会公演『START。』)。ページ内の日付表記が『年度』単位(日次の日付なし)のためdateTokensHashは変化を拾えないが、新公演追加時にcontentHashは変化する。CoRich(butabi-corich)と一部内容が重複するが、チケット販売連動の告知として補完的に機能するため両方登録。",
+      "notes": "organizations.js A-102。2026-09-14にこのセッション(cloud)で直接確認。『早稲田大学舞台美術研究会』と明記、70年以上の歴史を持つ裏方専門サークル。トップページは単なるナビゲーションのみで情報量が薄く(257文字)、個別公演ページ(例:2026年度春期公演の専用ページ)は公演終了後に陳腐化するため、2020年度〜現在まで全公演タイトルを年代順に列挙する『春季研究会公演・秋季研究会公演』一覧ページを採用(直近: 2026年度春季研究会公演『START。』)。ページ内の日付表記が『年度』単位(日次の日付なし)のためdateTokensHashは変化を拾えないが、新公演追加時にcontentHashは変化する。CoRich(butabi-corich)と一部内容が重複するが、チケット販売連動の告知として補完的に機能するため両方登録。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-102",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "jsRendered": false
     },
@@ -2930,15 +2930,15 @@
       "url": "https://stage.corich.jp/troupe/4777/stages",
       "lastChecked": "2026-12-20T23:42:11.566Z",
       "contentHash": "aacc5a15ee958d3454fe3a0d054cd53a685165c878cb861a9413b94cc42d6bf3",
-      "notes": "organizations.js A-102。2026-09-14にこのセッション(cloud)で直接確認。CoRich上の団体ページで、公式サイト(butabi-daa-jp)と同じ『START。』(2026-04-25/26、早稲田大学学生会館)を含む過去32公演の履歴を確認。チケット販売プラットフォーム上の公演一覧のため、新規公演の告知が公式サイトより早く反映される可能性がある補完ソースとして追加。",
+      "notes": "organizations.js A-102。2026-09-14にこのセッション(cloud)で直接確認。CoRich上の団体ページで、公式サイト(butabi-daa-jp)と同じ『START。』(2026-04-25/26、早稲田大学学生会館)を含む過去32公演の履歴を確認。チケット販売プラットフォーム上の公演一覧のため、新規公演の告知が公式サイトより早く反映される可能性がある補完ソースとして追加。 2026-12-21: クラウドの作業環境から届かないことを確認（fail）。夜のCIでは変化を検知できるので、変化があればPCのChromeで読む。",
       "dateTokensHash": "f1754d4621d3214d236150014338f18f3e9b3cfbca515572427ecb1544fd542a",
       "sourceType": "club",
       "expectedGenres": [
         "学生の会"
       ],
       "orgId": "A-102",
-      "cloudAccessible": true,
-      "preferredReader": "cloud",
+      "cloudAccessible": false,
+      "preferredReader": "local",
       "priority": "B",
       "jsRendered": false
     },
