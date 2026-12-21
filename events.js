@@ -4827,6 +4827,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学米式蹴球部の試合。対 日本体育大学。",
     externalUrl: "https://www.bigbears.org/game/",
+    orgId: "T-034",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -4845,6 +4846,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学米式蹴球部の試合。対 慶應義塾大学。",
     externalUrl: "https://www.bigbears.org/game/",
+    orgId: "T-034",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -4863,6 +4865,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学米式蹴球部の試合。対 中央大学。",
     externalUrl: "https://www.bigbears.org/game/",
+    orgId: "T-034",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -4881,6 +4884,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学米式蹴球部の試合。対 立教大学。",
     externalUrl: "https://www.bigbears.org/game/",
+    orgId: "T-034",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -4899,6 +4903,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学米式蹴球部の試合。対 東京大学。",
     externalUrl: "https://www.bigbears.org/game/",
+    orgId: "T-034",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -4917,6 +4922,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学米式蹴球部の試合。対 法政大学。",
     externalUrl: "https://www.bigbears.org/game/",
+    orgId: "T-034",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -4935,6 +4941,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学米式蹴球部の試合。対 明治大学。",
     externalUrl: "https://www.bigbears.org/game/",
+    orgId: "T-034",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -6235,6 +6242,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学空手部と慶應義塾大学による伝統の早慶戦。",
     externalUrl: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/",
+    orgId: "T-031",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -8865,6 +8873,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学合気道部と慶應義塾大学による伝統の早慶戦。開会式14:00。",
     externalUrl: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/",
+    orgId: "T-043",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -8882,6 +8891,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学日本拳法部と慶應義塾大学による伝統の早慶戦。",
     externalUrl: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/",
+    orgId: "T-046",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -8900,6 +8910,7 @@ const EVENTS = [
     feeText: "無料(第100回記念で一般観戦も無料開放)",
     description: "早稲田大学ホッケー部と慶應義塾大学による第100回記念早慶定期戦。女子戦13:30〜、男子戦15:15〜。事前申込不要。",
     externalUrl: "https://www.waseda-hockey.com/2026/10/17/teammates事業-早慶ホッケー定期戦について/",
+    orgId: "T-037",
     lastUpdated: "2026-10-18",
     isPublished: true
   },
@@ -8936,6 +8947,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学自転車部と慶應義塾大学による伝統の早慶戦。開会式10:00。",
     externalUrl: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/",
+    orgId: "T-039",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -8953,6 +8965,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学ハンドボール部(男子・女子)と慶應義塾大学による伝統の早慶戦。",
     externalUrl: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/",
+    orgId: "T-036",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -8988,6 +9001,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学レスリング部と慶應義塾大学による伝統の早慶戦。開会式14:00。",
     externalUrl: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/",
+    orgId: "T-033",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -9336,6 +9350,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学馬術部と慶應義塾大学による伝統の早慶戦。",
     externalUrl: "https://www.uaa.keio.ac.jp/competition/pdf/soukeisen_2026.pdf",
+    orgId: "T-028",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -9771,6 +9786,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学バレーボール部と慶應義塾大学による第84回早慶定期戦。会場は情報源に記載なし。",
     externalUrl: "https://wasedavolley.org/",
+    orgId: "T-032",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -13693,6 +13709,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学ハンドボール部が出場する全日本学生選手権大会1回戦。対大同大学。",
     externalUrl: "http://wasedahandball.com/",
+    orgId: "T-036",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -13711,6 +13728,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学ハンドボール部が出場する全日本学生選手権大会。対立命館大学。",
     externalUrl: "http://wasedahandball.com/",
+    orgId: "T-036",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -13728,6 +13746,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学ソフトボール部(男子・女子)と慶應義塾大学による早慶戦。女子の部は10:00開始。",
     externalUrl: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/",
+    orgId: "T-045",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
@@ -13764,6 +13783,7 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学航空部と慶應義塾大学による早慶戦(グライダー競技)。",
     externalUrl: "https://www.waseda.jp/inst/athletic/wasedasports/soukei/",
+    orgId: "T-040",
     lastUpdated: "2026-11-14",
     isPublished: true
   },
