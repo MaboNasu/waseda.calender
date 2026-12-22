@@ -1241,6 +1241,15 @@ const RESULTS = {
     award: "準優勝",
     sources: [{ url: "https://www.waseda.jp/inst/athletic/news/2026/12/17/64175/", label: "早稲田大学 競技スポーツセンター" }],
     confirmedAt: "2026-12-20"
+  },
+  // ---- 2026-12-23 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-835": {
+    kind: "match",
+    outcome: "win",
+    score: "34-0",
+    detail: "全国大学ラグビーフットボール選手権大会 準々決勝 対天理大",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/news/2026/12/21/64300/", label: "早稲田大学 競技スポーツセンター" }],
+    confirmedAt: "2026-12-23"
   }
 };
 
