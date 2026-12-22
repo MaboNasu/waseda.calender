@@ -1,22 +1,22 @@
 {
   "date": "2026-12-22",
-  "runId": "2026-12-22-b0e65b",
+  "runId": "2026-12-22-78c271",
   "state": "success",
-  "startedAt": "2026-12-21T23:40:37.721Z",
-  "completedAt": "2026-12-21T23:49:34.305Z",
-  "baseCommit": "d7e7f47a93e4f4697d568ffcb73725c05b6dd52d",
-  "eventsSha256": "b60ead5460f5d03acb0a3995422ef01388fced3c84ab62d2b3c97d83cc49e06a",
-  "publishedEvents": 807,
+  "startedAt": "2026-12-22T08:41:09.009Z",
+  "completedAt": "2026-12-22T08:41:54.838Z",
+  "baseCommit": "c89f790c3a9896fb657893d469d286906f4514e5",
+  "eventsSha256": "4b44177ee8b049e05c39c7bf38cf7da6c7cdfcd9099b651aa11d174a330c58d9",
+  "publishedEvents": 809,
   "queue": {
     "pending": 4,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from d7e7f47a93e4f4697d568ffcb73725c05b6dd52d",
+    "mode": "changed-from c89f790c3a9896fb657893d469d286906f4514e5",
     "summary": {
       "A": 0,
-      "B": 0,
+      "B": 2,
       "C": 0
     },
     "cReasons": {
@@ -37,5 +37,5 @@
     "   |evt-830|fp:eb21be57|2027-02-06 13:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "今日の追加0件"
+  "note": "Instagram取り込み: 追加2件（B公開2）"
 }

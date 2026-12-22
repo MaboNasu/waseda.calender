@@ -15793,6 +15793,48 @@ const EVENTS = [
     externalUrl: "https://www.waseda.jp/flas/rilas/news/2026/12/15/18073",
     lastUpdated: "2026-12-18",
     isPublished: true
+  },
+
+  // ---- 2026-12-22 Instagram（早大ピアノの会 本人）から ----
+  {
+    id: "evt-840",
+    title: "第129回定期演奏会(1日目)",
+    date: "2026-12-23",
+    startTime: "12:30",
+    location: "",
+    campus: "outside",
+    organizer: "早大ピアノの会",
+    category: "music",
+    scope: "circle",
+    orgId: "A-079",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早大ピアノの会の第129回定期演奏会、2日間公演の1日目。開場は12:25。会場は投稿本文に記載なし。",
+    externalUrl: "https://www.instagram.com/p/DhPCG4yGFTe/",
+    bPublished: "2026-12-22",
+    lastUpdated: "2026-12-22",
+    isPublished: true
+  },
+  {
+    id: "evt-841",
+    title: "第129回定期演奏会(2日目)",
+    date: "2026-12-24",
+    startTime: "11:00",
+    location: "",
+    campus: "outside",
+    organizer: "早大ピアノの会",
+    category: "music",
+    scope: "circle",
+    orgId: "A-079",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早大ピアノの会の第129回定期演奏会、2日間公演の2日目。開場は10:55。会場は投稿本文に記載なし。",
+    externalUrl: "https://www.instagram.com/p/DhPCG4yGFTe/",
+    bPublished: "2026-12-22",
+    lastUpdated: "2026-12-22",
+    isPublished: true
   }
 ];
 
