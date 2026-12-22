@@ -15572,7 +15572,7 @@ const EVENTS = [
     date: "2027-01-12",
     startTime: "10:00",
     endTime: "12:00",
-    location: "早稲田キャンパス 7号館 207教室",
+    location: "早稲田キャンパス 7号館 307教室",
     campus: "waseda",
     organizer: "早稲田大学データ科学センター・株式会社日立ソリューションズ",
     category: "lecture",
@@ -15582,7 +15582,7 @@ const EVENTS = [
     feeText: "無料（告知に料金記載なし）",
     description: "学内限定（早稲田大学の正規生が対象）。AI時代のサイバーセキュリティをテーマにした対面のセミナーです。申込締切は2027年1月11日17:00。",
     externalUrl: "https://www.waseda.jp/inst/cds/news/10324",
-    lastUpdated: "2026-12-12",
+    lastUpdated: "2026-12-22",
     isPublished: true
   },
 
@@ -15695,8 +15695,8 @@ const EVENTS = [
     id: "evt-833",
     title: "卒業後の在留資格ガイダンス / Guidance on Status of Residence after Graduation",
     date: "2027-01-12",
-    startTime: "12:15",
-    endTime: "13:15",
+    startTime: "12:30",
+    endTime: "13:45",
     location: "オンライン",
     campus: "online",
     organizer: "早稲田大学 キャリアセンター",
@@ -15707,7 +15707,7 @@ const EVENTS = [
     feeText: "無料（告知に料金記載なし）",
     description: "学内限定（留学ビザを持ち、2027年3月または9月に卒業予定の早稲田大学の正規生が対象）。卒業後の在留資格の変更と日本での就職活動について、外部の講師が説明するオンラインのガイダンスです。",
     externalUrl: "https://www.waseda.jp/inst/career/other/2026/11/09/39825/",
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-22",
     isPublished: true
   },
 
