@@ -15837,6 +15837,27 @@ const EVENTS = [
     isPublished: true
   },
 
+  // ---- 2026-12-23 Instagram（早大ピアノの会 本人）から ----
+  {
+    id: "evt-847",
+    title: "クリスマスコンサート",
+    date: "2026-12-28",
+    startTime: "11:15",
+    location: "保谷こもれびホール 小ホール",
+    campus: "outside",
+    organizer: "早大ピアノの会",
+    category: "music",
+    scope: "circle",
+    orgId: "A-079",
+    target: ["student", "obog", "public"],
+    feeType: "free",
+    feeText: "無料",
+    description: "早大ピアノの会によるクリスマスのコンサート。開場は11:10、入場は無料。",
+    externalUrl: "https://www.instagram.com/p/DhQUSfEmA3c/",
+    lastUpdated: "2026-12-23",
+    isPublished: true
+  },
+
   // ---- 2026-12-23 大学公式の差分から ----
   {
     id: "evt-842",
