@@ -3028,6 +3028,20 @@
       "dateTokensHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "lastChangedAt": "2026-12-08T05:51:54.244Z",
       "lastChangeStatus": "changed-dates"
+    },
+    {
+      "id": "waseda-entrepreneur-news",
+      "name": "早稲田大学アントレプレナーシップセンター ニュース",
+      "category": "lecture",
+      "sourceType": "institutional",
+      "expectedGenres": [
+        "lecture"
+      ],
+      "url": "https://www.waseda.jp/inst/entrepreneur/news/",
+      "notes": "2026-12-23 追加（運営者承認）。MyWaseda の「公開行事・講演会」に告知を出していた部署の公開ページ。起業家育成プログラム・講演会・ピッチイベントなど。学生限定（本学の正規生など）の条件は target と description に反映する。受賞・採択などの報告は対象外。",
+      "cloudAccessible": true,
+      "preferredReader": "cloud",
+      "priority": "B"
     }
   ]
 }
