@@ -13,103 +13,81 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/icon.png?v=2">
   <link rel="stylesheet" href="style.css?v=47">
-  <link rel="stylesheet" href="campus-calendar.css?v=2">
+  <link rel="stylesheet" href="campus-calendar.css?v=3">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-F4NHVEBKTK"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F4NHVEBKTK');</script>
 </head>
-<body>
-  <header class="cc-header">
-    <div class="cc-wrap cc-header-inner">
-      <a class="cc-logo" href="index.html">Waseda Calendar</a>
+<body class="ccp">
+  <header class="ccp-top">
+    <div class="ccp-wrap ccp-bar">
+      <a class="ccp-logo" href="index.html">Waseda Calendar</a>
       <nav aria-label="サイト内ナビゲーション">
         <a href="index.html">イベント</a>
         <a href="campus-calendar.html" aria-current="page">学内カレンダー</a>
       </nav>
     </div>
-  </header>
-  <main class="cc-wrap cc-main">
-    <div class="cc-intro">
+    <div class="ccp-wrap ccp-hero">
       <h1>学内カレンダー</h1>
-      <p>大学暦、図書館、生協・学食、学内施設の日程をひとつのページで。</p>
+      <p>図書館・学食・学生会館など、学内施設がその日に開いているかと、大学暦の日程を確認できます。</p>
     </div>
-    <section class="cc-picker" aria-label="日付を選択">
+  </header>
+
+  <nav class="ccp-days" aria-label="日付を選ぶ">
+    <div class="ccp-wrap ccp-days-in">
+      <div class="ccp-strip" id="cc-strip"></div>
+      <div class="ccp-pick"><label for="cc-date">ほかの<br>日付</label><input type="date" id="cc-date" aria-label="日付を指定して表示" min="1900-01-01" max="2099-12-31"></div>
+    </div>
+  </nav>
+
+  <main class="ccp-wrap">
+    <noscript><p class="ccp-empty">日付別表示にはJavaScriptが必要です。<a href="https://www.waseda.jp/top/about/work/organizations/academic-affairs-division/academic-calendar">大学暦</a>・<a href="https://www.waseda.jp/library/services/calendar/">図書館の開館カレンダー</a>をご確認ください。</p></noscript>
+    <section class="ccp-status" aria-live="polite">
+      <h2 id="cc-selected"></h2>
+      <p class="ccp-clock" id="cc-clock"></p>
+      <div class="ccp-term" id="cc-academic-list"></div>
+    </section>
+
+    <div class="ccp-layout">
       <div>
-        <p class="cc-muted">選択中の日付</p>
-        <h2 id="cc-selected" aria-live="polite">日付を選択</h2>
-      </div>
-      <div class="cc-controls">
-        <button type="button" id="cc-prev" aria-label="前の日">‹</button>
-        <input type="date" id="cc-date" aria-label="確認する日付" min="1900-01-01" max="2099-12-31">
-        <button type="button" id="cc-next" aria-label="次の日">›</button>
-        <button type="button" id="cc-today">今日</button>
-      </div>
-    </section>
-    <noscript><p class="cc-notice">日付別表示にはJavaScriptが必要です。<a href="https://www.waseda.jp/top/about/work/organizations/academic-affairs-division/academic-calendar">大学暦</a>・<a href="https://www.waseda.jp/library/services/calendar/">開館カレンダー</a>を確認できます。</p></noscript>
-    <div class="cc-layout">
-      <section class="cc-panel" aria-labelledby="cc-academic-title">
-        <div class="cc-panel-top">
-          <div><h2 id="cc-academic-title">大学暦</h2><span class="cc-muted">2026年度（全学共通）</span></div>
-          <a class="cc-source" href="https://www.waseda.jp/top/about/work/organizations/academic-affairs-division/academic-calendar">公式大学暦</a>
+        <div class="ccp-filters">
+          <div class="ccp-stat" id="cc-stat" role="group" aria-label="開館状況で絞り込む"></div>
+          <div class="ccp-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="cc-q" type="search" placeholder="施設名で探す（例：中央図書館、17号館）" aria-label="施設名で探す"></div>
+          <p class="ccp-lbl" id="cc-campus-lbl">キャンパス</p>
+          <div class="ccp-seg" id="cc-campus" role="group" aria-labelledby="cc-campus-lbl"></div>
+          <p class="ccp-lbl" id="cc-cat-lbl">施設の種類</p>
+          <div class="ccp-seg" id="cc-category" role="group" aria-labelledby="cc-cat-lbl"></div>
         </div>
-        <h3 id="cc-academic-date">選択中の日付</h3>
-        <div id="cc-academic-list" aria-live="polite"></div>
-        <div class="cc-divider"></div>
-        <h3>今後の日程</h3>
-        <div id="cc-upcoming"></div>
-        <p class="cc-note">学部・研究科の個別日程は異なる場合があります。</p>
-      </section>
-      <section class="cc-panel" aria-labelledby="cc-library-title">
-        <div class="cc-panel-top">
-          <div><h2 id="cc-library-title">図書館</h2><span class="cc-muted">主要6館・室</span></div>
-          <a class="cc-source" href="https://www.waseda.jp/library/services/calendar/">公式開館カレンダー</a>
-        </div>
-        <label class="cc-filter" for="cc-campus">キャンパス
-          <select id="cc-campus">
-            <option value="">すべて</option>
-            <option value="早稲田">早稲田</option>
-            <option value="戸山">戸山</option>
-            <option value="西早稲田">西早稲田</option>
-            <option value="所沢">所沢</option>
-          </select>
-        </label>
-        <p class="cc-notice">中央・高田早苗記念・戸山・所沢の4館は2026年度年間予定、主要6館・室は12/22〜1/5の冬季日程を収録。日付別の確認済み予定のみ表示します。</p>
-        <div id="cc-libraries" aria-live="polite"></div>
-        <p class="cc-note">最終確認：2026年12月19日。臨時変更・利用対象・サービス時間は公式案内で確認してください。</p>
-        <a class="cc-source" href="https://www.waseda.jp/library/news/2026/11/25/30819/">冬季休業期間の図書館案内</a>
-      </section>
+        <div id="cc-results"></div>
+      </div>
+      <aside>
+        <details class="ccp-agenda" id="cc-agenda-box">
+          <summary>大学暦 今後の日程</summary>
+          <p class="ccp-note">2026年度・全学共通。学部・研究科の個別日程は所属先で確認してください。</p>
+          <div id="cc-upcoming"></div>
+          <a class="ccp-src" href="https://www.waseda.jp/top/about/work/organizations/academic-affairs-division/academic-calendar">公式の大学暦</a>
+        </details>
+      </aside>
     </div>
-    <section class="cc-panel cc-other" aria-labelledby="cc-other-title">
-      <div class="cc-panel-top">
-        <div><h2 id="cc-other-title">学内施設・店舗</h2><span class="cc-muted" id="cc-service-count" aria-live="polite"></span></div>
-        <a class="cc-source" href="https://www.waseda.jp/inst/student/news/12549">公式冬季休業案内</a>
-      </div>
-      <div class="cc-service-filters">
-        <label class="cc-filter" for="cc-category">施設の種類
-          <select id="cc-category">
-            <option value="">すべて</option><option value="coop">生協・学食</option><option value="sport">トレーニングセンター</option><option value="hall">学生会館</option><option value="culture">文化施設</option><option value="pc">PCルーム</option>
-          </select>
-        </label>
-        <label class="cc-filter" for="cc-service-campus">キャンパス
-          <select id="cc-service-campus">
-            <option value="">すべて</option><option value="早稲田">早稲田</option><option value="戸山">戸山</option><option value="西早稲田">西早稲田</option><option value="所沢">所沢</option>
-          </select>
-        </label>
-      </div>
-      <p class="cc-notice">生協27店舗：2026年12月〜2027年1月。学生会館・トレーニングセンター：2026年度。文化施設：主に12〜1月。PCルームは西早稲田A〜Gの冬季休業期間と前後の確認済み日程を収録。日付別の確認済み予定のみ表示します。</p>
-      <div id="cc-services" aria-live="polite"></div>
-      <p class="cc-note">最終確認：2026年12月19日。表示は公表された予定で、リアルタイムの営業・混雑状況ではありません。臨時変更・利用条件は公式情報をご確認ください。</p>
-    </section>
+
+    <details class="ccp-about">
+      <summary>データについて（収録範囲・最終確認日）</summary>
+      <ul>
+        <li>図書館：中央・高田早苗記念・戸山・所沢の4館は2026年度年間予定、主要6館・室は12/22〜1/5の冬季日程（<a href="https://www.waseda.jp/library/news/2026/11/25/30819/">冬季休業期間の図書館案内</a>）。</li>
+        <li>生協27店舗：2026年12月〜2027年1月の公式月別表。学生会館・トレーニングセンター：2026年度。文化施設：主に12〜1月。PCルーム：西早稲田A〜Gの確認済み日程（<a href="https://www.waseda.jp/inst/student/news/12549">公式冬季休業案内</a>）。</li>
+        <li>予定が収録されていない日・施設は表示しません。表示は公表された予定で、リアルタイムの営業状況ではありません。「いま開いている」は公表時間と日本時間の現在時刻から判定しています。最終確認：2026年12月19日。</li>
+      </ul>
+    </details>
   </main>
-  <footer class="cc-footer">
-    <div class="cc-wrap">
+  <footer class="ccp-footer">
+    <div class="ccp-wrap">
       <a href="index.html">イベントカレンダーへ戻る</a>
-      <p>Waseda Calendarは早稲田大学公式サイトではありません。掲載情報は公式公開資料をもとに整理しています。</p>
+      <p>Waseda Calendarは早稲田大学公式サイトではありません。掲載情報は公式公開資料をもとに整理しています。臨時変更・利用条件は各施設の公式案内をご確認ください。</p>
       <a href="contact.html">情報の修正・お問い合わせ</a>
     </div>
   </footer>
   <script src="academic-calendar.js?v=1"></script>
   <script src="facilities.js?v=1"></script>
   <script src="campus-services.js?v=1"></script>
-  <script src="campus-calendar.js?v=2"></script>
+  <script src="campus-calendar.js?v=3"></script>
 </body>
 </html>

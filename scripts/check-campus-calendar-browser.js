@@ -1,5 +1,6 @@
 'use strict';
 // GitHub Actions installs Playwright into a temporary directory; no site dependency.
+// 2026-12-23 画面の作り直し（日付ボタン・開館状況のタブ・キャンパス／種類のボタン・検索）に合わせて書き直し。
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const origin = 'http://127.0.0.1:8765';
@@ -12,61 +13,57 @@ const origin = 'http://127.0.0.1:8765';
       page.on('pageerror',err=>errors.push(err.message));
       // Tests use only repository resources; avoid requests to analytics, fonts and Firebase.
       await page.route('**/*',route=>route.request().url().startsWith(origin+'/')?route.continue():route.abort());
+      const setDate = async (d) => { await page.locator('#cc-date').fill(d); await page.locator('#cc-date').dispatchEvent('change'); };
+      const rows = () => page.locator('#cc-results .cc-service');
       await page.goto(origin+'/campus-calendar.html?date=2026-12-24');
-      assert.equal(await page.locator('.cc-library').count(),6);
-      assert.equal(await page.locator('#cc-libraries').getByText('9:00–17:00',{exact:true}).count(),1);
-      assert.equal(await page.locator('.cc-academic-item').getByText('冬季休業',{exact:true}).count(),1);
+      // 図書館6館＋施設35件。予定のない施設は出さない
+      assert.equal(await rows().count(),41);
+      assert.equal(await page.locator('#cc-results .cc-status-unknown').count(),0);
+      assert.equal(await page.locator('#cc-strip .ccp-day').count(),15);
+      assert.equal(await page.locator('#cc-academic-list').getByText('冬季休業').count(),1);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),width+'px overflow');
-      const overflow = await page.locator('.cc-controls, .cc-panel, .cc-library, .cc-header-inner').evaluateAll(els=>els.filter(e=>e.getBoundingClientRect().right>innerWidth+1||e.getBoundingClientRect().left < -1).map(e=>e.className));
+      const overflow=await page.locator('.ccp-filters, .ccp-list, .ccp-status, .ccp-bar, .ccp-days-in').evaluateAll(els=>els.filter(e=>e.getBoundingClientRect().right>innerWidth+1||e.getBoundingClientRect().left < -1).map(e=>e.className));
       assert.deepEqual(overflow,[]);
-      assert.equal(await page.locator('.cc-service').count(),35);
-      await page.locator('#cc-category').selectOption('coop');
-      assert.equal(await page.locator('.cc-service').count(),27);
-      await page.locator('#cc-service-campus').selectOption('所沢');
-      assert.equal(await page.locator('.cc-service').count(),3);
-      assert.equal(await page.locator('[data-facility="coop-25"] .cc-status').innerText(),'休業');
-      await page.locator('#cc-category').selectOption('culture');
-      assert.equal(await page.locator('.cc-service').count(),0);
-      await page.locator('#cc-service-campus').selectOption('早稲田');
-      assert.equal(await page.locator('.cc-service').count(),4);
-      await page.locator('#cc-category').selectOption('sport');
-      await page.locator('#cc-service-campus').selectOption('戸山');
-      assert.equal(await page.locator('[data-facility="training"] .cc-status').innerText(),'12:00–19:00');
-      await page.locator('#cc-campus').selectOption('戸山');
-      assert.equal(await page.locator('.cc-library').count(),1);
-      await page.locator('#cc-next').click();
-      assert.equal(await page.locator('#cc-date').inputValue(),'2026-12-25');
-      assert.equal(await page.locator('#cc-libraries .cc-status').innerText(),'休館・休室');
-      await page.locator('#cc-prev').click();
-      assert.equal(await page.locator('#cc-libraries .cc-status').innerText(),'9:00–17:00');
-      await page.locator('#cc-date').fill('2027-01-06');
-      await page.locator('#cc-date').dispatchEvent('change');
-      assert.equal(await page.locator('#cc-libraries .cc-status').innerText(),'9:00–22:00');
-      await page.locator('#cc-campus').selectOption('西早稲田');
-      assert.equal(await page.locator('#cc-libraries .cc-library').count(),0);
-      assert.equal(await page.locator('#cc-libraries .cc-status-unknown').count(),0);
-      await page.locator('#cc-category').selectOption('pc');
-      await page.locator('#cc-service-campus').selectOption('西早稲田');
-      await page.locator('#cc-date').fill('2026-12-26');
-      await page.locator('#cc-date').dispatchEvent('change');
-      assert.equal(await page.locator('[data-facility="pc-west"] .cc-status').innerText(),'1〜7限 利用不可');
+      // 種類・キャンパスのボタン
+      await page.locator('#cc-category [data-category="coop"]').click();
+      assert.equal(await rows().count(),27);
+      await page.locator('#cc-campus [data-campus="所沢"]').click();
+      assert.equal(await rows().count(),3);
+      assert.equal(await page.locator('[data-facility="coop-25"] .cc-status').textContent(),'休業');
+      await page.locator('#cc-category [data-category="library"]').click();
+      await page.locator('#cc-campus [data-campus="戸山"]').click();
+      assert.equal(await rows().count(),1);
+      // 日付を変える
+      await setDate('2026-12-25');
+      assert.equal(await page.locator('[data-facility="toyama"] .cc-status').textContent(),'休館・休室');
+      await setDate('2027-01-06');
+      assert.equal(await page.locator('[data-facility="toyama"] .cc-status').textContent(),'9:00–22:00');
+      // その日に予定のない種類・キャンパスのボタンは出さない（2/1 は生協の予定なし）
+      await page.locator('#cc-category [data-category=""]').click();
+      await page.locator('#cc-campus [data-campus=""]').click();
+      await setDate('2027-02-01');
+      assert.equal(await rows().count(),6);
+      assert.equal(await page.locator('#cc-category [data-category="coop"]').count(),0);
+      assert.equal(await page.locator('#cc-campus [data-campus="西早稲田"]').count(),0);
+      // PCルームの公式リンク
+      await setDate('2026-12-26');
+      await page.locator('#cc-category [data-category="pc"]').click();
+      assert.equal(await page.locator('[data-facility="pc-west"] .cc-status').textContent(),'1〜7限 利用不可');
       assert((await page.locator('[data-facility="pc-west"] a').getAttribute('href')).endsWith('1798210800'));
-      await page.locator('#cc-category').selectOption('');
-      await page.locator('#cc-service-campus').selectOption('');
-      assert.equal(await page.locator('.cc-service').count(),35);
-      assert.equal(await page.locator('.cc-service .cc-status-unknown').count(),0);
-      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),width+'px services overflow');
-      const serviceOverflow=await page.locator('.cc-service, .cc-service-filters').evaluateAll(els=>els.filter(e=>e.getBoundingClientRect().right>innerWidth+1||e.getBoundingClientRect().left < -1).map(e=>e.className));
-      assert.deepEqual(serviceOverflow,[]);
-      await page.locator('#cc-date').fill('2027-02-01');
-      await page.locator('#cc-date').dispatchEvent('change');
-      assert.equal(await page.locator('.cc-service').count(),2);
-      assert.equal(await page.locator('.cc-service .cc-status-unknown').count(),0);
-      await page.locator('#cc-category').selectOption('coop');
-      assert.equal(await page.locator('.cc-service').count(),0);
-      assert.equal(await page.locator('#cc-service-count').innerText(),'0件');
-      await page.locator('#cc-category').selectOption('');
-      await page.locator('#cc-today').click();
+      await page.locator('#cc-category [data-category=""]').click();
+      // 開館状況のタブ：休業・休館だけにすると、開いている施設は出ない
+      await setDate('2026-12-25');
+      await page.locator('#cc-stat [data-view="rest"]').click();
+      assert.equal(await page.locator('#cc-results .cc-status-scheduled').count(),0);
+      assert.equal(await rows().count(),37);
+      await page.locator('#cc-stat [data-view=""]').click();
+      // 検索
+      await page.locator('#cc-q').fill('中央図書館');
+      assert.equal(await rows().count(),1);
+      await page.locator('#cc-q').fill('');
+      // 日付ボタン（今日の前後）
+      await page.locator('#cc-strip .ccp-day').nth(1).click();
+      assert.equal(await page.locator('#cc-strip [aria-pressed="true"]').count(),1);
       assert(await page.locator('#cc-date').inputValue());
       assert.deepEqual(errors,[]);
       await page.goto(origin+'/');
@@ -75,7 +72,7 @@ const origin = 'http://127.0.0.1:8765';
       assert(await link.evaluate(e=>e.getBoundingClientRect().right<=innerWidth+1));
       await link.click();
       assert(page.url().includes('/campus-calendar.html'));
-      console.log(width+'px: date picker, filters, winter hours, bounds and homepage link OK');
+      console.log(width+'px: date strip, filters, status tabs, search, winter hours, bounds and homepage link OK');
       if(width<=390) {
         await page.goto(origin+'/?m=v2');
         // v2 uses the existing hamburger navigation; verify its link is present.
