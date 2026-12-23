@@ -16019,6 +16019,27 @@ const EVENTS = [
     bPublished: "2026-12-23",
     lastUpdated: "2026-12-23",
     isPublished: true
+  },
+
+  // ---- 2026-12-24 演劇博物館（イベント）から ----
+  {
+    id: "evt-851",
+    title: "第3回「逍遙没後の演劇博物館」",
+    date: "2027-01-29",
+    startTime: "15:30",
+    endTime: "17:00",
+    location: "大隈記念講堂（小講堂）",
+    campus: "waseda",
+    organizer: "早稲田大学演劇博物館・演劇映像学連携研究拠点",
+    category: "lecture",
+    scope: "circle",
+    target: ["public"],
+    feeType: "free",
+    feeText: "参加無料",
+    description: "演劇博物館の館長による連続講座（開館100周年記念）の第3回。坪内逍遙の没後、戦時期を迎えた演劇博物館の歩みを扱う。定員150名・先着順で、申込みは2027年1月6日12:00から。",
+    externalUrl: "https://enpaku.w.waseda.jp/ex/22117/",
+    lastUpdated: "2026-12-24",
+    isPublished: true
   }
 
 ];
