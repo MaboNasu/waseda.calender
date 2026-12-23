@@ -15954,6 +15954,27 @@ const EVENTS = [
     externalUrl: "https://www.waseda.jp/flas/cms/news/2026/12/22/21409/",
     lastUpdated: "2026-12-23",
     isPublished: true
+  },
+
+  // ---- 2026-12-23 公式サイト（ラグビー蹴球部 スケジュール）・Instagram（本人）から ----
+  {
+    id: "evt-848",
+    title: "ラグビー蹴球部 練習試合 早大4年 vs明大4年",
+    date: "2026-12-26",
+    startTime: "14:00",
+    location: "明治大学八幡山グラウンド",
+    campus: "outside",
+    organizer: "早稲田大学ラグビー蹴球部",
+    category: "sports",
+    scope: "circle",
+    orgId: "T-004",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早稲田と明治の4年生同士による練習試合（四年早明戦）。開場は12:00。",
+    externalUrl: "https://www.wasedarugby.com/schedule",
+    lastUpdated: "2026-12-23",
+    isPublished: true
   }
 ];
 
