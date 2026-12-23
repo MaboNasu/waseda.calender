@@ -352,6 +352,19 @@ test('Chrome で読む情報源：local で直近に変化したものだけ、�
   assert.deepStrictEqual(q.map((s) => s.id), ['b', 'a']);
 });
 
+test('PDFだけの告知：【】や日付のある PDF リンクを拾い、掲載済みは除く', () => {
+  const A = require('./official-event-audit');
+  const html = '<a href="/culture/assets/uploads/2026/12/x.pdf">【ワセダギャラリー】吉村作治エジプト調査60周年記念展 探求の軌跡 ー12/23(水)</a>'
+    + '<a href="/culture/assets/uploads/2026/12/y.pdf">年報2025</a>'
+    + '<a href="https://example.com/a.html">【告知】ページ</a>';
+  const items = A.parsePdfLinks(html, 'https://www.waseda.jp/culture/');
+  assert.strictEqual(items.length, 1);
+  assert.strictEqual(items[0].url, 'https://www.waseda.jp/culture/assets/uploads/2026/12/x.pdf');
+  assert.strictEqual(A.pdfLastDate(items[0], '2026-12-20'), '2026-12-23');
+  assert.strictEqual(A.pdfListed(items[0], [{ title: '関係のない講演会', date: '2026-12-20' }]), null);
+  assert.ok(A.pdfListed(items[0], [{ title: '吉村作治エジプト調査60周年記念展 探求の軌跡', date: '2026-12-10' }]));
+});
+
 (async () => {
   for (const t of tests) {
     try {

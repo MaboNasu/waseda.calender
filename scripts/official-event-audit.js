@@ -13,6 +13,11 @@
  *   verify-event-sources.js の照合を通ったものだけ公開される（docs/EDITORIAL_RULES.md）。
  * - 題名・会場は出典の表記のまま出す（翻訳・補足しない）。
  * - --format weekly は weekly-report.js の「5. 取りこぼし監査」にそのまま貼れる形。
+ * - PDF だけの告知（2026-12-23 運営者承認）：早稲田文化のトップには、催しの告知が画像の PDF へのリンク
+ *   （例「【ワセダギャラリー】…展 ー12/23(水)」）としてだけ置かれ、文字のページがないことがある（吉村作治展を
+ *   2週間取りこぼした）。トップの PDF リンクのうち、リンクの文字に【】か日付があり、events.js にない（題名が
+ *   一致しない）ものを「PDFだけの告知」として出す。リンクの文字は手がかりで、出典にはしない（文字の公開ページを
+ *   探して、その文字で照合する。見つからなければ載せない）。
  */
 'use strict';
 
@@ -31,6 +36,54 @@ const SOURCES = [
   { name: '早稲田ウィークリー 杜の掲示板', url: 'https://www.waseda.jp/inst/weekly/news/', articles: /https:\/\/www\.waseda\.jp\/inst\/weekly\/news\/\d{4}\/\d\d\/\d\d\/\d+\//g },
 ];
 const MAX_ARTICLES = 15;
+// PDF へのリンクだけで告知されることがあるページ
+const PDF_PAGES = [{ name: '早稲田文化（トップ）', url: 'https://www.waseda.jp/culture/' }];
+
+/** ページ内の PDF リンク（URL とリンクの文字）のうち、催しの告知らしいもの（【】か M/D の日付がある）を読む */
+function parsePdfLinks(html, base) {
+  const out = [];
+  const seen = new Set();
+  const re = /<a\b[^>]*href=["']([^"']+\.pdf)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = re.exec(html))) {
+    const text = decodeEntities(m[2].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+    if (!text || !(/【[^】]+】/.test(text) || /\d{1,2}\/\d{1,2}/.test(text))) continue;
+    let url;
+    try { url = new URL(decodeEntities(m[1]), base).href; } catch { continue; }
+    if (seen.has(url)) continue;
+    seen.add(url);
+    const dates = [...text.matchAll(/(\d{1,2})\/(\d{1,2})(?!\d)/g)].map((d) => [Number(d[1]), Number(d[2])]);
+    out.push({ title: text, url, dates });
+  }
+  return out;
+}
+
+/** PDF の告知が events.js にあるか。【】と末尾の日付を除いた題名で、包含か先頭14字の一致を見る */
+function pdfListed(item, events) {
+  const core = normTitle(item.title.replace(/[ー\-－―〜~～]?\s*\d{1,2}\/\d{1,2}(\s*[（(][^）)]*[）)])?/g, ''));
+  if (core.length < 6) return null;
+  const u = normUrl(item.url);
+  for (const e of events) {
+    const urls = [e.externalUrl, e.registrationUrl, ...(Array.isArray(e.sourceUrls) ? e.sourceUrls : [])].filter(Boolean).map(normUrl);
+    if (urls.includes(u)) return e;
+    const et = normTitle(e.title);
+    if (et.length < 6) continue;
+    if (et.includes(core) || core.includes(et) || et.slice(0, 14) === core.slice(0, 14)) return e;
+  }
+  return null;
+}
+
+/** リンクの文字の日付（月/日）のうち最も遅いものを、今日に近い年で日付にする。日付がなければ null */
+function pdfLastDate(item, today) {
+  if (!item.dates.length) return null;
+  const y = Number(today.slice(0, 4));
+  const ds = item.dates.map(([mo, d]) => {
+    let s = `${y}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    if (s < addDays(today, -180)) s = `${y + 1}${s.slice(4)}`;
+    return s;
+  });
+  return ds.sort().pop();
+}
 
 function expandUrls(src, today) {
   if (!src.url.includes('{YM}')) return [src.url];
@@ -207,10 +260,24 @@ async function main() {
     const uniq = [...new Map(items.map((x) => [`${normUrl(x.url)}|${x.title}|${x.start}`, x])).values()];
     if (uniq.length) audits.push({ name: src.name, urls: expandUrls(src, today), result: audit(uniq, events, today, days) });
   }
+  // PDF だけの告知
+  const pdfNotices = [];
+  if (!opt('--html')) {
+    for (const pg of PDF_PAGES) {
+      try {
+        for (const it of parsePdfLinks(await fetchHtml(pg.url), pg.url)) {
+          const last = pdfLastDate(it, today);
+          if (last && (last < today || last > addDays(today, days))) continue;
+          if (pdfListed(it, events)) continue;
+          pdfNotices.push({ ...it, page: pg.name, lastDate: last });
+        }
+      } catch (err) { errors.push(`${err.message}`); }
+    }
+  }
   // 複数の一覧に同じイベントが載ることがあるので、未掲載はURLで1つにまとめる
   const seenUrl = new Set();
   for (const a of audits) a.result.missing = a.result.missing.filter((r) => { const k = normUrl(r.url) || r.title; if (seenUrl.has(k)) return false; seenUrl.add(k); return true; });
-  if (format === 'json') { console.log(JSON.stringify({ audits, errors }, null, 2)); return; }
+  if (format === 'json') { console.log(JSON.stringify({ audits, pdfNotices, errors }, null, 2)); return; }
   if (format === 'weekly') {
     let left = Number(opt('--limit', '10'));
     out.push('# 大学公式のイベント一覧との照合（scripts/official-event-audit.js で自動作成。今日から' + days + '日以内に開催中・開催予定のもの）');
@@ -224,15 +291,22 @@ async function main() {
       shown.forEach((r) => out.push(`   |${r.title.replace(/\|/g, '｜')}|${fmtDate(r)}${r.longRun ? '（長期）' : ''}|（出典で確認）|${r.url}`));
       if (missing.length > shown.length) out.push(`#   ほか ${missing.length - shown.length}件は次週に回す（週の上限）`);
     }
+    if (pdfNotices.length) {
+      out.push('# PDFだけの告知（リンクの文字は手がかり。文字の公開ページが見つかったものだけ、その URL で OK にする）');
+      pdfNotices.forEach((r) => out.push(`#   ${r.title.replace(/\|/g, '｜')}${r.lastDate ? `（〜${r.lastDate}）` : ''}｜${r.url}`));
+    }
     if (errors.length) out.push(`# 読めなかった一覧: ${errors.join(' / ')}`);
     console.log(out.join('\n'));
     return;
   }
   for (const a of audits) out.push(render(a.result, format, a.name));
+  if (pdfNotices.length) {
+    out.push(['## PDFだけの告知（文字の公開ページを探す。見つからなければ載せない）', ...pdfNotices.map((r) => `- ${r.title}${r.lastDate ? `｜〜${r.lastDate}` : '｜日付なし'}｜${r.page}｜${r.url}`)].join('\n'));
+  }
   if (errors.length) out.push(`読めなかった一覧: ${errors.join(' / ')}`);
   console.log(out.join('\n\n'));
 }
 
 if (require.main === module) main().catch((err) => { console.error(err.message); process.exit(2); });
 
-module.exports = { parseCalendarLinks, findListed, audit, normTitle, normUrl, render };
+module.exports = { parseCalendarLinks, findListed, audit, normTitle, normUrl, render, parsePdfLinks, pdfListed, pdfLastDate };
