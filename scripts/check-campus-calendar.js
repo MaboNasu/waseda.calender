@@ -105,7 +105,7 @@ assert.equal(core.serviceOn(sf('training'),'2027-04-01').status,'unknown');
 assert.equal(core.serviceOn(sf('history'),'2027-02-01').status,'unknown');
 assert.equal(core.serviceOn(sf('hall'),'2026-02-30').status,'unknown');
 const html=fs.readFileSync(path.join(root,'campus-calendar.html'),'utf8');
-for(const id of ['cc-date','cc-campus','cc-prev','cc-next','cc-today','cc-selected','cc-academic-list','cc-academic-date','cc-upcoming','cc-libraries','cc-category','cc-service-campus','cc-services','cc-service-count']) assert(html.includes('id="'+id+'"'),id);
+for(const id of ['cc-strip','cc-date','cc-selected','cc-clock','cc-academic-list','cc-stat','cc-q','cc-campus','cc-category','cc-results','cc-upcoming','cc-agenda-box']) assert(html.includes('id="'+id+'"'),id);
 assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('href="campus-calendar.html"'));
 assert(fs.readFileSync(path.join(root,'scripts/generate-sitemap.js'),'utf8').includes('/campus-calendar.html'));
 assert(!fs.readFileSync(path.join(root,'campus-calendar.js'),'utf8').includes('EVENTS'));

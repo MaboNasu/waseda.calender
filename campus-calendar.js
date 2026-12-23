@@ -1,4 +1,5 @@
-/* 学内カレンダー。既存イベント処理・SNS投稿キューから独立。 */
+/* 学内カレンダー。既存イベント処理・SNS投稿キューから独立。
+   2026-12-23 画面を作り直し（Claude×GPT の統合案）。判定（libraryOn/serviceOn/academicOn）は従来のまま。 */
 (function (root) {
   'use strict';
   const academic = typeof module !== 'undefined' && module.exports ? require('./academic-calendar.js') : root.WC_ACADEMIC;
@@ -88,85 +89,109 @@
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
   const doc = root.document;
   const $ = id => doc.getElementById(id);
-  const create = (tag,text,cls) => {
-    const el=doc.createElement(tag);
-    if(text) el.textContent=text;
-    if(cls) el.className=cls;
-    return el;
-  };
-  const jp = (date) => new Intl.DateTimeFormat('ja-JP',{month:'long',day:'numeric',weekday:'short',timeZone:'UTC'}).format(parseDate(date));
-  const span = (from,to) => from===to ? jp(from) : jp(from)+' 〜 '+jp(to);
-  const link = (label,url) => { const a=create('a',label,'cc-source'); a.href=url; return a; };
-  const input=$('cc-date'), filter=$('cc-campus'), serviceFilter=$('cc-service-campus'), category=$('cc-category');
+  const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const WD = ['日','月','火','水','木','金','土'];
+  const jp = d => { const x=parseDate(d); return (x.getUTCMonth()+1)+'月'+x.getUTCDate()+'日('+WD[x.getUTCDay()]+')'; };
+  const md = d => { const x=parseDate(d); return (x.getUTCMonth()+1)+'/'+x.getUTCDate(); };
+  const span = (a,b) => a===b ? md(a) : md(a)+'〜'+md(b);
+  const CAMPUS = ['早稲田','戸山','西早稲田','所沢'];
+  const CATS = {library:'図書館',coop:'生協・学食',hall:'学生会館',sport:'トレーニングセンター',culture:'文化施設',pc:'PCルーム'};
+  const ORDER = Object.keys(CATS);
+  const all = [...libraries.facilities.map(f=>({...f,category:'library'})), ...services.facilities];
+  const statusOf = (f,d) => f.category==='library' ? libraryOn(f,d) : serviceOn(f,d);
+  const today = todayJST();
   const initial = new URLSearchParams(root.location.search).get('date');
-  input.value = parseDate(initial) ? initial : todayJST();
-  function render() {
-    const date=input.value;
-    if (!parseDate(date)) return;
-    $('cc-selected').textContent=date.slice(0,4)+'年'+jp(date);
-    $('cc-academic-date').textContent=jp(date);
-    const entries=$('cc-academic-list');
-    entries.replaceChildren();
-    if (!includesDate(date,academic.from,academic.to)) entries.append(create('p','この年度の大学暦は未収録です。公式サイトをご確認ください。','cc-muted'));
-    else if (!academicOn(date).length) entries.append(create('p','大学暦に記載された特別日程はありません。授業の有無は所属先で確認してください。','cc-muted'));
-    else academicOn(date).forEach(([from,to,title,kind]) => {
-      const item=create('div',null,'cc-academic-item cc-'+kind);
-      item.append(create('strong',title),create('span',span(from,to)));
-      entries.append(item);
-    });
-    const agenda=$('cc-upcoming');
-    agenda.replaceChildren();
-    const future=upcoming(date);
-    if (!future.length) agenda.append(create('p','収録年度の今後の日程はありません。','cc-muted'));
-    future.forEach(([from,to,title,kind]) => {
-      const item=create('div',null,'cc-agenda-item cc-'+kind);
-      item.append(create('span',span(from,to)),create('strong',title));
-      agenda.append(item);
-    });
-    const list=$('cc-libraries');
-    list.replaceChildren();
-    const visibleLibraries=knownOn(libraries.facilities,date,libraryOn,f=> !filter.value || f.campus===filter.value);
-    if (!visibleLibraries.length) list.append(create('p','掲載日程はありません。','cc-muted'));
-    visibleLibraries.forEach(({facility:f,status}) => {
-      const item=create('article',null,'cc-library');
-      const heading=create('div',null,'cc-library-heading');
-      heading.append(create('h3',f.name),create('span',f.campus+'キャンパス','cc-muted'));
-      const info=create('div',null,'cc-library-info');
-      info.append(create('span',status.text,'cc-status cc-status-'+status.status));
-      info.append(link('公式日程を見る',status.source));
-      item.append(heading,info);
-      list.append(item);
-    });
-    const serviceList=$('cc-services');
-    serviceList.replaceChildren();
-    const categories={coop:'生協・学食',sport:'トレーニングセンター',hall:'学生会館',culture:'文化施設',pc:'PCルーム'};
-    const visible=knownOn(services.facilities,date,serviceOn,f=>(!serviceFilter.value||f.campus===serviceFilter.value)&&(!category.value||f.category===category.value));
-    $('cc-service-count').textContent=visible.length+'件';
-    if (!visible.length) serviceList.append(create('p','掲載日程はありません。','cc-muted'));
-    for(const {facility:f,status} of visible) {
-      const item=create('article',null,'cc-service');
-      item.dataset.facility=f.id;
-      const heading=create('div',null,'cc-library-heading');
-      heading.append(create('h3',f.name),create('span',f.campus+'キャンパス'+(!category.value?' · '+categories[f.category]:''),'cc-muted'));
-      const info=create('div',null,'cc-library-info');
-      info.append(create('span',status.text,'cc-status cc-status-'+status.status),link('公式日程を見る',status.source));
-      item.append(heading,info);
-      if(status.detail) item.append(create('p',status.detail,'cc-muted'));
-      if(f.note) item.append(create('p',f.note,'cc-muted'));
-      serviceList.append(item);
+  const st = {date: parseDate(initial) ? initial : today, campus:'', cat:'', q:'', view:''};
+  const nowMin = () => { const [h,m] = new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date()).split(':'); return (+h%24)*60 + +m; };
+  // 今日を表示しているときだけ、公表時間と現在時刻から「いま開いている／このあと開く／終了」を判定する
+  const hours = text => { const m=/(\d{1,2}):(\d{2})[–-](\d{1,2}):(\d{2})/.exec(text||''); return m ? {from:+m[1]*60+ +m[2], to:+m[3]*60+ +m[4], end:m[3]+':'+m[4]} : null; };
+  const phase = s => {
+    if (s.status!=='scheduled') return 'closed';
+    const h = st.date===today && hours(s.text);
+    if (!h) return 'open';
+    const n = nowMin();
+    return n<h.from ? 'before' : n>=h.to ? 'after' : 'open';
+  };
+  const liveNote = (s,p) => {
+    const h = st.date===today && s.status==='scheduled' && hours(s.text);
+    if (!h) return '';
+    if (p==='before') return '<span class="ccp-live off">開館・開店前</span>';
+    if (p==='after') return '<span class="ccp-live off">本日は終了</span>';
+    return h.to-nowMin()<=60 ? '<span class="ccp-live soon">まもなく終了（'+esc(h.end)+'まで）</span>' : '<span class="ccp-live">いま開いています</span>';
+  };
+  function strip() {
+    const start = shift(today,-1); let h='';
+    for (let i=0;i<15;i++) {
+      const d=shift(start,i), x=parseDate(d), w=x.getUTCDay();
+      h += '<button type="button" class="ccp-day'+(w===0?' sun':w===6?' sat':'')+'" data-d="'+d+'" aria-pressed="'+(d===st.date)+'" aria-label="'+jp(d)+(d===today?'（今日）':'')+'を表示"><small>'+(d===today?'今日':(x.getUTCMonth()+1)+'月')+'</small><b>'+x.getUTCDate()+'</b><small>'+WD[w]+'</small></button>';
     }
-    $('cc-prev').disabled=date<='1900-01-01';
-    $('cc-next').disabled=date>='2099-12-31';
-    const url=new URL(root.location.href);
-    url.searchParams.set('date',date);
-    root.history.replaceState(null,'',url);
+    $('cc-strip').innerHTML = h;
+    const cur = $('cc-strip').querySelector('[aria-pressed="true"]');
+    if (cur && cur.scrollIntoView) cur.scrollIntoView({block:'nearest',inline:'center'});
   }
-  input.addEventListener('change',render);
-  filter.addEventListener('change',render);
-  serviceFilter.addEventListener('change',render);
-  category.addEventListener('change',render);
-  $('cc-prev').addEventListener('click',()=>{if(parseDate(input.value)){input.value=shift(input.value,-1);render();}});
-  $('cc-next').addEventListener('click',()=>{if(parseDate(input.value)){input.value=shift(input.value,1);render();}});
-  $('cc-today').addEventListener('click',()=>{input.value=todayJST();render();});
-  render();
+  const row = (x) => {
+    const {f,s,p} = x;
+    const detail = [s.detail, f.note].filter(Boolean).join(' / ');
+    return '<article class="cc-service" data-facility="'+esc(f.id)+'"><h5>'+esc(f.name)+'</h5><p class="ccp-meta">'+esc(f.campus)+'キャンパス・'+esc(CATS[f.category])+'　<a href="'+esc(s.source)+'">公式の日程</a></p>'
+      +(detail?'<p class="ccp-detail">'+esc(detail)+'</p>':'')
+      +'<div class="ccp-pill"><span class="cc-status cc-status-'+esc(s.status)+'">'+esc(s.text)+'</span>'+liveNote(s,p)+'</div></article>';
+  };
+  function render() {
+    const d = st.date, isToday = d===today;
+    $('cc-date').value = d;
+    $('cc-selected').textContent = (isToday?'今日 ':'')+d.slice(0,4)+'年'+jp(d);
+    if (isToday) { const n=nowMin(); $('cc-clock').textContent='日本時間 '+String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')+' 現在の判定'; }
+    else $('cc-clock').textContent='公表された予定';
+    const ac = academicOn(d);
+    $('cc-academic-list').innerHTML = !includesDate(d,academic.from,academic.to)
+      ? '<span class="ccp-chip none">この日の大学暦は未収録です</span>'
+      : ac.length ? ac.map(([a,b,t,k])=>'<span class="ccp-chip cc-academic-item '+esc(k)+'">'+esc(t)+'<span>'+span(a,b)+'</span></span>').join('')
+      : '<span class="ccp-chip none">大学暦の特別日程はありません（授業の有無は所属先で確認）</span>';
+    const up = upcoming(d);
+    $('cc-upcoming').innerHTML = up.length ? up.map(([a,b,t,k])=>'<div class="cc-agenda-item cc-'+esc(k)+'"><span>'+span(a,b)+'</span><strong>'+esc(t)+'</strong></div>').join('') : '<p class="ccp-note">収録年度の今後の日程はありません。</p>';
+    // キャンパス・種類のボタンは、その日に予定がある施設があるものだけ出す（押しても何も出ないボタンを置かない）
+    const known = all.map(f=>({f,s:statusOf(f,d)})).filter(x=>x.s.status!=='unknown');
+    const cnt = (key,val) => known.filter(x=>(!val||x.f[key]===val) && (key!=='campus'||!st.cat||x.f.category===st.cat) && (key!=='category'||!st.campus||x.f.campus===st.campus)).length;
+    const campusOpts = [['','すべて'],...CAMPUS.map(c=>[c,c])].filter(([v])=>!v||cnt('campus',v)||st.campus===v);
+    const catOpts = [['','すべて'],...Object.entries(CATS)].filter(([v])=>!v||cnt('category',v)||st.cat===v);
+    $('cc-campus').innerHTML = campusOpts.map(([v,l])=>'<button type="button" data-campus="'+v+'" aria-pressed="'+(st.campus===v)+'">'+l+'<span>'+cnt('campus',v)+'</span></button>').join('');
+    $('cc-category').innerHTML = catOpts.map(([v,l])=>'<button type="button" data-category="'+v+'" aria-pressed="'+(st.cat===v)+'">'+l+'<span>'+cnt('category',v)+'</span></button>').join('');
+    const q = st.q.trim().toLowerCase();
+    const items = known.filter(x=>(!st.campus||x.f.campus===st.campus)&&(!st.cat||x.f.category===st.cat)&&(!q||x.f.name.toLowerCase().includes(q))).map(x=>({...x,p:phase(x.s)}));
+    const by = p => items.filter(x=>x.p===p);
+    const nOpen = by('open').length;
+    $('cc-stat').innerHTML = '<button type="button" data-view="" aria-pressed="'+(st.view==='')+'"><b>'+items.length+'</b>すべて</button>'
+      +'<button type="button" class="o" data-view="open" aria-pressed="'+(st.view==='open')+'"><b>'+nOpen+'</b>'+(isToday?'いま開いている':'開館・営業')+'</button>'
+      +'<button type="button" class="c" data-view="rest" aria-pressed="'+(st.view==='rest')+'"><b>'+(items.length-nOpen)+'</b>'+(isToday?'休業・時間外':'休業・休館')+'</button>';
+    const sorted = v => v.slice().sort((a,b)=>ORDER.indexOf(a.f.category)-ORDER.indexOf(b.f.category));
+    const grouped = v => CAMPUS.map(c=>[c,sorted(v.filter(x=>x.f.campus===c))]).filter(([,w])=>w.length)
+      .map(([c,w])=>'<section class="ccp-group"><h4><b>'+c+'キャンパス</b>'+w.length+'件</h4><div class="ccp-list">'+w.map(row).join('')+'</div></section>').join('');
+    const flat = v => '<div class="ccp-list">'+sorted(v).map(row).join('')+'</div>';
+    let h = '';
+    if (!items.length) h = '<p class="ccp-empty">条件に合う施設の予定はありません。キャンパスや種類を「すべて」にするか、別の日付を選んでください。</p>';
+    if (items.length && st.view!=='rest') {
+      const o = by('open');
+      h += o.length ? '<section class="ccp-sec"><h3><i></i>'+(isToday?'いま開いている':'開館・営業')+'<span>'+o.length+'件</span></h3>'+grouped(o)+'</section>'
+        : '<p class="ccp-empty">'+(isToday?'いま開いている施設はありません。':'この条件で開いている施設はありません。')+'</p>';
+    }
+    if (items.length && st.view!=='open') {
+      const bf=by('before'), af=by('after'), cl=by('closed'), open = st.view==='rest' ? ' open' : '';
+      if (bf.length) h += '<section class="ccp-sec before"><h3><i></i>このあと開く<span>'+bf.length+'件</span></h3>'+flat(bf)+'</section>';
+      if (af.length) h += '<details class="ccp-fold ccp-after"'+open+'><summary>今日の営業は終了<span>'+af.length+'件</span></summary>'+flat(af)+'</details>';
+      if (cl.length) h += '<details class="ccp-fold"'+open+'><summary>休業・休館<span>'+cl.length+'件</span></summary>'+flat(cl)+'</details>';
+    }
+    $('cc-results').innerHTML = h;
+    try { const url=new URL(root.location.href); url.searchParams.set('date',d); root.history.replaceState(null,'',url); } catch (e) {}
+  }
+  const go = d => { if (!parseDate(d)) return; st.date=d; strip(); render(); };
+  $('cc-strip').addEventListener('click', e => { const b=e.target.closest('[data-d]'); if (b) go(b.dataset.d); });
+  $('cc-date').addEventListener('change', e => go(e.target.value));
+  $('cc-stat').addEventListener('click', e => { const b=e.target.closest('button'); if (!b) return; st.view=b.dataset.view; render(); });
+  $('cc-campus').addEventListener('click', e => { const b=e.target.closest('button'); if (!b) return; st.campus=b.dataset.campus; render(); });
+  $('cc-category').addEventListener('click', e => { const b=e.target.closest('button'); if (!b) return; st.cat=b.dataset.category; render(); });
+  $('cc-q').addEventListener('input', e => { st.q=e.target.value; render(); });
+  // 大学暦はPCでは開いた状態、スマホでは畳んだ状態から始める
+  if (root.matchMedia && root.matchMedia('(min-width: 901px)').matches) $('cc-agenda-box').open = true;
+  strip(); render();
+  root.setInterval(() => { if (st.date===today) render(); }, 60000);
 })(typeof window !== 'undefined' ? window : globalThis);

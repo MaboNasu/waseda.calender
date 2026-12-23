@@ -1,88 +1,126 @@
-/* 学内カレンダー専用。既存ページのレイアウトを変更しない。 */
-.cc-wrap { max-width: 1120px; margin: 0 auto; padding-inline: 24px; }
-.cc-header { background: var(--enjy); color: white; }
-.cc-header-inner { min-height: 64px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; padding-block:10px; }
-.cc-logo { color:white; font-family:var(--font-heading); font-size:1.3rem; font-weight:700; white-space:nowrap; }
-.cc-header nav { display:flex; gap:6px; flex-wrap:wrap; }
-.cc-header nav a { color:white; font-size:.85rem; font-weight:600; padding:8px 12px; border-radius:6px; }
-.cc-header nav a[aria-current] { background:rgba(255,255,255,.16); }
-.cc-main { padding-block:36px 48px; }
-.cc-intro { margin-bottom:24px; }
-.cc-intro h1 { font-size:clamp(1.65rem,4.5vw,2.3rem); font-family:var(--font-heading); color:var(--enjy); }
-.cc-intro p { color:var(--text-secondary); margin-top:6px; }
-.cc-picker { padding:18px 20px; margin-bottom:20px; display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:12px; background:white; border:1px solid var(--border); border-radius:12px; }
-.cc-picker h2 { font-size:1.25rem; font-variant-numeric:tabular-nums; }
-.cc-controls { display:flex; gap:6px; flex-wrap:wrap; }
-.cc-controls button,.cc-controls input,.cc-filter select { padding:8px 10px; min-height:44px; border:1px solid #cbd0d6; border-radius:7px; background:white; color:var(--text-primary); font-size:1rem; }
-.cc-controls button { min-width:44px; font-weight:600; }
-.cc-controls button:hover,.cc-controls button:focus-visible { border-color:var(--enjy); background:var(--enjy-pale); }
-.cc-controls button:disabled { opacity:.5; cursor:default; }
-.cc-controls input { min-width:0; max-width:100%; }
-.cc-layout { display:grid; grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr); gap:18px; align-items:start; }
-.cc-panel { min-width:0; background:white; border:1px solid var(--border); border-radius:12px; padding:20px; }
-.cc-panel-top { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
-.cc-panel h2 { font-size:1.3rem; line-height:1.4; font-weight:700; }
-.cc-panel h3 { font-size:1rem; }
-.cc-source { color:var(--enjy); font-size:.83rem; font-weight:600; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
-.cc-muted { color:var(--text-secondary); font-size:.84rem; }
-.cc-divider { border-top:1px solid var(--border); margin:20px 0; }
-.cc-academic-item { display:flex; flex-direction:column; padding:10px 12px; border-left:3px solid var(--enjy); background:var(--gray-50); margin-top:8px; border-radius:5px; }
-.cc-academic-item span { font-size:.85rem; color:var(--text-secondary); }
-.cc-ceremony { border-color:#2a6f8d; }
-.cc-break { border-color:#946200; }
-.cc-agenda-item { display:grid; grid-template-columns: minmax(100px, .95fr) minmax(0, 1.2fr); gap:12px; padding:12px 0; border-bottom:1px solid var(--border); line-height:1.5; }
-.cc-agenda-item span { font-size:.83rem; color:var(--text-secondary); }
-.cc-agenda-item strong { font-size:.92rem; }
-.cc-filter { display:flex; align-items:center; gap:10px; font-size:.9rem; font-weight:600; margin:12px 0; }
-.cc-filter select { width:100%; max-width:220px; }
-.cc-notice { background:#f8f3e9; border-radius:6px; color:#684820; padding:10px 12px; font-size:.82rem; margin-bottom:12px; }
-.cc-library { padding:13px 0; border-bottom:1px solid var(--border); }
-.cc-library-heading { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; }
-.cc-library-info { display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:6px 0; }
-.cc-status { padding:4px 8px; border-radius:5px; font-size:.9rem; font-weight:700; }
-.cc-status-scheduled { background:#e5f5ec; color:#155c38; }
-.cc-status-closed { background:#fceced; color:#8b2020; }
-.cc-status-unknown { background:#f3f4f6; color:#374151; }
-.cc-note { color:var(--text-secondary); font-size:.82rem; margin-top:16px; }
-.cc-other { margin-top:18px; }
-.cc-other ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 20px; margin-top:14px; }
-.cc-other a { text-decoration:underline; text-underline-offset:3px; }
-.cc-footer { background:#f1f1f3; padding:24px 0; font-size:.85rem; }
-.cc-footer p { color:var(--text-secondary); margin:10px 0; }
-.cc-footer a { text-decoration:underline; }
-.cc-main :focus-visible, .cc-header :focus-visible { outline:2px solid #a52020; outline-offset:3px; }
-@media(max-width:720px) {
-  .cc-wrap { padding-inline:14px; }
-  .cc-main { padding-block:20px 32px; }
-  .cc-header-inner { flex-direction:column; align-items:flex-start; gap:4px; }
-  .cc-header nav { gap:4px; }
-  .cc-header nav a { min-height:40px; padding:7px 9px; }
-  .cc-layout { grid-template-columns:minmax(0,1fr); gap:14px; }
-  .cc-picker,.cc-panel { padding:14px; }
-  .cc-picker { gap:8px; }
-  .cc-other ul { grid-template-columns:1fr; }
-  .cc-controls { width:100%; }
-  .cc-controls input { flex:1 1 110px; width:110px; padding-inline:4px; }
-  .cc-controls button { padding-inline:6px; }
-}
-
-/* ホームの独立した入口。モバイルのhero非表示ルールに依存しない。 */
+/* 学内カレンダー（campus-calendar.html）専用。2026-12-23 作り直し（Claude×GPT の統合案）。
+   index.html も .cc-home-entry のためにこのファイルを読むので、ページ用の指定はすべて .ccp の下に置く。 */
 .cc-home-entry { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; min-height:44px; margin-top:10px; padding:10px 14px; border:1px solid var(--border); border-radius:var(--radius-md); background:white; color:var(--enjy); }
 .cc-home-entry strong { font-size:.95rem; }
 .cc-home-entry span { font-size:.8rem; color:var(--text-secondary); }
 .cc-home-entry:focus-visible { outline:2px solid var(--enjy); outline-offset:2px; }
 
-/* 多数の店舗・施設をコンパクトなカードで比較する。 */
-.cc-service-filters { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px; }
-.cc-service-filters .cc-filter { justify-content:space-between; }
-.cc-service-filters .cc-filter select { min-width:0; flex:1; max-width:250px; }
-#cc-services { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 16px; }
-.cc-service { min-width:0; padding:12px; border:1px solid var(--border); border-radius:7px; overflow-wrap:anywhere; }
-.cc-service .cc-library-heading { gap:4px 8px; }
-.cc-service .cc-library-info { margin-bottom:0; }
-.cc-service .cc-muted { margin-top:4px; }
-@media(max-width:720px) {
-  .cc-service-filters,#cc-services { grid-template-columns:minmax(0,1fr); }
-  .cc-service-filters .cc-filter { margin:5px 0; }
-  .cc-service-filters { margin-bottom:12px; }
+.ccp { --bg:#f6f3f0; --card:#fff; --ink:#1c1412; --sub:#6b5d59; --line:#e7dfda; --open:#156b3e; --openbg:#e4f4ea; --closed:#9b2226; --closedbg:#fbeaea; --soon:#8a5a00; --soonbg:#fbf1dc; --done:#eeeae7;
+  margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-main); line-height:1.55; overflow-x:clip; }
+.ccp * { box-sizing:border-box; min-width:0; }
+.ccp a { color:inherit; }
+.ccp :focus-visible { outline:3px solid var(--enjy); outline-offset:2px; }
+.ccp-wrap { max-width:1180px; margin:0 auto; padding-inline:16px; }
+
+.ccp-top { background:var(--enjy); color:#fff; }
+.ccp-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:56px; flex-wrap:wrap; }
+.ccp-logo { color:#fff; font-family:var(--font-heading); font-weight:700; font-size:1.2rem; text-decoration:none; white-space:nowrap; }
+.ccp-bar nav { display:flex; gap:4px; }
+.ccp-bar nav a { color:#fff; text-decoration:none; font-size:14px; font-weight:700; padding:8px 10px; border-radius:6px; min-height:40px; display:inline-flex; align-items:center; }
+.ccp-bar nav a[aria-current] { background:rgba(255,255,255,.18); }
+.ccp-hero { padding:10px 16px 20px; }
+.ccp-hero h1 { margin:0; font-family:var(--font-heading); font-size:clamp(28px,6vw,40px); line-height:1.1; }
+.ccp-hero p { margin:8px 0 0; font-size:15px; opacity:.92; max-width:60ch; }
+
+.ccp-days { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); }
+.ccp-days-in { display:flex; align-items:center; gap:8px; padding-block:10px; }
+.ccp-strip { display:flex; gap:6px; overflow-x:auto; scroll-snap-type:x mandatory; flex:1; padding-bottom:2px; scrollbar-width:thin; }
+.ccp-day { scroll-snap-align:start; flex:none; width:56px; min-height:60px; border:1px solid var(--line); background:var(--card); border-radius:12px; display:grid; place-items:center; align-content:center; line-height:1.2; cursor:pointer; color:var(--ink); font:inherit; padding:4px 0; }
+.ccp-day b { font-size:19px; font-variant-numeric:tabular-nums; }
+.ccp-day small { font-size:12px; color:var(--sub); }
+.ccp-day.sun small:last-child { color:#c0392b; } .ccp-day.sat small:last-child { color:#2f6db5; }
+.ccp-day[aria-pressed="true"] { background:var(--enjy); border-color:var(--enjy); color:#fff; }
+.ccp-day[aria-pressed="true"] small { color:#fff !important; }
+.ccp-pick { flex:none; position:relative; }
+.ccp-pick label { display:grid; place-items:center; width:56px; min-height:60px; border:1px dashed var(--sub); border-radius:12px; font-size:12px; color:var(--sub); text-align:center; line-height:1.3; cursor:pointer; background:var(--card); }
+.ccp-pick input { position:absolute; inset:0; opacity:0; width:100%; height:100%; cursor:pointer; }
+
+.ccp-status { margin:18px 0 6px; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 16px; align-items:end; }
+.ccp-status h2 { margin:0; font-size:clamp(21px,4.5vw,30px); line-height:1.2; font-weight:900; }
+.ccp-clock { margin:0; font-size:13px; color:var(--sub); text-align:right; }
+.ccp-term { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:6px; }
+.ccp-chip { display:inline-flex; align-items:center; gap:6px; font-size:14px; font-weight:700; padding:5px 12px; border-radius:99px; background:var(--soonbg); color:var(--soon); }
+.ccp-chip span { font-weight:500; }
+.ccp-chip.ceremony { background:#e3eef6; color:#1f5f86; }
+.ccp-chip.academic { background:#efe9f8; color:#5a3c8f; }
+.ccp-chip.none { background:var(--card); color:var(--sub); border:1px solid var(--line); font-weight:500; }
+
+.ccp-layout { display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:20px; align-items:start; margin-top:14px; }
+.ccp-filters { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; display:grid; gap:10px; }
+.ccp-stat { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; background:var(--bg); border-radius:12px; padding:4px; }
+.ccp-stat button { border:0; background:transparent; border-radius:9px; min-height:58px; cursor:pointer; display:grid; place-items:center; align-content:center; line-height:1.25; font:inherit; font-size:13px; font-weight:700; color:var(--sub); padding:4px; }
+.ccp-stat button b { font-size:23px; font-variant-numeric:tabular-nums; color:var(--ink); }
+.ccp-stat button[aria-pressed="true"] { background:var(--card); box-shadow:0 1px 3px rgba(0,0,0,.12); color:var(--enjy); }
+.ccp-stat .o b { color:var(--open); } .ccp-stat .c b { color:var(--closed); }
+.ccp-search { display:flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:10px; padding:0 12px; background:var(--bg); color:var(--sub); }
+.ccp-search input { border:0; background:transparent; min-height:44px; width:100%; font:inherit; font-size:16px; color:var(--ink); outline:none; }
+.ccp-lbl { margin:0 0 -4px; font-size:12px; font-weight:700; color:var(--sub); }
+.ccp-seg { display:flex; gap:6px; flex-wrap:wrap; }
+.ccp-seg button { min-height:40px; padding:0 14px; border-radius:99px; border:1px solid var(--line); background:var(--card); color:var(--ink); font:inherit; font-size:14px; font-weight:700; cursor:pointer; }
+.ccp-seg button span { font-weight:500; opacity:.7; margin-left:4px; font-variant-numeric:tabular-nums; }
+.ccp-seg button[aria-pressed="true"] { background:var(--ink); color:var(--card); border-color:var(--ink); }
+
+.ccp-sec { margin-top:22px; }
+.ccp-sec > h3 { display:flex; align-items:center; gap:8px; font-size:16px; margin:0 0 4px; }
+.ccp-sec > h3 i { width:10px; height:10px; border-radius:50%; background:var(--open); }
+.ccp-sec.before > h3 i { background:var(--soon); }
+.ccp-sec > h3 span { font-size:13px; color:var(--sub); font-weight:500; }
+.ccp-group { margin-top:10px; }
+.ccp-group h4 { font-size:13px; color:var(--sub); margin:0 0 6px; font-weight:500; }
+.ccp-group h4 b { color:var(--ink); font-size:15px; margin-right:6px; }
+.ccp-list { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+.cc-service { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 12px; padding:12px 14px; border-top:1px solid var(--line); align-items:center; overflow-wrap:anywhere; }
+.cc-service:first-child { border-top:0; }
+.cc-service h5 { margin:0; font-size:15px; line-height:1.35; }
+.ccp-meta { font-size:13px; color:var(--sub); margin:0; }
+.ccp-meta a { color:var(--sub); }
+.ccp-detail { grid-column:1/-1; font-size:13px; color:var(--sub); margin:0; }
+.ccp-pill { grid-row:1/3; grid-column:2; justify-self:end; text-align:right; }
+.cc-status { display:inline-block; font-weight:900; font-variant-numeric:tabular-nums; padding:4px 10px; border-radius:8px; font-size:15px; white-space:nowrap; }
+.cc-status-scheduled { background:var(--openbg); color:var(--open); }
+.cc-status-closed { background:var(--closedbg); color:var(--closed); }
+.ccp-after .cc-status-scheduled { background:var(--done); color:var(--sub); }
+.ccp-live { display:block; font-size:12px; margin-top:3px; font-weight:700; color:var(--open); }
+.ccp-live.soon { color:var(--soon); } .ccp-live.off { color:var(--sub); }
+.ccp-fold { margin-top:14px; }
+.ccp-fold summary { cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; font-weight:700; min-height:48px; }
+.ccp-fold summary::-webkit-details-marker { display:none; }
+.ccp-fold summary::after { content:"開く"; font-size:12px; font-weight:500; color:var(--sub); }
+.ccp-fold[open] summary::after { content:"閉じる"; }
+.ccp-fold summary span { margin-left:auto; color:var(--closed); }
+.ccp-fold[open] summary { border-radius:14px 14px 0 0; border-bottom:0; }
+.ccp-fold .ccp-list { border-radius:0 0 14px 14px; }
+.ccp-empty { padding:18px; color:var(--sub); background:var(--card); border:1px dashed var(--line); border-radius:14px; margin-top:18px; }
+
+.ccp-agenda { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 16px; }
+.ccp-agenda summary { font-weight:700; font-size:17px; cursor:pointer; min-height:32px; display:flex; align-items:center; }
+.ccp-agenda summary { list-style:none; gap:8px; }
+.ccp-agenda summary::-webkit-details-marker { display:none; }
+.ccp-agenda summary::after { content:"開く"; margin-left:auto; font-size:12px; font-weight:500; color:var(--sub); }
+.ccp-agenda[open] summary::after { content:"閉じる"; }
+.ccp-note { font-size:13px; color:var(--sub); margin:4px 0 10px; }
+.cc-agenda-item { display:grid; grid-template-columns:92px minmax(0,1fr); gap:8px; padding:9px 0; border-top:1px solid var(--line); font-size:14px; }
+.cc-agenda-item span { color:var(--sub); font-size:13px; font-variant-numeric:tabular-nums; }
+.cc-agenda-item.cc-break strong { color:var(--soon); }
+.ccp-src { display:inline-block; margin-top:8px; font-size:13px; color:var(--enjy) !important; font-weight:700; }
+
+.ccp-about { margin:28px 0 36px; font-size:13px; color:var(--sub); }
+.ccp-about summary { cursor:pointer; font-weight:700; color:var(--ink); min-height:32px; }
+.ccp-about ul { padding-left:1.2em; }
+.ccp-footer { background:#ece7e3; padding:24px 0; font-size:14px; }
+.ccp-footer p { color:var(--sub); margin:10px 0; }
+.ccp-footer a { text-decoration:underline; }
+
+@media (max-width:900px) {
+  .ccp-layout { grid-template-columns:minmax(0,1fr); }
+  .ccp-layout aside { order:-1; }
 }
+@media (max-width:420px) {
+  .ccp-wrap { padding-inline:12px; }
+  .ccp-day, .ccp-pick label { width:50px; }
+  .ccp-stat button { font-size:12px; }
+  .ccp-stat button b { font-size:20px; }
+  .ccp-status { grid-template-columns:minmax(0,1fr); }
+  .ccp-clock { text-align:left; }
+}
+@media (prefers-reduced-motion:reduce) { .ccp *, .ccp *::before, .ccp *::after { animation:none !important; transition:none !important; } }
