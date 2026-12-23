@@ -1,37 +1,40 @@
 {
   "date": "2026-12-23",
-  "runId": "2026-12-23-0eb8ce",
+  "runId": "2026-12-23-a5a74b",
   "state": "success",
-  "startedAt": "2026-12-23T09:06:42.207Z",
-  "completedAt": "2026-12-23T09:06:44.379Z",
-  "baseCommit": "3b82bb8a8bc777593d5877d97a9c60a57c5960c0",
-  "eventsSha256": "1fbd02c2d5d340fdf96a0c154defde18f36dfbc2b1588eff09a437f4a1993169",
+  "startedAt": "2026-12-23T09:09:45.968Z",
+  "completedAt": "2026-12-23T09:10:20.271Z",
+  "baseCommit": "6556d4ec61d931b509f6b89c60bf2df54cf967a3",
+  "eventsSha256": "b1694362256f0b086ace58f37fc898156e98de77eaabd656a5021b92bf8ea8d1",
   "publishedEvents": 816,
   "queue": {
-    "pending": 4,
+    "pending": 5,
     "partial": 0
   },
   "expired": [],
   "verify": {
     "mode": "changed-from origin/main",
     "summary": {
-      "A": 1,
+      "A": 0,
       "B": 0,
-      "C": 0
+      "C": 1
     },
     "cReasons": {
       "unreadable": 0,
-      "mismatch": 0,
+      "mismatch": 1,
       "weak": 0
     },
-    "applied": []
+    "applied": [
+      "evt-849 → pending"
+    ]
   },
   "reviewList": [
-    "# 要確認 2026-12-23（確認待ち 4件のうち 4件。1日10件まで）",
+    "# 要確認 2026-12-23（確認待ち 5件のうち 5件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
     "   |evt-839|fp:07d6deb5|2026-12-21 11:00|早慶展|写真部|デザインフェスタギャラリー原宿WEST 2-A, 2-B|食い違い: 終了日 2026-12-26 が出典に書かれていない|https://www.instagram.com/p/DhC4MBekXX2/",
+    "   |evt-849|fp:ec1266f8|2026-12-24|天皇杯|早稲田大学レスリング部|駒沢オリンピック公園総合運動場体育館|食い違い: 終了日 2026-12-27 が出典に書かれていない|https://www.instagram.com/p/DhSJlTbMD_4/",
     "   |evt-828|fp:954675db|2027-02-04 17:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "   |evt-829|fp:a3cb09ea|2027-02-05 17:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "   |evt-830|fp:eb21be57|2027-02-06 13:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",

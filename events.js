@@ -15975,7 +15975,31 @@ const EVENTS = [
     externalUrl: "https://www.wasedarugby.com/schedule",
     lastUpdated: "2026-12-23",
     isPublished: true
+  },
+
+  // ---- 2026-12-23 Instagram（レスリング部 本人。公式サイトに日程なし）から ----
+  {
+    id: "evt-849",
+    title: "天皇杯",
+    date: "2026-12-24",
+    endDate: "2026-12-27",
+    location: "駒沢オリンピック公園総合運動場体育館",
+    campus: "outside",
+    organizer: "早稲田大学レスリング部",
+    category: "sports",
+    scope: "circle",
+    orgId: "T-033",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早稲田大学レスリング部の部員が出場する天皇杯。4日間の大会で、階級ごとに出場日が分かれる。開始時刻は告知に書かれていない。",
+    externalUrl: "https://www.instagram.com/p/DhSJlTbMD_4/",
+    reviewStatus: "pending",
+    reviewReason: "[mismatch] 終了日 2026-12-27 が出典に書かれていない",
+    lastUpdated: "2026-12-23",
+    isPublished: false
   }
+
 ];
 
 
