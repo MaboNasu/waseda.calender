@@ -15998,6 +15998,29 @@ const EVENTS = [
     reviewReason: "[mismatch] 終了日 2026-12-27 が出典に書かれていない",
     lastUpdated: "2026-12-23",
     isPublished: false
+  },
+
+  // ---- 2026-12-23 早稲田ウィークリー（箱根駅伝特集）から ----
+  {
+    id: "evt-850",
+    title: "第103回東京箱根間往復大学駅伝競走",
+    date: "2027-01-02",
+    endDate: "2027-01-03",
+    startTime: "08:00",
+    location: "",
+    campus: "outside",
+    organizer: "早稲田大学競走部",
+    category: "sports",
+    scope: "circle",
+    orgId: "T-016",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早稲田大学競走部が出場する箱根駅伝。出雲駅伝・全日本大学駅伝に続く三冠がかかる。往路は1月2日、復路は1月3日で、どちらも午前8時スタート。",
+    externalUrl: "https://www.waseda.jp/inst/weekly/feature/2026/12/14/150295/",
+    bPublished: "2026-12-23",
+    lastUpdated: "2026-12-23",
+    isPublished: true
   }
 
 ];

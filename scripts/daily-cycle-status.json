@@ -1,12 +1,12 @@
 {
   "date": "2026-12-23",
-  "runId": "2026-12-23-a5a74b",
+  "runId": "2026-12-23-9f538e",
   "state": "success",
-  "startedAt": "2026-12-23T09:09:45.968Z",
-  "completedAt": "2026-12-23T09:10:20.271Z",
-  "baseCommit": "6556d4ec61d931b509f6b89c60bf2df54cf967a3",
-  "eventsSha256": "b1694362256f0b086ace58f37fc898156e98de77eaabd656a5021b92bf8ea8d1",
-  "publishedEvents": 816,
+  "startedAt": "2026-12-23T09:30:47.084Z",
+  "completedAt": "2026-12-23T09:30:53.380Z",
+  "baseCommit": "1d5ac4b44546596ed51f819c9d8ae193bfb9f409",
+  "eventsSha256": "5a870baca3464286b9e9e62b63b3821bfb1c47b749162eb26ac12e36b0105bc4",
+  "publishedEvents": 817,
   "queue": {
     "pending": 5,
     "partial": 0
@@ -16,17 +16,15 @@
     "mode": "changed-from origin/main",
     "summary": {
       "A": 0,
-      "B": 0,
-      "C": 1
+      "B": 1,
+      "C": 0
     },
     "cReasons": {
       "unreadable": 0,
-      "mismatch": 1,
+      "mismatch": 0,
       "weak": 0
     },
-    "applied": [
-      "evt-849 → pending"
-    ]
+    "applied": []
   },
   "reviewList": [
     "# 要確認 2026-12-23（確認待ち 5件のうち 5件。1日10件まで）",
