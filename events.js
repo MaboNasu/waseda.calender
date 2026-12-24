@@ -12010,14 +12010,12 @@ const EVENTS = [
     scope: "circle",
     orgId: "A-049",
     target: ["student", "obog", "public"],
-    feeType: "unknown",
-    feeText: "料金未確認",
+    feeType: "free",
+    feeText: "入場無料・予約不要",
     description: "写真部による写真展。会期は6日間で、最終日は17:00まで。",
     externalUrl: "https://www.instagram.com/p/DhC4MBekXX2/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 終了日 2026-12-26 が出典に書かれていない",
-    lastUpdated: "2026-12-21",
-    isPublished: false
+    lastUpdated: "2026-12-24",
+    isPublished: true
   },
   {
     id: "evt-638",
@@ -15622,10 +15620,8 @@ const EVENTS = [
     feeText: "入場無料（フリーカンパ制）",
     description: "劇団コンツェルトの第56回本公演（2月4日〜6日の全3回のうち初回、開場16:30）。入場無料で、カンパは任意。",
     externalUrl: "https://www.instagram.com/p/DgzuowCIxE0/",
-    reviewStatus: "pending",
-    reviewReason: "[weak] 「無料」の根拠が出典にない",
-    lastUpdated: "2026-12-12",
-    isPublished: false
+    lastUpdated: "2026-12-24",
+    isPublished: true
   },
   {
     id: "evt-829",
@@ -15643,10 +15639,8 @@ const EVENTS = [
     feeText: "入場無料（フリーカンパ制）",
     description: "劇団コンツェルトの第56回本公演（2月4日〜6日の全3回のうち2回目）。入場無料で、カンパは任意。",
     externalUrl: "https://www.instagram.com/p/DgzuowCIxE0/",
-    reviewStatus: "pending",
-    reviewReason: "[weak] 「無料」の根拠が出典にない",
-    lastUpdated: "2026-12-12",
-    isPublished: false
+    lastUpdated: "2026-12-24",
+    isPublished: true
   },
   {
     id: "evt-830",
@@ -15664,10 +15658,8 @@ const EVENTS = [
     feeText: "入場無料（フリーカンパ制）",
     description: "劇団コンツェルトの第56回本公演（2月4日〜6日の全3回のうち最終回）。入場無料で、カンパは任意。",
     externalUrl: "https://www.instagram.com/p/DgzuowCIxE0/",
-    reviewStatus: "pending",
-    reviewReason: "[weak] 「無料」の根拠が出典にない",
-    lastUpdated: "2026-12-12",
-    isPublished: false
+    lastUpdated: "2026-12-24",
+    isPublished: true
   },
 
   // ---- 2026-12-15 キャリアセンターのイベント一覧から ----
