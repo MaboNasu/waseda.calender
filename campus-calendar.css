@@ -124,3 +124,31 @@
   .ccp-clock { text-align:left; }
 }
 @media (prefers-reduced-motion:reduce) { .ccp *, .ccp *::before, .ccp *::after { animation:none !important; transition:none !important; } }
+
+/* トップページ：学事日程を選んだときの「この日の学内施設」欄（campus-home.js）。2026-12-23 追加 */
+.cch { margin-top:14px; padding:16px; background:white; border:1px solid var(--border); border-radius:var(--radius-md); }
+.cch-head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 16px; }
+.cch-head h3 { margin:0; font-size:1.05rem; color:var(--text-primary); }
+.cch-count { margin:0; font-size:.85rem; color:var(--text-secondary); }
+.cch-count b { font-size:1.15rem; margin:0 4px 0 10px; font-variant-numeric:tabular-nums; }
+.cch-count b.o { color:#156b3e; margin-left:0; } .cch-count b.c { color:#9b2226; }
+.cch-terms { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.cch-term { display:inline-flex; gap:6px; align-items:center; font-size:.8rem; font-weight:700; padding:3px 10px; border-radius:99px; background:#fbf1dc; color:#8a5a00; }
+.cch-term span { font-weight:500; }
+.cch-list { list-style:none; margin:10px 0 0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 20px; }
+.cch-list li { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:8px 0; border-top:1px solid var(--border); min-width:0; }
+.cch-nm { font-weight:700; font-size:.9rem; min-width:0; overflow-wrap:anywhere; }
+.cch-nm small { display:block; font-weight:400; font-size:.75rem; color:var(--text-secondary); }
+.cch-t { text-align:right; font-weight:700; font-size:.9rem; color:#156b3e; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.cch-t small { display:block; font-size:.72rem; font-weight:500; color:var(--text-secondary); }
+.cch-more, .cch-empty { margin:8px 0 0; font-size:.85rem; color:var(--text-secondary); }
+.cch-hint { margin:12px 0 0; font-size:.8rem; color:var(--text-secondary); }
+.cch-all { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:10px; min-height:44px; padding:10px 14px; border-radius:var(--radius-md); background:var(--enjy); color:white; font-weight:700; text-decoration:none; }
+.cch-all:focus-visible { outline:2px solid var(--enjy); outline-offset:2px; }
+.cch-libmark { display:inline-block; margin:2px 0 0 4px; padding:0 6px; border-radius:4px; background:#fbeaea; color:#9b2226; font-size:.68rem; font-weight:700; line-height:1.6; white-space:nowrap; }
+.cal-list-day-header .cch-libmark { margin-left:auto; }
+.calendar-day.cch-selected, .cal-list-day.cch-selected { box-shadow:inset 0 0 0 2px var(--enjy); }
+@media (max-width:720px) { .cch-list { grid-template-columns:minmax(0,1fr); } }
+.cch-nav { display:flex; gap:8px; margin-top:12px; }
+.cch-step { flex:1; min-height:44px; border:1px solid var(--border); background:white; border-radius:var(--radius-md); font-weight:700; color:var(--text-primary); cursor:pointer; }
+.cch-step:focus-visible { outline:2px solid var(--enjy); outline-offset:2px; }

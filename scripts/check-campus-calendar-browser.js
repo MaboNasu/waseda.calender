@@ -66,18 +66,40 @@ const origin = 'http://127.0.0.1:8765';
       assert.equal(await page.locator('#cc-strip [aria-pressed="true"]').count(),1);
       assert(await page.locator('#cc-date').inputValue());
       assert.deepEqual(errors,[]);
-      await page.goto(origin+'/');
-      const link=page.locator('#campus-calendar-entry');
-      assert(await link.isVisible());
-      assert(await link.evaluate(e=>e.getBoundingClientRect().right<=innerWidth+1));
-      await link.click();
-      assert(page.url().includes('/campus-calendar.html'));
-      console.log(width+'px: date strip, filters, status tabs, search, winter hours, bounds and homepage link OK');
+      // トップ：学事日程を選ぶと、選んだ日の学内施設の欄が出る（2026-12-23）
+      await page.goto(origin+'/?date=2026-12-24');
+      assert.equal(await page.locator('#cc-home-panel:not([hidden])').count(),0);
+      await page.locator('.scope-btn[data-scope="schedule"]').click();
+      const panel=page.locator('#cc-home-panel');
+      await panel.waitFor({state:'visible'});
+      assert((await panel.locator('h3').innerText()).includes('の学内施設'));
+      assert(await panel.locator('a.cch-all').getAttribute('href'));
+      assert(await panel.evaluate(e=>e.getBoundingClientRect().right<=innerWidth+1));
+      const before=await panel.locator('h3').innerText();
+      const day=width>768 ? page.locator('#calendar-grid .calendar-day[data-date] .day-num').first() : page.locator('#calendar-list .cal-list-day-header').first();
+      await day.click();
+      const picked=await (width>768 ? page.locator('#calendar-grid .calendar-day[data-date]').first() : page.locator('#calendar-list .cal-list-day[data-date]').first()).getAttribute('data-date');
+      assert((await page.locator('.cch-selected').count())>=1);
+      assert((await panel.locator('h3').innerText())!==before || picked===(await panel.locator('a.cch-all').getAttribute('href')).split('date=')[1]);
+      assert.equal(await page.locator('#event-modal.active, #event-modal.open, #event-modal[open]').count(),0);
+      const h1=await panel.locator('h3').innerText();
+      await panel.locator('.cch-step[data-step="1"]').click();
+      assert.notEqual(await panel.locator('h3').innerText(),h1);
+      await page.locator('.scope-btn[data-scope=""]').click();
+      assert.equal(await page.locator('#cc-home-panel:not([hidden])').count(),0);
+      assert.equal(await page.locator('.cch-libmark').count(),0);
+      assert.deepEqual(errors,[]);
+      if(width>768) {
+        const link=page.locator('.header-nav a[href="campus-calendar.html"]');
+        assert(await link.isVisible());
+        await link.click();
+        assert(page.url().includes('/campus-calendar.html'));
+      }
+      console.log(width+'px: date strip, filters, status tabs, search, winter hours, bounds and homepage panel OK');
       if(width<=390) {
         await page.goto(origin+'/?m=v2');
         // v2 uses the existing hamburger navigation; verify its link is present.
         assert.equal(await page.locator('#mobile-nav a[href="campus-calendar.html"]').count(),1);
-        assert(await page.locator('#campus-calendar-entry').isVisible());
       }
       await page.close();
     }

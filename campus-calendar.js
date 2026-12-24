@@ -87,7 +87,9 @@
     .map(f=>({facility:f,status:statusOn(f,date)})).filter(x=>x.status.status!=='unknown');
   const api = {parseDate,shift,todayJST,academicOn,libraryOn,serviceOn,upcoming,knownOn};
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
+  root.WC_CAMPUS_CALENDAR = api; // トップページの学事日程の欄（campus-home.js）と共用
   const doc = root.document;
+  if (!doc || !doc.getElementById('cc-strip')) return; // 学内カレンダーのページ以外では画面を作らない
   const $ = id => doc.getElementById(id);
   const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const WD = ['日','月','火','水','木','金','土'];
