@@ -148,7 +148,7 @@ assertIncludes(orgPage, 'getOrganizations().length', '団体総数の動的表�
 }
 
 // Ensure the homepage uses the same cache-busting versions as generated pages.
-for (const [asset, version] of [['events.js', '8'], ['script.js', '43'], ['auth-ui.js', '9']]) {
+for (const [asset, version] of [['events.js', '8'], ['script.js', '44'], ['auth-ui.js', '9']]) {
   assertIncludes(homeIndex, asset + '?v=' + version, 'ホームの' + asset + 'キャッシュ版');
 }
 // キャッシュ/静的生成の版ズレ防止。
