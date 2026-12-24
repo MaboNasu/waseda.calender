@@ -1,37 +1,42 @@
 {
-  "date": "2026-12-24",
-  "runId": "2026-12-24-a656ac",
+  "date": "2026-12-25",
+  "runId": "2026-12-25-863dc3",
   "state": "success",
-  "startedAt": "2026-12-24T00:55:40.256Z",
-  "completedAt": "2026-12-24T00:55:58.138Z",
-  "baseCommit": "a7c940e9f8ce14809219d9a66fb6df4b0ac59363",
-  "eventsSha256": "c138623a9d5ac6da0aa4ee281a6681ef3548525b21092441c63ce31380f3d5f0",
-  "publishedEvents": 823,
+  "startedAt": "2026-12-24T23:40:50.159Z",
+  "completedAt": "2026-12-24T23:45:00.819Z",
+  "baseCommit": "b3bccf6abdea4e7437136c67442832fab69f44cc",
+  "eventsSha256": "08829cf66fba8f1aa8e19254196ec21b308b380291e657c88d70e24740b4802f",
+  "publishedEvents": 824,
   "queue": {
-    "pending": 0,
+    "pending": 2,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from origin/main",
+    "mode": "changed-from b3bccf6abdea4e7437136c67442832fab69f44cc",
     "summary": {
       "A": 1,
       "B": 0,
-      "C": 0
+      "C": 2
     },
     "cReasons": {
       "unreadable": 0,
-      "mismatch": 0,
+      "mismatch": 2,
       "weak": 0
     },
-    "applied": []
+    "applied": [
+      "evt-852 → pending",
+      "evt-854 → pending"
+    ]
   },
   "reviewList": [
-    "# 要確認 2026-12-24（確認待ち 0件のうち 0件。1日10件まで）",
+    "# 要確認 2026-12-25（確認待ち 2件のうち 2件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
+    "   |evt-852|fp:e2bbb975|2026-12-27|第6回早稲田大学競技会(2026漢祭り)|早稲田大学競走部|早稲田大学織田幹雄記念陸上競技場|食い違い: 主催の「早稲田大学競走部」が出典に書かれていない|https://waseda-ac.jp/competition/detail/1082",
+    "   |evt-854|fp:1c47af85|2027-02-01|福島スタディツアー「復旧から復興へ ～福島のこれまで・いま・これから～」|早稲田大学平山郁夫記念ボランティアセンター（WAVOC）|福島県浜通り地区（双葉町・浪江町・相馬市など）|食い違い: 料金の「15,000」が出典に書かれていない|https://www.waseda.jp/inst/wavoc/news/2026/12/24/25980/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": null
+  "note": "今日の追加3件（A1・C2）"
 }

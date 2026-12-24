@@ -16032,6 +16032,71 @@ const EVENTS = [
     externalUrl: "https://enpaku.w.waseda.jp/ex/22117/",
     lastUpdated: "2026-12-24",
     isPublished: true
+  },
+
+  // ---- 2026-12-25 競走部（大会日程・Web収集）から ----
+  {
+    id: "evt-852",
+    title: "第6回早稲田大学競技会(2026漢祭り)",
+    date: "2026-12-27",
+    location: "早稲田大学織田幹雄記念陸上競技場",
+    campus: "tokorozawa",
+    organizer: "早稲田大学競走部",
+    category: "sports",
+    scope: "circle",
+    orgId: "T-016",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早稲田大学競走部の大会日程に掲載された競技会。会場は織田幹雄記念陸上競技場。",
+    externalUrl: "https://waseda-ac.jp/competition/detail/1082",
+    reviewStatus: "pending",
+    reviewReason: "[mismatch] 主催の「早稲田大学競走部」が出典に書かれていない",
+    lastUpdated: "2026-12-25",
+    isPublished: false
+  },
+
+  // ---- 2026-12-25 アントレプレナーシップセンター（ニュース）から ----
+  {
+    id: "evt-853",
+    title: "第2回 WASEDA DEMO-DAY",
+    date: "2027-03-12",
+    startTime: "10:30",
+    endTime: "18:00",
+    location: "早稲田大学 27号館 小野記念講堂",
+    campus: "waseda",
+    organizer: "早稲田大学アントレプレナーシップセンター",
+    category: "lecture",
+    scope: "circle",
+    target: ["student"],
+    feeType: "free",
+    feeText: "無料",
+    description: "早稲田PoCファンドプログラム採択研究者のピッチ（午前）と、選抜された学生チームのピッチ（午後）を行う発表会。卒業生起業家による基調講演もある。対面のみ・事前申込制（定員100名・先着順）。",
+    externalUrl: "https://www.waseda.jp/inst/entrepreneur/news/2026/12/23/9752/",
+    lastUpdated: "2026-12-25",
+    isPublished: true
+  },
+
+  // ---- 2026-12-25 WAVOC（参加者募集）から ----
+  {
+    id: "evt-854",
+    title: "福島スタディツアー「復旧から復興へ ～福島のこれまで・いま・これから～」",
+    date: "2027-02-01",
+    endDate: "2027-02-04",
+    location: "福島県浜通り地区（双葉町・浪江町・相馬市など）",
+    campus: "outside",
+    organizer: "早稲田大学平山郁夫記念ボランティアセンター（WAVOC）",
+    category: "community",
+    scope: "circle",
+    target: ["student"],
+    feeType: "paid",
+    feeText: "概算：15,000円",
+    description: "早稲田大学の学生対象。震災・原発事故からの復興を、福島県浜通り地区での見学や農業・水産業の体験、地域の方との交流を通じて学ぶ3泊4日の研修。募集10人（応募多数は抽選）、締切は2027年1月15日9:00。費用は食費など参加者負担分の概算で、交通費・宿泊費は支援あり。",
+    externalUrl: "https://www.waseda.jp/inst/wavoc/news/2026/12/24/25980/",
+    reviewStatus: "pending",
+    reviewReason: "[mismatch] 料金の「15,000」が出典に書かれていない",
+    lastUpdated: "2026-12-25",
+    isPublished: false
   }
 
 ];
