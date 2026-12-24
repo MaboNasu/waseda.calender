@@ -1072,7 +1072,7 @@ function renderCalendarGrid(allFiltered) {
       const cellClickableClass = hasAnyEvents ? ' calendar-day-clickable' : '';
       const cellClick = hasAnyEvents ? ` onclick="handleCalendarDayCellClick(event, '${cell.dateStr}')"` : '';
 
-      return `<div class="${classes}${cellClickableClass}"${holidayTitle}${cellClick}>${holidayMark}<span class="${dayNumClass}"${dayNumClick}>${cell.dayNum}</span><div class="day-events"${dayEventsStyle}>${chips}${moreBtn}</div></div>`;
+      return `<div class="${classes}${cellClickableClass}" data-date="${cell.dateStr}"${holidayTitle}${cellClick}>${holidayMark}<span class="${dayNumClass}"${dayNumClick}>${cell.dayNum}</span><div class="day-events"${dayEventsStyle}>${chips}${moreBtn}</div></div>`;
     }).join('');
 
     // 複数日イベントのバーHTML（週の7列に対する絶対配置オーバーレイ。表示上限内のレーンのみ）
@@ -1167,7 +1167,7 @@ function renderCalendarList(allFiltered) {
       : '';
 
     html += `
-      <div class="cal-list-day ${isToday ? 'today' : ''} has-events">
+      <div class="cal-list-day ${isToday ? 'today' : ''} has-events" data-date="${dateStr}">
         <div class="cal-list-day-header">
           <div class="cal-list-date-circle">
             <span class="cal-date-num">${d}</span>
