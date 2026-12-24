@@ -55,6 +55,7 @@ const RESULTS = {
   },
   // ---- 2026-11-16 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-709": {
+    opponent: "明治大学B",
     kind: "match",
     team: "B",
     outcome: "draw",
@@ -63,6 +64,7 @@ const RESULTS = {
     confirmedAt: "2026-11-16"
   },
   "evt-710": {
+    opponent: "明治大学C",
     kind: "match",
     team: "C",
     outcome: "loss",
@@ -156,6 +158,7 @@ const RESULTS = {
     confirmedAt: "2026-11-16"
   },
   "evt-095": {
+    opponent: "帝京大学",
     kind: "match",
     outcome: "loss",
     score: "13-15",
@@ -172,6 +175,7 @@ const RESULTS = {
     confirmedAt: "2026-11-16"
   },
   "evt-094": {
+    opponent: "筑波大学",
     kind: "match",
     outcome: "win",
     score: "29-5",
@@ -357,6 +361,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-093": {
+    opponent: "青山学院大学",
     kind: "match",
     outcome: "win",
     score: "78-0",
@@ -408,6 +413,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-384": {
+    opponent: "白鷗大学",
     kind: "match",
     team: "DE",
     outcome: "win",
@@ -514,6 +520,7 @@ const RESULTS = {
   },
   // ---- 2026-11-18 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-092": {
+    opponent: "立教大学",
     kind: "match",
     outcome: "win",
     score: "67-3",
@@ -564,6 +571,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-311": {
+    opponent: "大東文化大学C",
     kind: "match",
     team: "DE",
     outcome: "win",
@@ -670,6 +678,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-091": {
+    opponent: "日本体育大学",
     kind: "match",
     outcome: "win",
     score: "69-0",
@@ -799,6 +808,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-217": {
+    opponent: "京都産業大学A",
     kind: "match",
     team: "A",
     outcome: "win",
@@ -807,6 +817,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-218": {
+    opponent: "京都産業大学B",
     kind: "match",
     team: "B",
     outcome: "win",
@@ -823,6 +834,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-216": {
+    opponent: "龍谷大学",
     kind: "match",
     team: "CD",
     outcome: "win",
@@ -847,6 +859,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-214": {
+    opponent: "天理大学A",
     kind: "match",
     team: "A",
     outcome: "win",
@@ -855,6 +868,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-215": {
+    opponent: "天理大学B",
     kind: "match",
     team: "B",
     outcome: "loss",
@@ -871,6 +885,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-212": {
+    opponent: "天理大学C",
     kind: "match",
     team: "C",
     outcome: "win",
@@ -879,6 +894,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-213": {
+    opponent: "同志社大学",
     kind: "match",
     team: "DE",
     outcome: "win",
@@ -901,6 +917,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-211": {
+    opponent: "立命館大学",
     kind: "match",
     team: "CD",
     outcome: "win",
@@ -909,6 +926,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-210": {
+    opponent: "新潟食料農業大学",
     kind: "match",
     team: "DE",
     outcome: "win",
@@ -1094,6 +1112,7 @@ const RESULTS = {
     confirmedAt: "2026-11-27"
   },
   "evt-251": {
+    opponent: "慶應義塾大学",
     kind: "match",
     matches: [
       { team: "男子", outcome: "win", score: "11-4" },
@@ -1211,6 +1230,7 @@ const RESULTS = {
   },
   // ---- 2026-12-12 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-494": {
+    opponent: "明治大学C",
     kind: "match",
     team: "早大C",
     outcome: "loss",
@@ -1306,7 +1326,7 @@ function wcGetResult(eventId) {
 
 /** イベント名の「vs〜」から対戦相手を取り出す（データに opponent がないとき用） */
 function wcOpponentFromTitle(title) {
-  const m = /(?:vs\.?|VS\.?|ｖｓ|対)\s*([^（(【\[]+?)\s*(?:[（(【\[].*)?$/.exec(String(title || ''));
+  const m = /(?:vs\.?|VS\.?|ｖｓ|(?:^|\s)対(?!抗))\s*([^（(【\[]+?)\s*(?:[（(【\[].*)?$/.exec(String(title || ''));  // 「対抗戦」「対抗〜定期戦」の「対」では切らない
   return m ? m[1].trim() : '';
 }
 
