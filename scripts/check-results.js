@@ -132,6 +132,8 @@ async function testDisplay() {
   t('対戦相手はイベント名の「vs〜」から取り出す', () => {
     assert.strictEqual(m.wcOpponentFromTitle('関東大学サッカーリーグ1部 第12節 vs東海大学'), '東海大学');
     assert.strictEqual(m.wcOpponentFromTitle('早慶戦(ア式蹴球部 女子)'), '');
+    assert.strictEqual(m.wcOpponentFromTitle('ラグビー蹴球部 関東大学対抗戦 vs帝京大'), '帝京大');
+    assert.strictEqual(m.wcOpponentFromTitle('第75回早稲田大学対抗慶應義塾大学定期戦(バドミントン部)'), '');
   });
 
   const D = require('./apply-result-drafts');
