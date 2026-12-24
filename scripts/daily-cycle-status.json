@@ -1,19 +1,19 @@
 {
   "date": "2026-12-24",
-  "runId": "2026-12-24-d9b971",
+  "runId": "2026-12-24-a656ac",
   "state": "success",
-  "startedAt": "2026-12-23T23:40:46.271Z",
-  "completedAt": "2026-12-23T23:44:55.181Z",
-  "baseCommit": "ffe4f45d9e622a1bb9c1ca3e6dfbb181aacf2f21",
-  "eventsSha256": "8882807f824df7949717e3267b9c885b87d7771d914761a26b97d655696b1a39",
-  "publishedEvents": 819,
+  "startedAt": "2026-12-24T00:55:40.256Z",
+  "completedAt": "2026-12-24T00:55:58.138Z",
+  "baseCommit": "a7c940e9f8ce14809219d9a66fb6df4b0ac59363",
+  "eventsSha256": "c138623a9d5ac6da0aa4ee281a6681ef3548525b21092441c63ce31380f3d5f0",
+  "publishedEvents": 823,
   "queue": {
-    "pending": 4,
+    "pending": 0,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from ffe4f45d",
+    "mode": "changed-from origin/main",
     "summary": {
       "A": 1,
       "B": 0,
@@ -27,15 +27,11 @@
     "applied": []
   },
   "reviewList": [
-    "# 要確認 2026-12-24（確認待ち 4件のうち 4件。1日10件まで）",
+    "# 要確認 2026-12-24（確認待ち 0件のうち 0件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
-    "   |evt-839|fp:07d6deb5|2026-12-21 11:00|早慶展|写真部|デザインフェスタギャラリー原宿WEST 2-A, 2-B|食い違い: 終了日 2026-12-26 が出典に書かれていない|https://www.instagram.com/p/DhC4MBekXX2/",
-    "   |evt-828|fp:954675db|2027-02-04 17:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
-    "   |evt-829|fp:a3cb09ea|2027-02-05 17:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
-    "   |evt-830|fp:eb21be57|2027-02-06 13:00|第56回本公演 『死せる魂』|（劇団）コンツェルト|早稲田大学戸山キャンパス　学生会館地下2階203|決めきれない: 「無料」の根拠が出典にない|https://www.instagram.com/p/DgzuowCIxE0/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "今日の追加1件"
+  "note": null
 }
