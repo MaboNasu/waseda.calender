@@ -89,6 +89,7 @@ const RESULTS = {
     confirmedAt: "2026-11-16"
   },
   "evt-478": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "win",
     score: "1818-1731",
@@ -162,6 +163,7 @@ const RESULTS = {
     confirmedAt: "2026-11-16"
   },
   "evt-284": {
+    opponent: "慶應義塾大学",
     kind: "match",
     team: "女子",
     outcome: "draw",
@@ -208,6 +210,7 @@ const RESULTS = {
     confirmedAt: "2026-11-16"
   },
   "evt-225": {
+    opponent: "慶應義塾大学",
     kind: "match",
     matches: [
       { label: "1回戦", outcome: "win", score: "6-1" },
@@ -240,6 +243,7 @@ const RESULTS = {
   },
   // ---- 2026-11-17 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-479": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "loss",
     score: "3-4",
@@ -280,6 +284,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-481": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "win",
     score: "63-55",
@@ -492,6 +497,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-261": {
+    opponent: "慶應義塾大学",
     kind: "match",
     team: "女子",
     outcome: "win",
@@ -950,6 +956,7 @@ const RESULTS = {
     confirmedAt: "2026-11-18"
   },
   "evt-045": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "loss",
     score: "1-3",
@@ -1068,6 +1075,7 @@ const RESULTS = {
   },
   // ---- 2026-11-19 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-480": {
+    opponent: "慶應義塾大学",
     kind: "match",
     matches: [
       { team: "男子", outcome: "win", score: "1-0" },
@@ -1078,6 +1086,7 @@ const RESULTS = {
   },
   // ---- 2026-11-27 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-096": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "win",
     score: "44-8",
@@ -1094,6 +1103,7 @@ const RESULTS = {
     confirmedAt: "2026-11-27"
   },
   "evt-502": {
+    opponent: "慶應義塾大学",
     kind: "match",
     matches: [
       { team: "男子", outcome: "loss", score: "3480-3722" },
@@ -1104,6 +1114,7 @@ const RESULTS = {
   },
   // ---- 2026-12-02 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-483": {
+    opponent: "慶應義塾大学",
     kind: "match",
     matches: [
       { team: "男子", outcome: "win", score: "31-29" },
@@ -1114,6 +1125,7 @@ const RESULTS = {
   },
   // ---- 2026-12-06 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-049": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "loss",
     score: "2-3",
@@ -1121,6 +1133,7 @@ const RESULTS = {
     confirmedAt: "2026-12-06"
   },
   "evt-718": {
+    opponent: "慶應義塾大学",
     kind: "match",
     matches: [
       { team: "男子", outcome: "win", score: "6-3" },
@@ -1159,6 +1172,7 @@ const RESULTS = {
     confirmedAt: "2026-12-09"
   },
   "evt-352": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "win",
     score: "9-3",
@@ -1167,6 +1181,7 @@ const RESULTS = {
   },
   // ---- 2026-12-11 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-097": {
+    opponent: "明治大学",
     kind: "match",
     outcome: "loss",
     score: "18-31",
@@ -1175,6 +1190,7 @@ const RESULTS = {
     confirmedAt: "2026-12-11"
   },
   "evt-048": {
+    opponent: "慶應義塾大学",
     kind: "match",
     team: "剣道部（男子）",
     outcome: "loss",
@@ -1184,6 +1200,7 @@ const RESULTS = {
     confirmedAt: "2026-12-11"
   },
   "evt-047": {
+    opponent: "慶應義塾大学",
     kind: "match",
     team: "剣道部（女子）",
     outcome: "win",
@@ -1213,6 +1230,7 @@ const RESULTS = {
   },
   // ---- 2026-12-17 出典照合で追加（scripts/apply-result-drafts.js）----
   "evt-485": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "win",
     score: "4-3",
@@ -1220,6 +1238,7 @@ const RESULTS = {
     confirmedAt: "2026-12-17"
   },
   "evt-503": {
+    opponent: "慶應義塾大学",
     kind: "match",
     outcome: "win",
     score: "11-9",
