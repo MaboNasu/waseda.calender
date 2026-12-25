@@ -14993,6 +14993,25 @@ const EVENTS = [
     isPublished: true
   },
   {
+    id: "evt-856",
+    title: "米式蹴球倶楽部 レブルス 3位決定戦 vs慶應ダックス",
+    date: "2026-12-27",
+    startTime: "10:00",
+    location: "駒沢第二陸上競技場",
+    campus: "outside",
+    organizer: "米式蹴球倶楽部 レブルス",
+    category: "sports",
+    scope: "circle",
+    orgId: "A-131",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "米式蹴球倶楽部 レブルスの3位決定戦。対戦相手は慶應ダックス。",
+    externalUrl: "https://www.instagram.com/p/DhVvnU0O9U9/",
+    lastUpdated: "2026-12-25",
+    isPublished: true
+  },
+  {
     id: "evt-795",
     title: "12月展「生々流転」",
     date: "2026-12-21",
@@ -15127,6 +15146,25 @@ const EVENTS = [
     description: "ラクロスの全日本大学選手権の決勝。慶應義塾大学 対 早稲田大学。チケットはPeatixで販売（前売券は試合前日まで）。",
     externalUrl: "https://www.instagram.com/p/DgxFtcYht5B/",
     lastUpdated: "2026-12-11",
+    isPublished: true
+  },
+  {
+    id: "evt-855",
+    title: "早稲田大学ラクロス部(男子) 新人戦 WINTER STAGE 準決勝 vs上智大学",
+    date: "2026-12-26",
+    startTime: "10:20",
+    location: "大井ホッケー競技場",
+    campus: "outside",
+    organizer: "早稲田大学ラクロス部(男子)",
+    category: "sports",
+    scope: "circle",
+    orgId: "T-010",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "ラクロス部(男子)の新人戦 WINTER STAGE 準決勝。対戦相手は上智大学。",
+    externalUrl: "https://www.instagram.com/p/DhWWH69v80r/",
+    lastUpdated: "2026-12-25",
     isPublished: true
   },
   {

@@ -1,33 +1,30 @@
 {
   "date": "2026-12-25",
-  "runId": "2026-12-25-863dc3",
+  "runId": "2026-12-25-4baa06",
   "state": "success",
-  "startedAt": "2026-12-24T23:40:50.159Z",
-  "completedAt": "2026-12-24T23:45:00.819Z",
-  "baseCommit": "b3bccf6abdea4e7437136c67442832fab69f44cc",
-  "eventsSha256": "08829cf66fba8f1aa8e19254196ec21b308b380291e657c88d70e24740b4802f",
-  "publishedEvents": 824,
+  "startedAt": "2026-12-25T08:41:00.142Z",
+  "completedAt": "2026-12-25T08:41:42.137Z",
+  "baseCommit": "0b54f666394a6199eee8ccb97ab85b6d3dc936a4",
+  "eventsSha256": "dd827fa0e8c5ed95a55debacc255d067eb5937b9c0d0bd82e1b5a92f8a95354d",
+  "publishedEvents": 826,
   "queue": {
     "pending": 2,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from b3bccf6abdea4e7437136c67442832fab69f44cc",
+    "mode": "changed-from 0b54f666394a6199eee8ccb97ab85b6d3dc936a4",
     "summary": {
-      "A": 1,
+      "A": 2,
       "B": 0,
-      "C": 2
+      "C": 0
     },
     "cReasons": {
       "unreadable": 0,
-      "mismatch": 2,
+      "mismatch": 0,
       "weak": 0
     },
-    "applied": [
-      "evt-852 → pending",
-      "evt-854 → pending"
-    ]
+    "applied": []
   },
   "reviewList": [
     "# 要確認 2026-12-25（確認待ち 2件のうち 2件。1日10件まで）",
@@ -38,5 +35,5 @@
     "   |evt-854|fp:1c47af85|2027-02-01|福島スタディツアー「復旧から復興へ ～福島のこれまで・いま・これから～」|早稲田大学平山郁夫記念ボランティアセンター（WAVOC）|福島県浜通り地区（双葉町・浪江町・相馬市など）|食い違い: 料金の「15,000」が出典に書かれていない|https://www.waseda.jp/inst/wavoc/news/2026/12/24/25980/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "今日の追加3件（A1・C2）"
+  "note": "夕方のInstagram取り込み：追加2件（A2）"
 }
