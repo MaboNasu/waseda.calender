@@ -1118,7 +1118,7 @@
     },
     "evt-525": {
       "status": "not_found",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-26",
       "note": "見つからず"
     },
     "evt-801": {
@@ -1129,6 +1129,11 @@
     "evt-835": {
       "status": "published",
       "checkedAt": "2026-12-23",
+      "note": ""
+    },
+    "evt-774": {
+      "status": "published",
+      "checkedAt": "2026-12-26",
       "note": ""
     }
   }
