@@ -2133,6 +2133,25 @@
       "status": "dry-run",
       "postId": null,
       "errorType": null
+    },
+    {
+      "postedAt": "2026-12-26T02:29:29.387Z",
+      "postType": "theme",
+      "targetDate": "2026-12-26",
+      "eventIds": [
+        "evt-146",
+        "evt-241",
+        "evt-440",
+        "evt-849",
+        "evt-855",
+        "evt-848",
+        "evt-822"
+      ],
+      "campaign": "theme_event",
+      "claudeUsed": false,
+      "status": "dry-run",
+      "postId": null,
+      "errorType": null
     }
   ]
 }
