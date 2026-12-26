@@ -1298,6 +1298,16 @@ const RESULTS = {
     score: "2-0",
     sources: [{ url: "https://www.waseda-afc.jp/game-women", label: "早稲田大学ア式蹴球部" }],
     confirmedAt: "2026-12-26"
+  },
+  // ---- 2026-12-27 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-801": {
+    kind: "match",
+    team: "男子",
+    outcome: "loss",
+    score: "3-9",
+    detail: "第17回ラクロス全日本大学選手権大会 決勝 対慶大",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/news/2026/12/25/64488/", label: "早稲田大学 競技スポーツセンター" }],
+    confirmedAt: "2026-12-27"
   }
 };
 

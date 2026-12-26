@@ -1088,17 +1088,17 @@
     },
     "evt-051": {
       "status": "not_found",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-27",
       "note": "見つからず"
     },
     "evt-794": {
       "status": "not_found",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-27",
       "note": "見つからず"
     },
     "evt-827": {
       "status": "not_found",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-27",
       "note": "見つからず"
     },
     "evt-485": {
@@ -1122,9 +1122,9 @@
       "note": "見つからず"
     },
     "evt-801": {
-      "status": "not_found",
-      "checkedAt": "2026-12-23",
-      "note": "見つからず"
+      "status": "published",
+      "checkedAt": "2026-12-27",
+      "note": ""
     },
     "evt-835": {
       "status": "published",
@@ -1135,6 +1135,16 @@
       "status": "published",
       "checkedAt": "2026-12-26",
       "note": ""
+    },
+    "evt-848": {
+      "status": "conflict",
+      "checkedAt": "2026-12-27",
+      "note": "食い違い｜会場｜明治大学八幡山グラウンド｜上井草グラウンド｜https://www.wasedarugby.com/calendar/result/"
+    },
+    "evt-855": {
+      "status": "not_found",
+      "checkedAt": "2026-12-27",
+      "note": "見つからず"
     }
   }
 }
