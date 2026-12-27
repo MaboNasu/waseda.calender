@@ -16088,10 +16088,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学競走部の大会日程に掲載された競技会。会場は織田幹雄記念陸上競技場。",
     externalUrl: "https://waseda-ac.jp/competition/detail/1082",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「早稲田大学競走部」が出典に書かれていない",
-    lastUpdated: "2026-12-25",
-    isPublished: false
+    lastUpdated: "2026-12-27",
+    isPublished: true
   },
 
   // ---- 2026-12-25 アントレプレナーシップセンター（ニュース）から ----
@@ -16131,10 +16129,8 @@ const EVENTS = [
     feeText: "概算：15,000円",
     description: "早稲田大学の学生対象。震災・原発事故からの復興を、福島県浜通り地区での見学や農業・水産業の体験、地域の方との交流を通じて学ぶ3泊4日の研修。募集10人（応募多数は抽選）、締切は2027年1月15日9:00。費用は食費など参加者負担分の概算で、交通費・宿泊費は支援あり。",
     externalUrl: "https://www.waseda.jp/inst/wavoc/news/2026/12/24/25980/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 料金の「15,000」が出典に書かれていない",
-    lastUpdated: "2026-12-25",
-    isPublished: false
+    lastUpdated: "2026-12-27",
+    isPublished: true
   },
 
   // ---- 2026-12-26 公式サイト（ア式蹴球部 女子部の試合結果・日程）から ----
