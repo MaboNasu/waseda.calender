@@ -16308,10 +16308,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学の受験を控えた人向けに、学生団体ザ・ワセダ・ガーディアンが開く相談会（1/23・1/24の2日間）。",
     externalUrl: "https://www.instagram.com/p/DhaB0qvgLSr/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 日付 2027-01-24 が出典に書かれていない",
     lastUpdated: "2026-12-27",
-    isPublished: false
+    isPublished: true
   },
   {
     id: "evt-866",

@@ -1,7 +1,37 @@
 {
   "date": "2026-12-27",
   "runId": "2026-12-27-8b12c1",
-  "state": "running",
+  "state": "success",
   "startedAt": "2026-12-27T06:40:46.006Z",
-  "baseCommit": "88d23d5a228e9f954131bfef687f597ad2bd82fb"
+  "completedAt": "2026-12-27T06:42:09.241Z",
+  "baseCommit": "88d23d5a228e9f954131bfef687f597ad2bd82fb",
+  "eventsSha256": "97a426689511c1cbf42a117468836ea9c9ae4a3dcba71d89048ffdfaeb95a811",
+  "publishedEvents": 838,
+  "queue": {
+    "pending": 0,
+    "partial": 0
+  },
+  "expired": [],
+  "verify": {
+    "mode": "changed-from HEAD",
+    "summary": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "cReasons": {
+      "unreadable": 0,
+      "mismatch": 0,
+      "weak": 0
+    },
+    "applied": []
+  },
+  "reviewList": [
+    "# 要確認 2026-12-27（確認待ち 0件のうち 0件。1日10件まで）",
+    "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
+    "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
+    "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
+    "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
+  ],
+  "note": null
 }
