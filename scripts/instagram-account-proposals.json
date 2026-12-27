@@ -471,7 +471,9 @@
       "pendingLines": [],
       "hold": true,
       "holdReason": "根拠のBOOTH商品ページが404で未確認（運営者確認 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "holdAt": "2026-12-11",
+      "decision": "OK",
+      "decidedAt": "2026-12-27"
     },
     {
       "account": "waseda_shienkai",
@@ -936,7 +938,9 @@
       "pendingLines": [
         "wasephilgram|冬の定期演奏会|2026-12-28|18:45|すみだトリフォニーホール 大ホール|全席指定 一般 1000円 学生 500円|https://www.instagram.com/p/Dg4OT1rxGvZ/|早稲田大学フィルハーモニー管弦楽団です！本日も冬の定期演奏会までカウントダウン投稿をします！【日時】2026年12月28日（月）開場：18:00開演：18:45【場所】すみだトリフォニーホール 大ホール|本人",
         "wasephilgram|冬の定期演奏会|2026-12-28|18:45|すみだトリフォニーホール 大ホール|一般1000円 学生500円|https://www.instagram.com/p/DhKfGxqRZNQ/|冬の定期演奏会までカウントダウン投稿をします！…【日時】2026年12月28日（月）開場：18:00開演：18:45 【場所】すみだトリフォニーホール 大ホール|本人"
-      ]
+      ],
+      "decision": "OK",
+      "decidedAt": "2026-12-27"
     },
     {
       "account": "nannmonn.match",
