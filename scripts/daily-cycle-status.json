@@ -1,19 +1,19 @@
 {
   "date": "2026-12-27",
-  "runId": "2026-12-27-a3dc35",
+  "runId": "2026-12-27-8b12c1",
   "state": "success",
-  "startedAt": "2026-12-27T05:47:29.985Z",
-  "completedAt": "2026-12-27T05:47:30.209Z",
-  "baseCommit": "23d7baad7b17259699bdb192a203954782bcefa8",
-  "eventsSha256": "4588f5c244079779407f1fada8d7c8bff784e2b6f1c96837b9a97b61939d9d17",
-  "publishedEvents": 834,
+  "startedAt": "2026-12-27T06:40:46.006Z",
+  "completedAt": "2026-12-27T06:42:09.241Z",
+  "baseCommit": "88d23d5a228e9f954131bfef687f597ad2bd82fb",
+  "eventsSha256": "97a426689511c1cbf42a117468836ea9c9ae4a3dcba71d89048ffdfaeb95a811",
+  "publishedEvents": 838,
   "queue": {
     "pending": 0,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from HEAD~3",
+    "mode": "changed-from HEAD",
     "summary": {
       "A": 0,
       "B": 0,
