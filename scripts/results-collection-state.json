@@ -1013,7 +1013,7 @@
     },
     "evt-699": {
       "status": "not_found",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-28",
       "note": "見つからず"
     },
     "evt-708": {
@@ -1145,6 +1145,31 @@
       "status": "not_found",
       "checkedAt": "2026-12-27",
       "note": "見つからず"
+    },
+    "evt-852": {
+      "status": "not_found",
+      "checkedAt": "2026-12-28",
+      "note": "見つからず"
+    },
+    "evt-849": {
+      "status": "not_found",
+      "checkedAt": "2026-12-28",
+      "note": "見つからず"
+    },
+    "evt-856": {
+      "status": "not_found",
+      "checkedAt": "2026-12-28",
+      "note": "見つからず"
+    },
+    "evt-866": {
+      "status": "not_found",
+      "checkedAt": "2026-12-28",
+      "note": "見つからず"
+    },
+    "evt-857": {
+      "status": "published",
+      "checkedAt": "2026-12-28",
+      "note": ""
     }
   }
 }
