@@ -16329,6 +16329,47 @@ const EVENTS = [
     externalUrl: "https://www.instagram.com/p/DhaeczrNXMd/",
     lastUpdated: "2026-12-27",
     isPublished: true
+  },
+  // ---- 2026-12-28 Instagram収集分（スケート部スピード部門。公式サイトに日程なし＝本人の投稿から）・Web収集分（競走部サイト） ----
+  {
+    id: "evt-867",
+    title: "第94回全日本スピードスケート選手権大会",
+    date: "2026-12-28",
+    endDate: "2026-12-30",
+    location: "YSアリーナ八戸",
+    campus: "outside",
+    organizer: "早稲田大学スケート部",
+    category: "sports",
+    scope: "circle",
+    orgId: "T-027",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早稲田大学スケート部（スピード部門）が出場する全日本スピードスケート選手権大会（3日間）。開始時刻は告知に書かれていない。",
+    externalUrl: "https://www.instagram.com/p/DhcTkXGzrl5/",
+    bPublished: "2026-12-28",
+    lastUpdated: "2026-12-28",
+    isPublished: true
+  },
+  {
+    id: "evt-868",
+    title: "第75回元旦競歩大会 兼 第89回東京陸上競技選手権競歩大会",
+    date: "2027-01-01",
+    location: "東京・神宮絵画館前周回1kmコース",
+    campus: "outside",
+    organizer: "早稲田大学競走部",
+    category: "sports",
+    scope: "circle",
+    orgId: "T-016",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早稲田大学競走部が出場する競歩大会（元旦競歩）。開始時刻は出典に書かれていない。",
+    externalUrl: "https://waseda-ac.jp/competition/detail/1085",
+    reviewStatus: "pending",
+    reviewReason: "[mismatch] 主催の「早稲田大学競走部」が出典に書かれていない",
+    lastUpdated: "2026-12-28",
+    isPublished: false
   }
 
 ];
