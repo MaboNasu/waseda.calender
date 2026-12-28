@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-28",
-  "runId": "2026-12-28-f57c7b",
+  "date": "2026-12-29",
+  "runId": "2026-12-29-1aac7d",
   "state": "success",
-  "startedAt": "2026-12-28T12:08:06.420Z",
-  "completedAt": "2026-12-28T12:09:00.150Z",
-  "baseCommit": "19fdd712072bf2a17fa95311ccb95b3e1be7ab4a",
+  "startedAt": "2026-12-28T23:40:53.205Z",
+  "completedAt": "2026-12-28T23:44:58.869Z",
+  "baseCommit": "f1f4524469e68b029bd1b29ba42cd7ff2f00b85f",
   "eventsSha256": "5b3f0789f0dd9c16553fdc7fa202b308101755e0fbaef013a141c9366731b8b4",
   "publishedEvents": 839,
   "queue": {
@@ -13,28 +13,26 @@
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from origin/main",
+    "mode": "changed-from f1f4524469e68b029bd1b29ba42cd7ff2f00b85f",
     "summary": {
       "A": 0,
-      "B": 1,
-      "C": 1
+      "B": 0,
+      "C": 0
     },
     "cReasons": {
       "unreadable": 0,
-      "mismatch": 1,
+      "mismatch": 0,
       "weak": 0
     },
-    "applied": [
-      "evt-868 → pending"
-    ]
+    "applied": []
   },
   "reviewList": [
-    "# 要確認 2026-12-28（確認待ち 1件のうち 1件。1日10件まで）",
+    "# 要確認 2026-12-29（確認待ち 1件のうち 1件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
     "   |evt-868|fp:b265e0d7|2027-01-01|第75回元旦競歩大会 兼 第89回東京陸上競技選手権競歩大会|早稲田大学競走部|東京・神宮絵画館前周回1kmコース|食い違い: 主催の「早稲田大学競走部」が出典に書かれていない|https://waseda-ac.jp/competition/detail/1085",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": null
+  "note": "今日の追加0件"
 }
