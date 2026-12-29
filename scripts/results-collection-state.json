@@ -1147,24 +1147,24 @@
       "note": "見つからず"
     },
     "evt-852": {
-      "status": "not_found",
-      "checkedAt": "2026-12-28",
-      "note": "見つからず"
+      "status": "not_applicable",
+      "checkedAt": "2026-12-30",
+      "note": "個人成績のみ"
     },
     "evt-849": {
       "status": "not_found",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-30",
       "note": "見つからず"
     },
     "evt-856": {
       "status": "not_found",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-30",
       "note": "見つからず"
     },
     "evt-866": {
-      "status": "not_found",
-      "checkedAt": "2026-12-28",
-      "note": "見つからず"
+      "status": "published",
+      "checkedAt": "2026-12-30",
+      "note": ""
     },
     "evt-857": {
       "status": "published",

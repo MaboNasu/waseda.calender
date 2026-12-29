@@ -1317,6 +1317,15 @@ const RESULTS = {
     score: "0-2",
     sources: [{ url: "https://www.waseda-afc.jp/game-women", label: "早稲田大学ア式蹴球部" }],
     confirmedAt: "2026-12-28"
+  },
+  // ---- 2026-12-30 出典照合で追加（scripts/apply-result-drafts.js）----
+  "evt-866": {
+    kind: "match",
+    outcome: "win",
+    score: "11-2",
+    detail: "2回戦",
+    sources: [{ url: "https://www.waseda.jp/inst/athletic/news/2026/12/28/64594/", label: "早稲田大学 競技スポーツセンター" }],
+    confirmedAt: "2026-12-30"
   }
 };
 
