@@ -1170,6 +1170,11 @@
       "status": "published",
       "checkedAt": "2026-12-28",
       "note": ""
+    },
+    "evt-867": {
+      "status": "not_applicable",
+      "checkedAt": "2026-12-31",
+      "note": "個人成績のみ"
     }
   }
 }
