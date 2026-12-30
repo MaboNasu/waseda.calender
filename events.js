@@ -14974,6 +14974,25 @@ const EVENTS = [
     isPublished: true
   },
   {
+    id: "evt-872",
+    title: "早稲田ハイソ with 中山拓海 上浪瑳耶香",
+    date: "2027-02-15",
+    startTime: "19:30",
+    location: "江古田 Live in BUDDY",
+    campus: "outside",
+    organizer: "ハイソサエティ・オーケストラ",
+    category: "music",
+    scope: "circle",
+    orgId: "C-263",
+    target: ["student", "obog", "public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "ハイソサエティ・オーケストラがゲストを迎えて江古田のライブハウスで行うジャズライブ。開場18:30。",
+    externalUrl: "https://www.instagram.com/p/DhhQ-7OvNOe/",
+    lastUpdated: "2026-12-30",
+    isPublished: true
+  },
+  {
     id: "evt-794",
     title: "米式蹴球倶楽部 レブルス 準決勝 vs早稲田バッカス",
     date: "2026-12-13",
