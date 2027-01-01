@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "runId": "2027-01-02-69100e",
-  "state": "success",
+  "state": "failed",
   "startedAt": "2027-01-01T23:51:27.477Z",
   "completedAt": "2027-01-01T23:52:10.949Z",
   "baseCommit": "d8cc9ae1f5a2617e1d796544065d68c96cddc160",
@@ -34,5 +34,6 @@
     "   |evt-875|fp:b15da9ba|2027-01-26 17:00|Practical Seminar for International Students(2026Fall)_Group Mock Interview Practice】/就活実践講座(2026年秋)面接対策|早稲田大学 キャリアセンター|早稲田大学キャリアセンター セミナールーム （戸山キャンパス学生会館３F）|食い違い: 開始時刻 17:00 がこのイベントの記載に書かれていない|https://www.waseda.jp/inst/career/news/2026/12/14/40392/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": null
+  "note": "今日の start の記録がない（先に node scripts/review-queue.js start を実行する）",
+  "failedAt": "2027-01-01T23:53:20.857Z"
 }
