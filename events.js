@@ -15814,10 +15814,8 @@ const EVENTS = [
     feeText: "無料（告知に料金記載なし）",
     description: "学内限定（早稲田大学の外国人留学生が対象）。ロールプレイ形式で面接を練習する就職活動実践講座で、日本語のみで実施。先着22名・事前予約制で、11/20の回と同じ内容。",
     externalUrl: "https://www.waseda.jp/inst/career/news/2026/12/14/40392/",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 開始時刻 17:00 がこのイベントの記載に書かれていない",
     lastUpdated: "2027-01-02",
-    isPublished: false
+    isPublished: true
   },
   {
     id: "evt-876",
