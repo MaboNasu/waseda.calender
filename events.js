@@ -16464,10 +16464,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学競走部が出場する競歩大会（元旦競歩）。開始時刻は出典に書かれていない。",
     externalUrl: "https://waseda-ac.jp/competition/detail/1085",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「早稲田大学競走部」が出典に書かれていない",
-    lastUpdated: "2026-12-28",
-    isPublished: false
+    lastUpdated: "2027-01-02",
+    isPublished: true
   },
   // ---- 2026-12-29 Instagram収集分（スケート部フィギュア部門・ラクロス部(男子)の本人の投稿から） ----
   {
