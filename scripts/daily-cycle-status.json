@@ -1,14 +1,14 @@
 {
   "date": "2027-01-02",
-  "runId": "2027-01-02-69100e",
-  "state": "failed",
-  "startedAt": "2027-01-01T23:51:27.477Z",
-  "completedAt": "2027-01-01T23:52:10.949Z",
-  "baseCommit": "d8cc9ae1f5a2617e1d796544065d68c96cddc160",
-  "eventsSha256": "32e5f88211e855280740b7447e71789eec8b5bc0ff49bf582ec9f2dd26a56bd3",
-  "publishedEvents": 849,
+  "runId": "2027-01-02-cae43c",
+  "state": "success",
+  "startedAt": "2027-01-01T23:54:23.778Z",
+  "completedAt": "2027-01-01T23:54:24.004Z",
+  "baseCommit": "d0b3b7ce42c157f664138732931419cfc1faee54",
+  "eventsSha256": "8eb4e17ab8e0cc1d63db72b768c698e7d85d8dad9085a21483805ee4313dfd86",
+  "publishedEvents": 850,
   "queue": {
-    "pending": 1,
+    "pending": 0,
     "partial": 0
   },
   "expired": [],
@@ -27,13 +27,11 @@
     "applied": []
   },
   "reviewList": [
-    "# 要確認 2027-01-02（確認待ち 1件のうち 1件。1日10件まで）",
+    "# 要確認 2027-01-02（確認待ち 0件のうち 0件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
-    "   |evt-875|fp:b15da9ba|2027-01-26 17:00|Practical Seminar for International Students(2026Fall)_Group Mock Interview Practice】/就活実践講座(2026年秋)面接対策|早稲田大学 キャリアセンター|早稲田大学キャリアセンター セミナールーム （戸山キャンパス学生会館３F）|食い違い: 開始時刻 17:00 がこのイベントの記載に書かれていない|https://www.waseda.jp/inst/career/news/2026/12/14/40392/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "今日の start の記録がない（先に node scripts/review-queue.js start を実行する）",
-  "failedAt": "2027-01-01T23:53:20.857Z"
+  "note": null
 }
