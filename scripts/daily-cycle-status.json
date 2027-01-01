@@ -1,38 +1,40 @@
 {
-  "date": "2027-01-01",
-  "runId": "2027-01-01-2f3c12",
+  "date": "2027-01-02",
+  "runId": "2027-01-02-4fc926",
   "state": "success",
-  "startedAt": "2026-12-31T23:40:58.101Z",
-  "completedAt": "2026-12-31T23:44:27.117Z",
-  "baseCommit": "dc5119242c293aab2b082746859371389f6e42a4",
-  "eventsSha256": "5a6e5c2283af546e50264f35495754ff8389b9188fc7eecbddee212b291efaea",
-  "publishedEvents": 843,
+  "startedAt": "2027-01-01T23:40:53.910Z",
+  "completedAt": "2027-01-01T23:45:47.784Z",
+  "baseCommit": "f8300abd5ef724cd99725114b9501ca79bbe94bc",
+  "eventsSha256": "bb63e6fa18d3fbf1ae8fc45652f17cd2455b5a5c423fa0ee36790b92e0ca16c9",
+  "publishedEvents": 846,
   "queue": {
     "pending": 1,
     "partial": 0
   },
   "expired": [],
   "verify": {
-    "mode": "changed-from dc5119242c293aab2b082746859371389f6e42a4",
+    "mode": "changed-from f8300abd5ef724cd99725114b9501ca79bbe94bc",
     "summary": {
-      "A": 0,
+      "A": 3,
       "B": 0,
-      "C": 0
+      "C": 1
     },
     "cReasons": {
       "unreadable": 0,
-      "mismatch": 0,
+      "mismatch": 1,
       "weak": 0
     },
-    "applied": []
+    "applied": [
+      "evt-875 → pending"
+    ]
   },
   "reviewList": [
-    "# 要確認 2027-01-01（確認待ち 1件のうち 1件。1日10件まで）",
+    "# 要確認 2027-01-02（確認待ち 1件のうち 1件。1日10件まで）",
     "# 行頭の空白に OK（公開する）か NG（見送る）を書いてください。何も書かない行は明日に持ち越します。",
     "# 直してから公開したいときは、行の最後に「→ 直す内容」を書いてください（直したうえで、もう一度確認に回します）。",
     "# 形式: 判断|イベントID|内容の指紋|日時|タイトル|主催|会場|理由|出典",
-    "   |evt-868|fp:b265e0d7|2027-01-01|第75回元旦競歩大会 兼 第89回東京陸上競技選手権競歩大会|早稲田大学競走部|東京・神宮絵画館前周回1kmコース|食い違い: 主催の「早稲田大学競走部」が出典に書かれていない|https://waseda-ac.jp/competition/detail/1085",
+    "   |evt-875|fp:b15da9ba|2027-01-26 17:00|Practical Seminar for International Students(2026Fall)_Group Mock Interview Practice】/就活実践講座(2026年秋)面接対策|早稲田大学 キャリアセンター|早稲田大学キャリアセンター セミナールーム （戸山キャンパス学生会館３F）|食い違い: 開始時刻 17:00 がこのイベントの記載に書かれていない|https://www.waseda.jp/inst/career/news/2026/12/14/40392/",
     "# 参考（B区分・非公開、操作不要）: 開始時刻と会場の両方がないもの 0件"
   ],
-  "note": "今日の追加0件（公式サイトの差分・取りこぼし監査とも新しい告知なし、取り込む収集ファイルなし）"
+  "note": "今日の追加4件（A3件公開・C1件確認待ち）"
 }
