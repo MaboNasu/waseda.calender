@@ -57,6 +57,11 @@
       "organizer": "早稲田大学水泳部",
       "approvedAt": "2026-12-21",
       "evidence": "https://www.waseda.jp/inst/athletic/club/swimming/"
+    },
+    "sousupo_kyoso": {
+      "orgId": "A-002",
+      "organizer": "早稲田スポーツ新聞会",
+      "approvedAt": "2027-01-02"
     }
   }
 }

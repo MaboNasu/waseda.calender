@@ -508,7 +508,9 @@
       ],
       "hold": true,
       "holdReason": "根拠が「中」（根拠パックv2のグループ分け）。追加の根拠があるまで保留（運営者 2026-12-11）",
-      "holdAt": "2026-12-11"
+      "holdAt": "2026-12-11",
+      "decision": "OK",
+      "decidedAt": "2027-01-02"
     },
     {
       "account": "yubenkai_1902",
@@ -910,8 +912,8 @@
     },
     {
       "account": "_gekidankodama_",
-      "orgId": null,
-      "name": "劇団木霊",
+      "orgId": "A-100",
+      "name": "劇団「こだま」",
       "postUrl": "https://www.instagram.com/p/DgzvHfMGIDD/",
       "proposedAt": "2026-12-12",
       "pendingLines": [
@@ -919,7 +921,9 @@
         "_gekidankodama_|劇団木霊2027年1月企画公演『phase』|2027-01-09|13:00|早稲田大学大隈講堂裏劇団木霊アトリエ|フリーカンパ制|https://www.instagram.com/p/DgzvHfMGIDD/|劇団木霊2027年1月企画公演 『phase』 … 日時｜1/8 (金) 18:00~ 1/9 (土) 13:00~ / 18:00~ 1/10 (日) 13:00~ … 場所｜早稲田大学大隈講堂裏劇団木霊アトリエ 料金｜フリーカンパ制|本人",
         "_gekidankodama_|劇団木霊2027年1月企画公演『phase』|2027-01-09|18:00|早稲田大学大隈講堂裏劇団木霊アトリエ|フリーカンパ制|https://www.instagram.com/p/DgzvHfMGIDD/|劇団木霊2027年1月企画公演 『phase』 … 日時｜1/8 (金) 18:00~ 1/9 (土) 13:00~ / 18:00~ 1/10 (日) 13:00~ … 場所｜早稲田大学大隈講堂裏劇団木霊アトリエ 料金｜フリーカンパ制|本人",
         "_gekidankodama_|劇団木霊2027年1月企画公演『phase』|2027-01-10|13:00|早稲田大学大隈講堂裏劇団木霊アトリエ|フリーカンパ制|https://www.instagram.com/p/DgzvHfMGIDD/|劇団木霊2027年1月企画公演 『phase』 … 日時｜1/8 (金) 18:00~ 1/9 (土) 13:00~ / 18:00~ 1/10 (日) 13:00~ … 場所｜早稲田大学大隈講堂裏劇団木霊アトリエ 料金｜フリーカンパ制|本人"
-      ]
+      ],
+      "decision": "OK",
+      "decidedAt": "2027-01-02"
     },
     {
       "account": "waseda_judo",
@@ -929,7 +933,9 @@
       "proposedAt": "2026-12-12",
       "pendingLines": [
         "waseda_judo|高校生ガイダンス|2027-03-21|9:00|||https://www.instagram.com/p/DguxnPfEqbg/|高校生ガイダンス開催のお知らせ … 開催日：2027年3月21日（日） 🕘 受付：9:00～ 🥋 合同練習：10:00～12:00 🎓 ガイダンス：13:00～14:30|本人"
-      ]
+      ],
+      "decision": "OK",
+      "decidedAt": "2027-01-02"
     },
     {
       "account": "wasephilgram",
@@ -962,7 +968,9 @@
       "proposedAt": "2026-12-21",
       "pendingLines": [
         "sousupo_kyoso|大学スポーツ新聞の配布会|2026-12-26|12:00|浜松町文化放送1F||https://www.instagram.com/p/DhAjwyqNAVR/|#箱根駅伝 に向けた大学スポーツ新聞の配布会を行います！ 全12大学が集結 早スポは箱根駅伝号を配布する予定です…【日時】 12/26（土）12:00～17:00 【場所】 浜松町文化放送1F|紹介"
-      ]
+      ],
+      "decision": "OK",
+      "decidedAt": "2027-01-02"
     }
   ]
 }

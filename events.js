@@ -16462,10 +16462,8 @@ const EVENTS = [
     feeText: "料金未確認",
     description: "早稲田大学競走部が出場する競歩大会（元旦競歩）。開始時刻は出典に書かれていない。",
     externalUrl: "https://waseda-ac.jp/competition/detail/1085",
-    reviewStatus: "pending",
-    reviewReason: "[mismatch] 主催の「早稲田大学競走部」が出典に書かれていない",
-    lastUpdated: "2026-12-28",
-    isPublished: false
+    lastUpdated: "2027-01-02",
+    isPublished: true
   },
   // ---- 2026-12-29 Instagram収集分（スケート部フィギュア部門・ラクロス部(男子)の本人の投稿から） ----
   {
@@ -16526,8 +16524,48 @@ const EVENTS = [
     bPublished: "2026-12-29",
     lastUpdated: "2026-12-29",
     isPublished: true
+  },
+  // ---- 2027-01-02 Instagram取り込み（対応表の承認分） ----
+  {
+    id: "evt-877",
+    title: "劇団木霊2027年1月企画公演『phase』",
+    date: "2027-01-08",
+    endDate: "2027-01-10",
+    startTime: "18:00",
+    location: "早稲田大学大隈講堂裏劇団木霊アトリエ",
+    campus: "waseda",
+    organizer: "劇団木霊",
+    orgId: "A-100",
+    category: "theater",
+    scope: "circle",
+    target: ["student", "obog", "public"],
+    feeType: "paid",
+    feeText: "フリーカンパ制",
+    description: "1/8(金)18:00、1/9(土)13:00・18:00、1/10(日)13:00の4回公演。",
+    externalUrl: "https://www.instagram.com/p/DgzvHfMGIDD/",
+    lastUpdated: "2027-01-02",
+    isPublished: true
+  },
+  {
+    id: "evt-878",
+    title: "高校生ガイダンス",
+    date: "2027-03-21",
+    startTime: "09:00",
+    location: "",
+    campus: "outside",
+    organizer: "早稲田大学柔道部",
+    orgId: "T-017",
+    category: "sports",
+    scope: "circle",
+    target: ["public"],
+    feeType: "unknown",
+    feeText: "料金未確認",
+    description: "早稲田大学柔道部の高校生向けガイダンス。受付9:00、合同練習10:00〜12:00、ガイダンス13:00〜14:30。",
+    externalUrl: "https://www.instagram.com/p/DguxnPfEqbg/",
+    bPublished: "2027-01-02",
+    lastUpdated: "2027-01-02",
+    isPublished: true
   }
-
 ];
 
 
